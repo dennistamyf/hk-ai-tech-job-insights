@@ -1,0 +1,25 @@
+name: Import project files
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the project archive from the preview site
+        run: |
+          curl -fsSL -o /tmp/import.tar.gz "https://hk-ai-tech-job-insights-zb0jet-preview.freebuff.site/_import.tar.gz"
+          tar -xzf /tmp/import.tar.gz -C .
+      - name: Commit all project files
+        run: |
+          git rm -q --ignore-unmatch README.md .github/workflows/bootstrap.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import the project files"
+          git push
