@@ -254,10 +254,11 @@ const out = {
     snippet: j.snippet || "",
   })),
   method: {
-    source: latest.source || "Public LinkedIn job listings found with agent-reach (public-web search).",
+    source: latest.source || "Public LinkedIn job listings found with agent-reach (public-web search) and public job board ads.",
     queries: latest.queries?.length || 0,
+    cpjobsPages: latest.cpjobs?.perQuery?.length || 0,
     jobsdbQueries: latest.jobsdb?.perQuery?.length || 0,
-    note: "Counts cover ads that were visible on the snapshot date, of any age. The time buttons on the page set how old an ad can be. Skills are matched from the ad title and the public text of the ad (for Jobsdb, the short text on the search page). Ads that do not show a posting date, or that show a different location, are left out. Jobsdb shows only '30d+' for ads older than 30 days; these count as 31 days old.",
+    note: "Counts cover ads that were visible on the snapshot date, of any age. The time buttons on the page set how old an ad can be. Skills are matched from the ad title and the public text of the ad (for cpjobs and Jobsdb, the text the board shows). Ads that do not show a posting date, or that show a different location, are left out. Jobsdb shows only '30d+' for ads older than 30 days; these count as 31 days old.",
     weekChangeNote: "Week change compares ads posted in the last 7 days with ads posted 7–13 days ago. It moves with a small number of ads.",
     industryNote:
       "Industry is the employer's business, set by a rule file: a company table first, then keywords in the company name and ad text. Ads from recruitment agencies have their own group because the real employer is hidden. They are not part of the industry shares. Every sector is shown, even when it has 0 ads.",
