@@ -11,5 +11,8 @@
     "check": "node scripts/check-daily.mjs",
     "scheduler": "node scripts/scheduler.mjs",
     "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
   }
 }
