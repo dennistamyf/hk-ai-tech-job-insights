@@ -11,6 +11,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SNAPSHOTS = path.join(ROOT, "data", "snapshots");
 const OUT_DIR = path.join(ROOT, "public", "data");
 const WINDOW_DAYS = 30;
+const MAX_PER_SITE = 200; // ads kept per job site
 
 const dayNumber = (iso) => Math.floor(new Date(`${iso}T00:00:00Z`).getTime() / 86_400_000);
 const daysBetween = (a, b) => dayNumber(a) - dayNumber(b);
@@ -65,16 +66,28 @@ for (const f of files) snapshots.push(JSON.parse(await readFile(path.join(SNAPSH
 const latest = snapshots[snapshots.length - 1];
 const date = latest.date;
 
-// Jobs in the 30-day window as of the snapshot date.
-const jobs = latest.jobs
+// All in-scope ads as of the snapshot date, of any age. The page has a time filter.
+const siteOf = (j) => j.source || "LinkedIn";
+const withAge = latest.jobs
   .map((j) => ({
     ...j,
+    source: siteOf(j),
     daysAgo: daysBetween(date, j.postedDate),
     industry: industryOf(j),
     field: fieldByRole[j.role] || "Other",
   }))
-  .filter((j) => j.daysAgo >= 0 && j.daysAgo <= WINDOW_DAYS)
+  .filter((j) => j.daysAgo >= 0)
   .sort((a, b) => a.daysAgo - b.daysAgo || a.title.localeCompare(b.title));
+
+// Keep at most MAX_PER_SITE ads from each site, newest first.
+const perSite = new Map();
+const jobs = [];
+for (const j of withAge) {
+  const n = perSite.get(j.source) || 0;
+  if (n >= MAX_PER_SITE) continue;
+  perSite.set(j.source, n + 1);
+  jobs.push(j);
+}
 
 const N = jobs.length;
 
@@ -155,24 +168,34 @@ const companies = [...companyCount.entries()]
 // ---------- Posting activity by week bucket --------------------------------
 const buckets = [
   { key: "0-6", label: "Last 7 days", from: 0, to: 6 },
-  { key: "7-13", label: "8–14 days ago", from: 7, to: 13 },
-  { key: "14-20", label: "15–21 days ago", from: 14, to: 20 },
-  { key: "21-30", label: "22–30 days ago", from: 21, to: 30 },
+  { key: "7-13", label: "7–13 days ago", from: 7, to: 13 },
+  { key: "14-29", label: "14–29 days ago", from: 14, to: 29 },
+  { key: "30-89", label: "30–89 days ago", from: 30, to: 89 },
+  { key: "90+", label: "90 days ago or more", from: 90, to: null },
 ];
 const activity = buckets.map((b) => ({
   label: b.label,
-  count: jobs.filter((j) => j.daysAgo >= b.from && j.daysAgo <= b.to).length,
+  from: b.from,
+  to: b.to,
+  count: jobs.filter((j) => j.daysAgo >= b.from && (b.to === null || j.daysAgo <= b.to)).length,
 }));
 
 // ---------- Snapshot history (one line per scraped day) --------------------
-const history = snapshots.map((s) => ({
-  date: s.date,
-  jobs: s.jobs.filter((j) => {
-    const d = daysBetween(s.date, j.postedDate);
-    return d >= 0 && d <= WINDOW_DAYS;
-  }).length,
-  companies: new Set(s.jobs.map((j) => j.company)).size,
-}));
+// Counts per time window, so the page can show the history for the chosen window.
+const history = snapshots.map((s) => {
+  const ages = s.jobs.map((j) => daysBetween(s.date, j.postedDate)).filter((d) => d >= 0);
+  return {
+    date: s.date,
+    // A window of N days holds the ads with an age of 0 to N-1 days.
+    counts: {
+      d7: ages.filter((d) => d < 7).length,
+      d30: ages.filter((d) => d < 30).length,
+      d90: ages.filter((d) => d < 90).length,
+      all: ages.length,
+    },
+    companies: new Set(s.jobs.map((j) => j.company)).size,
+  };
+});
 
 // ---------- Day-over-day change (only when an older snapshot exists) -------
 let sincePrevious = null;
@@ -193,7 +216,12 @@ const out = {
   windowDays: WINDOW_DAYS,
   totals: {
     jobs: N,
-    jobsLast7: jobs.filter((j) => j.daysAgo <= 6).length,
+    jobsLast7: jobs.filter((j) => j.daysAgo < 7).length,
+    jobsLast30: jobs.filter((j) => j.daysAgo < 30).length,
+    jobsAnyAge: N,
+    bySource: Object.fromEntries(
+      [...new Set(jobs.map((j) => j.source))].map((s) => [s, jobs.filter((j) => j.source === s).length])
+    ),
     companies: companies.length,
     skillsTracked: skills.length,
     skillListSize: skillCatalog.length,
@@ -212,6 +240,7 @@ const out = {
   sincePrevious,
   jobs: jobs.map((j) => ({
     id: j.id,
+    source: j.source,
     title: j.title,
     company: j.company,
     location: j.location,
@@ -225,10 +254,11 @@ const out = {
     snippet: j.snippet || "",
   })),
   method: {
-    source: "Public LinkedIn job listings found with agent-reach (public-web search).",
+    source: latest.source || "Public LinkedIn job listings found with agent-reach (public-web search).",
     queries: latest.queries?.length || 0,
-    note: "Counts cover ads that were visible on the snapshot date. Skills are matched from the ad title and the public text of the ad. Ads that do not show a posting date, or that show a different location, are left out.",
-    weekChangeNote: "Week change compares ads posted in the last 7 days with ads posted 8–14 days ago. It moves with a small number of ads.",
+    jobsdbQueries: latest.jobsdb?.perQuery?.length || 0,
+    note: "Counts cover ads that were visible on the snapshot date, of any age. The time buttons on the page set how old an ad can be. Skills are matched from the ad title and the public text of the ad (for Jobsdb, the short text on the search page). Ads that do not show a posting date, or that show a different location, are left out. Jobsdb shows only '30d+' for ads older than 30 days; these count as 31 days old.",
+    weekChangeNote: "Week change compares ads posted in the last 7 days with ads posted 7–13 days ago. It moves with a small number of ads.",
     industryNote:
       "Industry is the employer's business, set by a rule file: a company table first, then keywords in the company name and ad text. Ads from recruitment agencies have their own group because the real employer is hidden. They are not part of the industry shares. Every sector is shown, even when it has 0 ads.",
     fieldNote:
@@ -241,5 +271,6 @@ await writeFile(path.join(OUT_DIR, "insights.json"), JSON.stringify(out, null, 1
 console.log(
   `Built public/data/insights.json | ${date} | jobs ${N} | last 7 days ${out.totals.jobsLast7} | skills ${skills.length} | companies ${companies.length} | snapshots ${snapshots.length}`
 );
+console.log("Per site:", JSON.stringify(out.totals.bySource), `(cap ${MAX_PER_SITE} per site)`);
 console.log("Industries:", industries.map((i) => `${i.name} ${i.count}`).join(" | "));
 console.log("Fields:", fields.map((f) => `${f.name} ${f.count}`).join(" | "));
