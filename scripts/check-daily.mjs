@@ -49,6 +49,12 @@ if (!files.length) {
     const missing = all.filter((q) => !seen.has(q));
     if (missing.length) problems.push(`Today's snapshot: ${missing.length} queries have no result record.`);
     if ((s.errors || []).length) problems.push(`Today's snapshot: ${s.errors.length} query errors (${s.errors.map((e) => e.code || e.query).join(", ")}).`);
+    if ((s.errors || []).length) {
+      const msgs = [...new Set(s.errors.map((e) => String(e.message || "").replace(/\s+/g, " ").slice(0, 160)))].slice(0, 3);
+      const names = s.errors.slice(0, 3).map((e) => e.query);
+      problems.push(`Error details: ${msgs.join(" | ")}`);
+      problems.push(`Failing queries: ${names.join(" | ")}`);
+    }
     if (!missing.length && !(s.errors || []).length) ok.push(`All ${all.length} queries have a result in today's snapshot, no errors.`);
     ok.push(`Today's snapshot has ${s.jobs.length} unique ads in scope.`);
 
