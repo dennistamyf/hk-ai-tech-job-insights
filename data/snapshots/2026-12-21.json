@@ -43,7 +43,7 @@
   {
    "query": "senior data analyst Hong Kong hiring now",
    "results": 50,
-   "kept": 22
+   "kept": 24
   }
  ],
  "errors": [
@@ -194,82 +194,89 @@
    {
     "query": "information-technology page 1",
     "results": 15,
-    "kept": 6
+    "kept": 15
    },
    {
     "query": "information-technology page 2",
     "results": 15,
-    "kept": 5
+    "kept": 13
    },
    {
     "query": "information-technology page 3",
     "results": 15,
-    "kept": 4
+    "kept": 10
    },
    {
     "query": "information-technology page 4",
     "results": 15,
-    "kept": 4
+    "kept": 10
    },
    {
     "query": "information-technology page 5",
     "results": 15,
-    "kept": 1
+    "kept": 11
    },
    {
     "query": "information-technology page 6",
     "results": 15,
-    "kept": 2
+    "kept": 10
    },
    {
     "query": "information-technology page 7",
     "results": 15,
-    "kept": 2
+    "kept": 11
    },
    {
     "query": "information-technology page 8",
     "results": 15,
-    "kept": 0
+    "kept": 9
    },
    {
     "query": "information-technology page 9",
     "results": 15,
-    "kept": 1
+    "kept": 10
    },
    {
     "query": "information-technology page 10",
     "results": 15,
-    "kept": 3
+    "kept": 10
    },
    {
     "query": "information-technology page 11",
     "results": 15,
-    "kept": 1
+    "kept": 10
    },
    {
     "query": "information-technology page 12",
     "results": 15,
-    "kept": 0
+    "kept": 10
    },
    {
     "query": "information-technology page 13",
     "results": 15,
-    "kept": 1
+    "kept": 10
    },
    {
     "query": "information-technology page 14",
     "results": 15,
-    "kept": 6
+    "kept": 10
    },
    {
     "query": "information-technology page 15",
     "results": 15,
-    "kept": 3
+    "kept": 10
    }
   ],
   "errors": [],
-  "drops": {
-   "role out of scope": 157
+  "drops": {},
+  "roles": {
+   "IT Support & Operations": 5,
+   "Business & Systems Analysis": 6,
+   "Network & Infrastructure": 36,
+   "QA & Testing": 1,
+   "General IT": 8,
+   "Security & Risk": 19,
+   "IT Management": 11
   }
  },
  "jobsdb": {
@@ -329,8 +336,8 @@
   "drops": {}
  },
  "counts": {
-  "cpjobs": 39,
-  "LinkedIn": 32
+  "cpjobs": 131,
+  "LinkedIn": 34
  },
  "jobs": [
   {
@@ -395,6 +402,76 @@
    "query": "cpjobs"
   },
   {
+   "id": "4287247",
+   "source": "cpjobs",
+   "title": "Broadcast Operations Engineer / Technical Support Engineer (18K - 20K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Tong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287247",
+   "postedDaysAgo": 0,
+   "postedDate": "2026-12-21",
+   "role": "IT Support & Operations",
+   "skills": [],
+   "snippet": "Job Responsibilities Provide technical support for radio and television broadcasting systems and equipment. Perform 24/7 operations, monitoring, and maintenance of broadcast control rooms and faciliti",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287323",
+   "source": "cpjobs",
+   "title": "Contract Senior UAT Tester (E-form, $30-40K, Shatin)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287323",
+   "postedDaysAgo": 0,
+   "postedDate": "2026-12-21",
+   "role": "QA & Testing",
+   "skills": [],
+   "snippet": "Preparing UAT / conducting pre-UAT Good communication skills E-form experience Job Description: To provide professional support to the new initiatives and enhancements for information management relat",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287322",
+   "source": "cpjobs",
+   "title": "Data Centre Operator / Computer Operator ($20K - $23K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287322",
+   "postedDaysAgo": 0,
+   "postedDate": "2026-12-21",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Stable working environment Form 5 graduated or above shift duty is required Key Responsibilities Facility Monitoring: Oversee data center infrastructure including power, cooling, fire suppression syst",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287326",
+   "source": "cpjobs",
+   "title": "Deskside Support Engineer / IT Support (Multiple vacancies)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287326",
+   "postedDaysAgo": 0,
+   "postedDate": "2026-12-21",
+   "role": "IT Support & Operations",
+   "skills": [],
+   "snippet": "Stable working environment Multiple vacancies Medical Job details: Support end user including software, hardware, LAN and network equipment at customer site Install and implement system upgrade Troubl",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286641",
+   "source": "cpjobs",
+   "title": "PRE-SALES SOLUTION CONSULTANT – HK listed IT CyberSecurity Solutions (Kwun Tong/5 days work)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kwun Tong",
+   "url": "https://www.cpjobs.com/hk/en/job/pre-sales-solution-consultant-hk-listed-it-cybersecurity-solutions-kwun-tong-5-days-work-4286641",
+   "postedDaysAgo": 0,
+   "postedDate": "2026-12-21",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "COMPANY OVERVIEW We are a subsidiary of a Hong Kong-listed company. Our business is cybersecurity. We help businesses protect themselves from cyber threats and security risks. We provide cybersecurity",
+   "query": "cpjobs"
+  },
+  {
    "id": "4287249",
    "source": "cpjobs",
    "title": "Project Manager (AI, Data analytical)",
@@ -408,6 +485,40 @@
     "Data Analytics"
    ],
    "snippet": "Key responsibilities Support the development and enhancement of an AI gateway to facilitate city management and cross-departmental integration. Assist supervisors in overseeing and coordinating with i",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286595",
+   "source": "cpjobs",
+   "title": "SALES MANAGER – CYBERSECURITY SOFTWARE - HK listed IT technology company (Kwun Tong)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kwun Tong",
+   "url": "https://www.cpjobs.com/hk/en/job/sales-manager-cybersecurity-software-hk-listed-it-technology-company-kwun-tong-4286595",
+   "postedDaysAgo": 0,
+   "postedDate": "2026-12-21",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "COMPANY OVERVIEW We are member of a Hong Kong listed company We are a fast-growing cybersecurity technology company operating in Hong Kong and the wider Asia-Pacific region. We develop and provide adv",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287328",
+   "source": "cpjobs",
+   "title": "Senior Security Infrastructure Engineer (over $55K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287328",
+   "postedDaysAgo": 0,
+   "postedDate": "2026-12-21",
+   "role": "Security & Risk",
+   "skills": [
+    "Java",
+    "PostgreSQL",
+    "Kubernetes",
+    "Linux",
+    "Spring Boot"
+   ],
+   "snippet": "5 Days Work Stable Working Environment Medical Coverage Job Description: Assist in the design, development, and implementation of core infrastructure for Security Services and Appliances. Provide supp",
    "query": "cpjobs"
   },
   {
@@ -426,6 +537,25 @@
     "Linux"
    ],
    "snippet": "COMPANY OVERVIEW We are a globally recognised Japanese brand specialising in smart handheld consumer electronics. We design, develop, manufacture, and market innovative electronic devices for customer",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287250",
+   "source": "cpjobs",
+   "title": "System Analyst (.NET, MIIS, over $50K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287250",
+   "postedDaysAgo": 0,
+   "postedDate": "2026-12-21",
+   "role": "Business & Systems Analysis",
+   "skills": [
+    "Java",
+    "C#",
+    "MySQL",
+    "Linux"
+   ],
+   "snippet": "Key responsibilities: Manage the strategy and implementation of IT projects related to fire safety, licensing and enforcement of legislation processes. Work with ICT teams and contractors throughout p",
    "query": "cpjobs"
   },
   {
@@ -463,6 +593,48 @@
    "query": "cpjobs"
   },
   {
+   "id": "4287324",
+   "source": "cpjobs",
+   "title": "Technician / Technical Officer(Audio/Video)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Tong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287324",
+   "postedDaysAgo": 0,
+   "postedDate": "2026-12-21",
+   "role": "General IT",
+   "skills": [],
+   "snippet": "5 days work Stable working environment Listed Company Job Duties: To control and operate sound and audio/video equipment in performing venues To ensure best sound mixing, reinforcement and recording r",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285397",
+   "source": "cpjobs",
+   "title": "IT SERVICE ENGINEER / ASSISTANT SERVICE ENGINEER - IT technology solution provider (Quarry Bay/5 days work)",
+   "company": "JPC TEXSON LTD",
+   "location": "Quarry Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/it-service-engineer-assistant-service-engineer-it-technology-solution-provider-quarry-bay-5-days-work-4285397",
+   "postedDaysAgo": 1,
+   "postedDate": "2026-12-20",
+   "role": "General IT",
+   "skills": [],
+   "snippet": "COMPANY OVERVIEW We are an established Hong Kong-based technology solutions provider with more than 30 years of experience in the IT industry. We support corporate organisations, educational instituti",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285393",
+   "source": "cpjobs",
+   "title": "SALES ACCOUNT MANAGER - IT technology solution provider (Quarry Bay/5 days work)",
+   "company": "JPC TEXSON LTD",
+   "location": "Quarry Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/sales-account-manager-it-technology-solution-provider-quarry-bay-5-days-work-4285393",
+   "postedDaysAgo": 1,
+   "postedDate": "2026-12-20",
+   "role": "General IT",
+   "skills": [],
+   "snippet": "COMPANY OVERVIEW We are an established Hong Kong-based technology solutions provider in the IT industry. We support corporate organisations, educational institutions, and public-sector clients with re",
+   "query": "cpjobs"
+  },
+  {
    "id": "4285453",
    "source": "cpjobs",
    "title": "SOFTWARE ENGINEER - Japanese smart innovative consumer electronics brand (Tsuen Wan)",
@@ -481,24 +653,17 @@
    "query": "cpjobs"
   },
   {
-   "id": "4287185",
+   "id": "4285292",
    "source": "cpjobs",
-   "title": "Programmer",
-   "company": "AFSC OPERATIONS LIMITED",
-   "location": "HK International Airport",
-   "url": "https://www.cpjobs.com/hk/en/job/programmer-4287185",
+   "title": "SALES MANAGER – CYBERSECURITY SOFTWARE - IT technology company (Kowloon Bay)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/sales-manager-cybersecurity-software-it-technology-company-kowloon-bay-4285292",
    "postedDaysAgo": 2,
    "postedDate": "2026-12-19",
-   "role": "Software Engineering",
-   "skills": [
-    "SQL",
-    "Java",
-    "JavaScript",
-    "MySQL",
-    "Linux",
-    "HTML/CSS"
-   ],
-   "snippet": "Key Responsibilities Develop, maintain, and enhance in-house business applications and ERP systems. Perform system analysis, design, coding, testing, implementation, and user support. Develop and opti",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "COMPANY OVERVIEW We are member of a Hong Kong listed company We are a fast-growing cybersecurity technology company operating in Hong Kong and the wider Asia-Pacific region. We develop and provide adv",
    "query": "cpjobs"
   },
   {
@@ -522,29 +687,19 @@
    "query": "cpjobs"
   },
   {
-   "id": "4286939",
+   "id": "4286930",
    "source": "cpjobs",
-   "title": "Data Engineer (ETL, Hadoop, $25-32K)",
-   "company": "CL Technical Services Ltd.",
-   "location": "Within Hong Kong",
-   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286939",
+   "title": "Associate Director (Information Technology) (Data Governance)",
+   "company": "HONG KONG MONETARY AUTHORITY",
+   "location": "Central",
+   "url": "https://www.cpjobs.com/hk/en/job/associate-director-information-technology-data-governance-4286930",
    "postedDaysAgo": 3,
    "postedDate": "2026-12-18",
-   "role": "Data Engineering",
+   "role": "IT Management",
    "skills": [
-    "SQL",
-    "Java",
-    "Apache Spark",
-    "Hadoop",
-    "Kafka",
-    "Data Modeling",
-    "ETL",
-    "Data Pipelines",
-    "Linux",
-    "Microservices",
-    "Agile / Scrum"
+    "Data Governance"
    ],
-   "snippet": "Key Responsibilities: Platform Operations & Engineering: Administer, maintain, and scale our big data and enterprise platform infrastructure, ensuring optimal performance and reliability. Data Integra",
+   "snippet": "Key responsibilities Reporting to the Director of Business Management & Technology Governance in the Information Technology Division, you will be driving the design, institutionalisation and continuou",
    "query": "cpjobs"
   },
   {
@@ -574,6 +729,55 @@
    "query": "cpjobs"
   },
   {
+   "id": "4287213",
+   "source": "cpjobs",
+   "title": "Head of Cybersecurity and Resilience Engineering - Information Technology, CEO's Office & Central Services",
+   "company": "Securities and Futures Commission",
+   "location": "Quarry Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/head-of-cybersecurity-and-resilience-engineering-information-technology-ceo-s-office-central-services-4287213",
+   "postedDaysAgo": 3,
+   "postedDate": "2026-12-18",
+   "role": "Security & Risk",
+   "skills": [
+    "AI Agents"
+   ],
+   "snippet": "Role purpose The Securities and Futures Commission (SFC) seeks a strategic, hands-on Head of Cybersecurity and Resilience Engineering to protect its critical services, information and technology estat",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287214",
+   "source": "cpjobs",
+   "title": "Human Resources Manager (System Transformation) (Ref. 261218023-IE)",
+   "company": "THE HONG KONG POLYTECHNIC UNIVERSITY",
+   "location": "Hunghom",
+   "url": "https://www.cpjobs.com/hk/en/job/human-resources-manager-system-transformation-ref-261218023-ie-4287214",
+   "postedDaysAgo": 3,
+   "postedDate": "2026-12-18",
+   "role": "General IT",
+   "skills": [
+    "Excel",
+    "Data Visualization",
+    "Agile / Scrum",
+    "SAP"
+   ],
+   "snippet": "HUMAN RESOURCES OFFICE Human Resources Manager (System Transformation) (Ref. 261218023-IE) Our Human Resources Office is embarking on a significant transformation journey to enhance our HR system and ",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287049",
+   "source": "cpjobs",
+   "title": "Infrastructure Specialist (Server & Network, 5 days work, over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Admiralty",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287049",
+   "postedDaysAgo": 3,
+   "postedDate": "2026-12-18",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Job Duties: Provide system administration and support to GOA infrastructure and related IT facilities and equipment including Windows Domain Controllers, Active Directory, Windows servers and workstat",
+   "query": "cpjobs"
+  },
+  {
    "id": "4287052",
    "source": "cpjobs",
    "title": "Junior Cloud Engineer (Alibaba/AWS, 5 days work, $30K-$35K)",
@@ -588,6 +792,27 @@
     "Azure"
    ],
    "snippet": "Job Duties: Stand up tenant networks: VPC, subnets, routing, NAT or central inspection, flow logs, encryption, and edge policies. Apply the same pattern to UAT and production in separate accounts, wit",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287185",
+   "source": "cpjobs",
+   "title": "Programmer",
+   "company": "AFSC OPERATIONS LIMITED",
+   "location": "HK International Airport",
+   "url": "https://www.cpjobs.com/hk/en/job/programmer-4287185",
+   "postedDaysAgo": 3,
+   "postedDate": "2026-12-18",
+   "role": "Software Engineering",
+   "skills": [
+    "SQL",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "Linux",
+    "HTML/CSS"
+   ],
+   "snippet": "Key Responsibilities Develop, maintain, and enhance in-house business applications and ERP systems. Perform system analysis, design, coding, testing, implementation, and user support. Develop and opti",
    "query": "cpjobs"
   },
   {
@@ -609,53 +834,392 @@
    "query": "cpjobs"
   },
   {
+   "id": "4285287",
+   "source": "cpjobs",
+   "title": "SALES DIRECTOR – CYBERSECURITY SOFTWARE - IT technology company (Kowloon Bay)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/sales-director-cybersecurity-software-it-technology-company-kowloon-bay-4285287",
+   "postedDaysAgo": 3,
+   "postedDate": "2026-12-18",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "COMPANY OVERVIEW We are member of a Hong Kong listed company We are a fast-growing cybersecurity technology company operating in Hong Kong and the wider Asia-Pacific region. We develop and provide adv",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286005",
+   "source": "cpjobs",
+   "title": "SENIOR IT OFFICER (30K-40K) – server, network, cybersecurity, website & mobile app mgt - event & entertainment co (Kowloon Bay/5 days work)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-it-officer-30k-40k-server-network-cybersecurity-website-mobile-app-mgt-event-entertainment-co-kowloon-bay-5-days-work-4286005",
+   "postedDaysAgo": 3,
+   "postedDate": "2026-12-18",
+   "role": "Security & Risk",
+   "skills": [
+    "Linux"
+   ],
+   "snippet": "COMPANY OVERVIEW We are a Hong Kong entertainment and event management company. We organize events, membership activities and entertainment experiences for our community and stakeholders. Our work foc",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286931",
+   "source": "cpjobs",
+   "title": "Systems Analyst (Information Technology) – Security Specialist",
+   "company": "HONG KONG MONETARY AUTHORITY",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/systems-analyst-information-technology-security-specialist-4286931",
+   "postedDaysAgo": 3,
+   "postedDate": "2026-12-18",
+   "role": "Security & Risk",
+   "skills": [
+    "Python",
+    "Bash / Shell"
+   ],
+   "snippet": "Key Responsibilities Serve as a Subject-Matter-Expert to support the engineering, design, implementation, and maintenance of security infrastructure, thereby optimizing Cyber Defense solutions Collabo",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287165",
+   "source": "cpjobs",
+   "title": "Technician (Part-time) – Information Technology Services Centre (Ref: PT Tech (ITSC) 2026-12-18)",
+   "company": "THE HANG SENG UNIVERSITY OF HONG KONG",
+   "location": "Shatin",
+   "url": "https://www.cpjobs.com/hk/en/job/technician-part-time-information-technology-services-centre-ref-pt-tech-itsc-2026-12-18-4287165",
+   "postedDaysAgo": 3,
+   "postedDate": "2026-12-18",
+   "role": "IT Management",
+   "skills": [],
+   "snippet": "The Hang Seng University of Hong Kong (HSUHK) is a non-profit private liberal-arts-oriented university with six Schools (Business, Communication, Decision Sciences, Humanities and Social Science, Tran",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286944",
+   "source": "cpjobs",
+   "title": "AI Application Systems Engineer (Over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286944",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "LLM",
+    "Vector Database"
+   ],
+   "snippet": "Job Description: Analyze user requirements, conduct feasibility studies, and develop AI-driven automation solutions; Design, develop, deploy, and maintain AI-powered application systems, including sys",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286963",
+   "source": "cpjobs",
+   "title": "AI Application Systems Engineer (Over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286963",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "LLM",
+    "Vector Database"
+   ],
+   "snippet": "5 Days Work Stable working environment Medical Coverage Job Description: Analyze user requirements, conduct feasibility studies, and develop AI-driven automation solutions; Design, develop, deploy, an",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286962",
+   "source": "cpjobs",
+   "title": "AI Specialist (Multiple Vacancies, 5 days'work, over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon City",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286962",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Data Governance",
+    "Data Visualization",
+    "Machine Learning",
+    "LLM",
+    "NLP",
+    "AI Agents"
+   ],
+   "snippet": "5 days work Stable working environment Competitive Pay Job Duties: Provide technical oversight of the FS contractor's system analysis and architecture work, validate the technical feasibility of the p",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286965",
+   "source": "cpjobs",
+   "title": "Analyst Programmer / Full stack developer  (Mobile & Web, over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286965",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Software Engineering",
+   "skills": [
+    "SQL",
+    "Linux"
+   ],
+   "snippet": "Responsibilities Participate in the implementation, enhancement, and support of web and mobile application projects. Gather user requirements, perform system analysis and design, development, testing,",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286939",
+   "source": "cpjobs",
+   "title": "Data Engineer (ETL, Hadoop, $25-32K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286939",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Data Engineering",
+   "skills": [
+    "SQL",
+    "Java",
+    "Apache Spark",
+    "Hadoop",
+    "Kafka",
+    "Data Modeling",
+    "ETL",
+    "Data Pipelines",
+    "Linux",
+    "Microservices",
+    "Agile / Scrum"
+   ],
+   "snippet": "Key Responsibilities: Platform Operations & Engineering: Administer, maintain, and scale our big data and enterprise platform infrastructure, ensuring optimal performance and reliability. Data Integra",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286960",
+   "source": "cpjobs",
+   "title": "Data Engineer (ETL, Hadoop, $25-32K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286960",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Data Engineering",
+   "skills": [
+    "SQL",
+    "Java",
+    "Apache Spark",
+    "Hadoop",
+    "Kafka",
+    "Data Modeling",
+    "ETL",
+    "Data Pipelines",
+    "Linux",
+    "Microservices",
+    "Agile / Scrum"
+   ],
+   "snippet": "Multiple vacancies Hadoop/Hive/Hbase/Spark/Kafka Agile development Key Responsibilities: Platform Operations & Engineering: Administer, maintain, and scale our big data and enterprise platform infrast",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285691",
+   "source": "cpjobs",
+   "title": "FIELD SERVICE SYSTEM & NETWORK ENGINEER – MNC E&M engineering / Power Station / Turnkey Energy Solution (Tuen Mun Power Plant)",
+   "company": "JPC TEXSON LTD",
+   "location": "Tuen Mun",
+   "url": "https://www.cpjobs.com/hk/en/job/field-service-system-network-engineer-mnc-e-m-engineering-power-station-turnkey-energy-solution-tuen-mun-power-plant-4285691",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Python",
+    "SQL",
+    "Bash / Shell",
+    "Linux"
+   ],
+   "snippet": "COMPANY OVERVIEW We are part of a leading European engineering group delivering turnkey EPCC (Engineering, Procurement, Construction and Commissioning) energy solutions, services and technology. Our f",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4237205",
+   "source": "cpjobs",
+   "title": "I.T. Manager - Infrastructure",
+   "company": "EBRO EXECUTIVE SEARCH LIMITED",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/ebro-executive-search-limited-4237205",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Linux"
+   ],
+   "snippet": "The Job A subsidiary of a renowned Aviation Company Position: I.T. Manager - Infrastructure Responsibilities: Leading the I.T. team to manage I.T. infrastructure - System configuration and optimizatio",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4287035",
+   "source": "cpjobs",
+   "title": "Information Technology Manager (ITO) (Ref:26002UM)",
+   "company": "Hong Kong Metropolitan University",
+   "location": "Ngau Tau Kok",
+   "url": "https://www.cpjobs.com/hk/en/job/information-technology-manager-ito-ref-26002um-4287035",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "IT Management",
+   "skills": [
+    "C#"
+   ],
+   "snippet": "Information Technology Manager (ITO) (Ref: 26002UM) Major Duties and Responsibilities The appointee will be responsible mainly for the following: Managing and supervising a project team and vendors to",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285615",
+   "source": "cpjobs",
+   "title": "IT ASSISTANT SERVICE ENGINEER - MAC Platform / IT solution (Quarry Bay/5 days work)",
+   "company": "JPC TEXSON LTD",
+   "location": "Quarry Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/it-assistant-service-engineer-mac-platform-it-solution-quarry-bay-5-days-work-4285615",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "General IT",
+   "skills": [],
+   "snippet": "COMPANY OVERVIEW We are a Hong Kong-based IT solutions provider with more than 30 years of experience delivering professional IT services in Hong Kong. We support corporate organisations, educational ",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286940",
+   "source": "cpjobs",
+   "title": "IT Infrastructure Support Engineer (Web Systems, Over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286940",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "JavaScript"
+   ],
+   "snippet": "Job description: Liaise with vendors, system maintenance teams, and project teams to deliver technical support for internet websites, the intranet portal, Chatbot, e-forms, office automation, and desk",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285163",
+   "source": "cpjobs",
+   "title": "IT PROJECT MANAGER / SENIOR PROJECT MANAGER - MNC electronic manufacturing group (Kwun Tong)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kwun Tong",
+   "url": "https://www.cpjobs.com/hk/en/job/it-project-manager-senior-project-manager-mnc-electronic-manufacturing-group-kwun-tong-4285163",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "IT Management",
+   "skills": [],
+   "snippet": "JOB DESCRIPTION Lead the planning, delivery, and governance of IT infrastructure, cybersecurity, and digital-transformation projects. Develop and implement practical cybersecurity and access-governanc",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4284936",
+   "source": "cpjobs",
+   "title": "PRE-SALES SOLUTION CONSULTANT – IT CyberSecurity Solutions (Kwun Tong)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kwun Tong",
+   "url": "https://www.cpjobs.com/hk/en/job/pre-sales-solution-consultant-it-cybersecurity-solutions-kwun-tong-4284936",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "COMPANY OVERVIEW We are a subsidiary of a Hong Kong-listed company. Our business is cybersecurity. We help businesses protect themselves from cyber threats and security risks. We provide cybersecurity",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286964",
+   "source": "cpjobs",
+   "title": "Programmer (.NET, C#, $35-40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Eastern District",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286964",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Software Engineering",
+   "skills": [
+    "SQL",
+    "JavaScript",
+    "C#",
+    "REST API"
+   ],
+   "snippet": "Entry level Stable working environment Web services Job Description: Develop and provide on-going maintenance of internet web-based multi-tier systems Conduct program testing, system testing and suppo",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285860",
+   "source": "cpjobs",
+   "title": "SENIOR IT ENGINEER – Microsoft 365 & Infrastructure - MNC electronic manufacturer (Kwun Tong)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kwun Tong",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-it-engineer-microsoft-365-infrastructure-mnc-electronic-manufacturer-kwun-tong-4285860",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Azure"
+   ],
+   "snippet": "Key responsibilities Administer, support, and improve the Microsoft 365 environment, including Exchange Online, Outlook, OneDrive, SharePoint Online, Teams, and Microsoft 365 security settings. Suppor",
+   "query": "cpjobs"
+  },
+  {
    "id": "4287016",
    "source": "cpjobs",
    "title": "SOFTWARE ENGINEERING MANAGER / FIRMWARE MANAGER - ODM electronics manufacturing (Dongguan) 軟件工程經理 / 固件經理 - 電子產品ODM製造商 (東莞)",
    "company": "JPC TEXSON LTD",
    "location": "Within China",
    "url": "https://www.cpjobs.com/hk/en/job/software-engineering-manager-firmware-manager-odm-electronics-manufacturing-dongguan-軟件工程經理-固件經理-電子產品odm製造商-東莞-4287016",
-   "postedDaysAgo": 3,
-   "postedDate": "2026-12-18",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
    "role": "Software Engineering",
    "skills": [],
    "snippet": "ROLE SUMMARY 職位概要 Lead and develop the Software Engineering team 帶領並培養軟件工程團隊 Be the main software and firmware expert for customers 擔任客戶的主要軟件及固件技術專家 Oversee software development from concept to produc",
    "query": "cpjobs"
   },
   {
-   "id": "4286868",
+   "id": "4286941",
    "source": "cpjobs",
-   "title": "IT Support & Web Systems Officer (Full Stack Development, $35-45K)",
+   "title": "System Analyst (Crystal Report & SQL, over $60K)",
    "company": "CL Technical Services Ltd.",
    "location": "Within Hong Kong",
-   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286868",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286941",
    "postedDaysAgo": 4,
    "postedDate": "2026-12-17",
-   "role": "Software Engineering",
+   "role": "Business & Systems Analysis",
    "skills": [
-    "JavaScript",
-    "HTML/CSS"
+    "SQL"
    ],
-   "snippet": "Job Responsibilities: Application & Web Support: Coordinate with vendors, maintenance teams, and project teams to provide technical support for internet websites, intranet portals, chatbots, e-forms, ",
+   "snippet": "Job Duties: To monitor the performance of external contractor for providing support and system enhancement services; To be in charge the assessment, migration, remediation, testing, and deployment of ",
    "query": "cpjobs"
   },
   {
-   "id": "4286867",
+   "id": "4284230",
    "source": "cpjobs",
-   "title": "System Analyst / Specialist (RAG, LLM)",
-   "company": "CL Technical Services Ltd.",
-   "location": "Wanchai",
-   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286867",
+   "title": "TECHNICAL ACCOUNT MANAGER – networking & IT solution (Kwai Fong)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kwai Fong",
+   "url": "https://www.cpjobs.com/hk/en/job/technical-account-manager-networking-it-solution-kwai-fong-4284230",
    "postedDaysAgo": 4,
    "postedDate": "2026-12-17",
-   "role": "AI & Machine Learning",
-   "skills": [
-    "Python",
-    "LangChain",
-    "LLM",
-    "Vector Database"
-   ],
-   "snippet": "Key responsibilities: Analyse user requirements, conduct feasibility studies, and formulate AI-powered automation solutions. Design, develop, implement, test, and maintain AI-powered application syste",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "C OMPANY OVERVIEW We are a boutique-sized integrated IT solutions provider with over 30 years of experience in the technology industry. We began with a strong background in telecommunications products",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4238581",
+   "source": "cpjobs",
+   "title": "Technical Engineer (Security control)",
+   "company": "EBRO EXECUTIVE SEARCH LIMITED",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/ebro-executive-search-limited-4238581",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "The Job A Security System & Services Provider Position: Technical Engineer Responsibilities: Security control system design, project planning, site spuervision, testing & commissioning. Hardware / sof",
    "query": "cpjobs"
   },
   {
@@ -677,14 +1241,165 @@
    "query": "cpjobs"
   },
   {
+   "id": "4284867",
+   "source": "cpjobs",
+   "title": "FIELD SERVICE SYSTEM / NETWORK ENGINEER – European MNC E&M engineering / Power Station / Turnkey Energy Solution (Tuen Mun Power Plant)",
+   "company": "JPC TEXSON LTD",
+   "location": "Tsuen Wan",
+   "url": "https://www.cpjobs.com/hk/en/job/field-service-system-network-engineer-european-mnc-e-m-engineering-power-station-turnkey-energy-solution-tuen-mun-power-plant-4284867",
+   "postedDaysAgo": 5,
+   "postedDate": "2026-12-16",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Python",
+    "SQL",
+    "Bash / Shell",
+    "Linux"
+   ],
+   "snippet": "COMPANY OVERVIEW We are part of a leading European engineering group delivering turnkey EPCC (Engineering, Procurement, Construction and Commissioning) energy solutions, services and technology. Our f",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286868",
+   "source": "cpjobs",
+   "title": "IT Support & Web Systems Officer (Full Stack Development, $35-45K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286868",
+   "postedDaysAgo": 5,
+   "postedDate": "2026-12-16",
+   "role": "Software Engineering",
+   "skills": [
+    "JavaScript",
+    "HTML/CSS"
+   ],
+   "snippet": "Job Responsibilities: Application & Web Support: Coordinate with vendors, maintenance teams, and project teams to provide technical support for internet websites, intranet portals, chatbots, e-forms, ",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286860",
+   "source": "cpjobs",
+   "title": "IT Support Engineer",
+   "company": "HONG KONG COUNCIL FOR ACCREDITATION OF ACADEMIC AND VOCATIONAL QUALIFICATIONS",
+   "location": "Siu Sai Wan",
+   "url": "https://www.cpjobs.com/hk/en/job/it-support-engineer-4286860",
+   "postedDaysAgo": 5,
+   "postedDate": "2026-12-16",
+   "role": "IT Support & Operations",
+   "skills": [
+    "Linux"
+   ],
+   "snippet": "Responsibilies The appointee will be responsible for: End-User & Desktop Support: Provide timely Level 1 and Level 2 helpdesk and on-site technical support to internal staff for PCs, laptops, printers",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286866",
+   "source": "cpjobs",
+   "title": "Junior Programmer (.NET, Microsoft Access, $18-22K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286866",
+   "postedDaysAgo": 5,
+   "postedDate": "2026-12-16",
+   "role": "Software Engineering",
+   "skills": [
+    "SQL",
+    "C#"
+   ],
+   "snippet": "Job Description: To perform system development, implementation, maintenance and support of PC/ End User Computing (EUC) applications; To perform unit testing and user acceptance testing; To maintain a",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4284893",
+   "source": "cpjobs",
+   "title": "PRE-SALES ENGINEER – networking & IT solution (Kwai Fong)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kwai Fong",
+   "url": "https://www.cpjobs.com/hk/en/job/pre-sales-engineer-networking-it-solution-kwai-fong-4284893",
+   "postedDaysAgo": 5,
+   "postedDate": "2026-12-16",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "C OMPANY OVERVIEW We are a boutique-sized integrated IT solutions provider with over 30 years of experience specialising in networking and data communication projects. We provide comprehensive pre-sal",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4237217",
+   "source": "cpjobs",
+   "title": "Senior System Engineer",
+   "company": "EBRO EXECUTIVE SEARCH LIMITED",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/ebro-executive-search-limited-4237217",
+   "postedDaysAgo": 5,
+   "postedDate": "2026-12-16",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Python",
+    "Java",
+    "MySQL",
+    "Redis",
+    "Docker",
+    "Linux"
+   ],
+   "snippet": "The Job Client: A fast-growing I.T. Solution provider specializes in development of network technologies Position: Senior System Engineer Responsibilities: Design and optimization of system operation ",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286869",
+   "source": "cpjobs",
+   "title": "System Administrator / Infrastructure Support Engineer (over $55K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Admiralty",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286869",
+   "postedDaysAgo": 5,
+   "postedDate": "2026-12-16",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Job Responsibilities Administer, maintain, and support IT infrastructure and related facilities, including: Microsoft Windows Domain Controllers Active Directory Windows Servers and Workstations DNS a",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286867",
+   "source": "cpjobs",
+   "title": "System Analyst / Specialist (RAG, LLM)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286867",
+   "postedDaysAgo": 5,
+   "postedDate": "2026-12-16",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "LangChain",
+    "LLM",
+    "Vector Database"
+   ],
+   "snippet": "Key responsibilities: Analyse user requirements, conduct feasibility studies, and formulate AI-powered automation solutions. Design, develop, implement, test, and maintain AI-powered application syste",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285864",
+   "source": "cpjobs",
+   "title": "Systems Engineer",
+   "company": "ASIA AIRFREIGHT TERMINAL CO LTD. AAT",
+   "location": "HK International Airport",
+   "url": "https://www.cpjobs.com/hk/en/job/systems-engineer-4285864",
+   "postedDaysAgo": 5,
+   "postedDate": "2026-12-16",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Duties Provide in-house technical support to company and end-users Ensure data integrity, systems security & compliance with IT policies Support knowledge sharing- ensure technical documentation is up",
+   "query": "cpjobs"
+  },
+  {
    "id": "4286815",
    "source": "cpjobs",
    "title": "Analyst Programmer (Java, SQL, multiple vacancies)",
    "company": "CL Technical Services Ltd.",
    "location": "Tai Wai",
    "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286815",
-   "postedDaysAgo": 5,
-   "postedDate": "2026-12-16",
+   "postedDaysAgo": 6,
+   "postedDate": "2026-12-15",
    "role": "Software Engineering",
    "skills": [
     "SQL",
@@ -695,28 +1410,81 @@
    "query": "cpjobs"
   },
   {
-   "id": "4286796",
+   "id": "4286849",
    "source": "cpjobs",
-   "title": "Senior Full Stack Engineer",
-   "company": "ASK IT Limited",
-   "location": "Within Hong Kong",
-   "url": "https://www.cpjobs.com/hk/en/job/senior-full-stack-engineer-4286796",
+   "title": "Assistant Manager, Cloud Infrastructure",
+   "company": "WEST KOWLOON CULTURAL DISTRICT AUTHORITY",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/assistant-manager-cloud-infrastructure-4286849",
    "postedDaysAgo": 6,
    "postedDate": "2026-12-15",
-   "role": "Software Engineering",
+   "role": "Network & Infrastructure",
    "skills": [
-    "Python",
-    "SQL",
-    "C#",
-    "MySQL",
-    "Redis",
-    "Docker",
-    "Git",
-    "REST API",
-    "React",
-    "Vue.js"
+    "AWS",
+    "Azure"
    ],
-   "snippet": "Responsibilities: Develop core business features for game projects; maintain systems and optimise performance to keep game services running reliably. Design and implement back-end business logic, APIs",
+   "snippet": "The West Kowloon Cultural District Authority welcomes exceptional talent with a passion to realise the vision and mission of making the West Kowloon Cultural District a prime local and international d",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286848",
+   "source": "cpjobs",
+   "title": "Assistant Manager, Network Infrastructure",
+   "company": "WEST KOWLOON CULTURAL DISTRICT AUTHORITY",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/assistant-manager-network-infrastructure-4286848",
+   "postedDaysAgo": 6,
+   "postedDate": "2026-12-15",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "The West Kowloon Cultural District Authority welcomes exceptional talent with a passion to realise the vision and mission of making the West Kowloon Cultural District a prime local and international d",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286813",
+   "source": "cpjobs",
+   "title": "Senior Network Engineer (CCNA, 5 days work, over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286813",
+   "postedDaysAgo": 6,
+   "postedDate": "2026-12-15",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Job Duties: To be responsible for the new headquarters network infrastructure implementation project including site preparation, network cabling, implementation and user acceptance; To be in-charge of",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286816",
+   "source": "cpjobs",
+   "title": "System Analyst (Reporting & Infrastructure)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Yaumatei",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286816",
+   "postedDaysAgo": 6,
+   "postedDate": "2026-12-15",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "SQL"
+   ],
+   "snippet": "Key responsibilities Lead the assessment, migration, remediation, testing, and deployment of existing Crystal Reports to the target reporting platform. Apply strong SQL and data-analysis skills to val",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286854",
+   "source": "cpjobs",
+   "title": "Systems & Security Engineer",
+   "company": "HONG KONG INTERNATIONAL SCHOOL",
+   "location": "Tai Tam",
+   "url": "https://www.cpjobs.com/hk/en/job/systems-security-engineer-4286854",
+   "postedDaysAgo": 6,
+   "postedDate": "2026-12-15",
+   "role": "Security & Risk",
+   "skills": [
+    "Azure",
+    "Linux"
+   ],
+   "snippet": "The Systems & Security Engineer is a hands-on technical role responsible for implementing, administering, maintaining, monitoring, and securing the School's IT infrastructure across on-premises and cl",
    "query": "cpjobs"
   },
   {
@@ -753,6 +1521,95 @@
     "Linux"
    ],
    "snippet": "Key Responsibilities: Participate in the full project lifecycle of IT projects, from requirement gathering and system analysis to development, testing, and production rollout Collaborate with internal",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286558",
+   "source": "cpjobs",
+   "title": "Assistant IT Project Manager / System Analyst (SDLC, over $55K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286558",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Business & Systems Analysis",
+   "skills": [],
+   "snippet": "Key Responsibilities Manage and monitor outsourced smart firefighting IT projects and related activities. Liaise with users and stakeholders to gather, analyze, and refine business requirements. Condu",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286683",
+   "source": "cpjobs",
+   "title": "Cloud Engineer (Alibaba, 5 days work, $30K-$35K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286683",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Cloud & Platform",
+   "skills": [
+    "Linux",
+    "DevOps"
+   ],
+   "snippet": "Stable Working Environment Listed Company 5 days work Job Duties: Provide technical support and troubleshooting for services running on AliCloud, including ECS, OSS, RDS, VPC, SLB, Function Compute, a",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286684",
+   "source": "cpjobs",
+   "title": "Infrastructure Specialist (CISCO, Huawei, over $50K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Chai Wan",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286684",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "load balancers, proxy server Cisco, H3C, Huawei, Fortigate and Solarwinds Few job vacancies Job Description: To be responsible for the new headquarters network infrastructure implementation project in",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286561",
+   "source": "cpjobs",
+   "title": "IT Infrastructure Engineer (Network & Data Centre, Over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286561",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Job description: Provide infrastructure support, including installation, configuration, monitoring, maintenance, and troubleshooting. Maintain data centre facilities and carry out daily operations suc",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286686",
+   "source": "cpjobs",
+   "title": "Network Engineer (Multiple Vacancies, 5 days work, $35K-$40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286686",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Fine-tuning"
+   ],
+   "snippet": "5 days work Stable working environment Competitive Pay Job Duties: Support IT operations with a focus on Network. Troubleshoot and resolve network issues with various brands of firewall, switches, AP.",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286681",
+   "source": "cpjobs",
+   "title": "Network Supervisor / Senior Network Engineer (over $50K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286681",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Key Responsibilities Team Supervision: Lead, guide, and mentor network engineers in daily operations, maintenance, and technical support. Escalation & Troubleshooting: Act as the senior technical esca",
    "query": "cpjobs"
   },
   {
@@ -816,14 +1673,251 @@
    "query": "data analyst Hong Kong posted this week"
   },
   {
+   "id": "4286796",
+   "source": "cpjobs",
+   "title": "Senior Full Stack Engineer",
+   "company": "ASK IT Limited",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-full-stack-engineer-4286796",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Software Engineering",
+   "skills": [
+    "Python",
+    "SQL",
+    "C#",
+    "MySQL",
+    "Redis",
+    "Docker",
+    "Git",
+    "REST API",
+    "React",
+    "Vue.js"
+   ],
+   "snippet": "Responsibilities: Develop core business features for game projects; maintain systems and optimise performance to keep game services running reliably. Design and implement back-end business logic, APIs",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286784",
+   "source": "cpjobs",
+   "title": "Senior Information Technology Manager (Smart Campus) (Ref: 2601076)",
+   "company": "THE EDUCATION UNIVERSITY OF HONG KONG",
+   "location": "Tai Po",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-information-technology-manager-smart-campus-ref-2601076-4286784",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "IT Management",
+   "skills": [
+    "Python",
+    "Data Governance",
+    "Data Analytics",
+    "Machine Learning",
+    "TensorFlow",
+    "LLM",
+    "CI/CD",
+    "React"
+   ],
+   "snippet": "Founded in 1994 and awarded the University title in 2016, The Education University of Hong Kong (EdUHK) is a publicly funded university, dedicated to the advancement of teacher education and related d",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4284076",
+   "source": "cpjobs",
+   "title": "SENIOR IT OFFICER (30K-40K) - Entertainment & Event Management Company (Kwun Tong/5 days work)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kwun Tong",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-it-officer-30k-40k-entertainment-event-management-company-kwun-tong-5-days-work-4284076",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "General IT",
+   "skills": [
+    "Linux"
+   ],
+   "snippet": "KEY RESPONSIBILITIES Manage and update the Company Membership website and mobile app, corporate websites, CRM, live streaming setups and media platform accounts. Provide IT helpdesk support to users i",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286792",
+   "source": "cpjobs",
+   "title": "SENIOR IT TECHNICAL OFFICER / ASSISTANT IT TECHNICAL MANAGER - Microsoft 365, SharePoint, Infrastructure - MNC electronic manufacturing group (Lai Chi Kok)",
+   "company": "JPC TEXSON LTD",
+   "location": "Lai Chi Kok",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-it-technical-officer-assistant-it-technical-manager-microsoft-365-sharepoint-infrastructure-mnc-electronic-manufacturing-group-lai-chi-kok-4286792",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Azure"
+   ],
+   "snippet": "JOB DESCRIPTION Take full responsibility for the Microsoft 365 environment, including Exchange Online, SharePoint, OneDrive and Teams. Manage SharePoint sites, permissions and document management. Des",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286687",
+   "source": "cpjobs",
+   "title": "Senior System Analyst / Consultant (Student Information Systems)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286687",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Business & Systems Analysis",
+   "skills": [
+    "SQL"
+   ],
+   "snippet": "School / Campus support ERP system - Oracle / Peoplesoft Permenant position Key Responsibilities End-to-End Student Lifecycle Delivery: Lead functional workshops, requirement gathering, and fit-gap an",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286562",
+   "source": "cpjobs",
+   "title": "Systems & Infrastructure Engineer (over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286562",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Linux"
+   ],
+   "snippet": "Job Duties: Design, implement and manage server infrastructure. Provide technical support including system programming, configuration management, system monitoring, change management, troubleshooting,",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286685",
+   "source": "cpjobs",
+   "title": "Systems Engineer (Infrastructure & Support, Wanchai, over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286685",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "JavaScript",
+    "HTML/CSS"
+   ],
+   "snippet": "Government Project Office Automation 5 days' work, Medical Coverage Job Responsibilities: Coordinate with vendors, system maintenance teams, and project teams to deliver technical support for websites",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4239421",
+   "source": "cpjobs",
+   "title": "(Assistant) Sales Manager - Data Center products/solutions",
+   "company": "EBRO EXECUTIVE SEARCH LIMITED",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/ebro-executive-search-limited-4239421",
+   "postedDaysAgo": 9,
+   "postedDate": "2026-12-12",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "The Job Client: A Data Center products & solutions provider Position: Sales Manager / Assistant Sales Manager Responsibilities: Business development for data center solutions and associated IT & engin",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4236449",
+   "source": "cpjobs",
+   "title": "Analyst Programmer / Web Application Developer",
+   "company": "EBRO EXECUTIVE SEARCH LIMITED",
+   "location": "Not Specified",
+   "url": "https://www.cpjobs.com/hk/en/job/ebro-executive-search-limited-4236449",
+   "postedDaysAgo": 9,
+   "postedDate": "2026-12-12",
+   "role": "Software Engineering",
+   "skills": [
+    "SQL",
+    "Java",
+    "JavaScript",
+    "Bash / Shell",
+    "MySQL",
+    "Linux",
+    "HTML/CSS"
+   ],
+   "snippet": "The Job Client: 1) A Telecommunication Service Provider, 2) An award-winning I.T. Solution Provider Position: Analyst programmer / Web Application Developer Responsibilities: Gather user requirements,",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286075",
+   "source": "cpjobs",
+   "title": "Data Centre & Infrastructure Engineer / IT Operations Engineer (over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286075",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Linux"
+   ],
+   "snippet": "Job Duties: Provide daily support, maintenance, troubleshooting, and monitoring of IT infrastructure systems. Perform data centre operations, including hardware installation, cabling, equipment replac",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286074",
+   "source": "cpjobs",
+   "title": "Data Centre Operator / Computer Operator ($20K - $23K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286074",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Stable working environment Form 5 graduated or above shift duty is required Key Responsibilities Facility Monitoring: Oversee data center infrastructure including power, cooling, fire suppression syst",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286077",
+   "source": "cpjobs",
+   "title": "IT Security Specialist (CISSP, Multiple Vacancies, over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286077",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "5 days work Competitive Pay Stable working environment Job Duties: To establish and enforce internal IT security controls; To manage and monitor the conduct of SRAA, PIA as well as other activities co",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285992",
+   "source": "cpjobs",
+   "title": "Lead Solution Architect / Enterprise Architect (Student Information System)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tai Kok Tsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285992",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
+   "role": "General IT",
+   "skills": [],
+   "snippet": "Key Responsibilities Lead solution architecture design across enterprise application projects Manage and mentor a team of Solution Architects Translate business requirements into scalable solution str",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285993",
+   "source": "cpjobs",
+   "title": "Network Engineer (Perm, 5 days work, $42K-$43K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tung Chung",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285993",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Job Duties: Provide technical support for senior technical staff to manage multiple-brand switches, firewalls, VPNs and any other network infrastructure; Technical support for Internet, Intranet, LAN ",
+   "query": "cpjobs"
+  },
+  {
    "id": "4286263",
    "source": "cpjobs",
    "title": "Programmer",
    "company": "AFSC OPERATIONS LIMITED",
    "location": "HK International Airport",
    "url": "https://www.cpjobs.com/hk/en/job/programmer-4286263",
-   "postedDaysAgo": 9,
-   "postedDate": "2026-12-12",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
    "role": "Software Engineering",
    "skills": [
     "SQL",
@@ -837,22 +1931,71 @@
    "query": "cpjobs"
   },
   {
-   "id": "4285749",
+   "id": "4285994",
    "source": "cpjobs",
-   "title": "AI Engineer / AI Specialist (AI development and digital transformation)",
+   "title": "Security Operations Center (SOC) Engineer (Multiple vacancies, $20-28K)",
    "company": "CL Technical Services Ltd.",
    "location": "Within Hong Kong",
-   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285749",
-   "postedDaysAgo": 11,
-   "postedDate": "2026-12-10",
-   "role": "AI & Machine Learning",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285994",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
+   "role": "Security & Risk",
    "skills": [
-    "Python",
-    "LLM",
-    "Generative AI",
-    "AI Agents"
+    "Fine-tuning",
+    "AWS",
+    "Azure",
+    "Linux"
    ],
-   "snippet": "Key Responsibilities Design, develop, and maintain AI applications and intelligent automation solutions. Build and implement Generative AI and Large Language Model (LLM)-based applications. Develop AI",
+   "snippet": "Key Responsibilities Real-Time Alert Triage & Monitoring: Continuously monitor, triage, and escalate security events across on-premise and cloud infrastructure using SIEM, SOAR, and EDR/XDR platforms.",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286079",
+   "source": "cpjobs",
+   "title": "Security Operations Center (SOC) Engineer (Multiple vacancies, $20-28K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286079",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
+   "role": "Security & Risk",
+   "skills": [
+    "Fine-tuning",
+    "AWS",
+    "Azure",
+    "Linux"
+   ],
+   "snippet": "Multiple vacancies Shift duty (7X24 environment) Cyber defense team Key Responsibilities Real-Time Alert Triage & Monitoring: Continuously monitor, triage, and escalate security events across on-premi",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286078",
+   "source": "cpjobs",
+   "title": "Senior Cybersecurity Analyst (Over $58K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286078",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "5 Days Work Stable working environment Medical Coverage Job Description: Establish and enforce internal IT security controls. Manage and monitor the execution of SRAAs, PIAs, and other activities carr",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4286497",
+   "source": "cpjobs",
+   "title": "SENIOR IT OFFICER (30K-40K) – server, network, cybersecurity, website & mobile app mgt - event & entertainment co (Kowloon Bay/5 days work)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-it-officer-30k-40k-server-network-cybersecurity-website-mobile-app-mgt-event-entertainment-co-kowloon-bay-5-days-work-4286497",
+   "postedDaysAgo": 10,
+   "postedDate": "2026-12-11",
+   "role": "Security & Risk",
+   "skills": [
+    "Linux"
+   ],
+   "snippet": "KEY RESPONSIBILITIES Website management and mobile apps management, including the Company Membership website and mobile app and the corporate websites. Manage and update CRM, live streaming setups and",
    "query": "cpjobs"
   },
   {
@@ -874,14 +2017,248 @@
    "query": "cpjobs"
   },
   {
+   "id": "4285908",
+   "source": "cpjobs",
+   "title": "Backup & Recovery System Engineer (Listed company, $25-30K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285908",
+   "postedDaysAgo": 11,
+   "postedDate": "2026-12-10",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Key Responsibilities Platform Administration: Maintain, upgrade, and patch enterprise BRS platforms, specifically Veritas NetBackup, Huawei OceanProtect, and Veeam. Backup Migrations: Collaborate with",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285981",
+   "source": "cpjobs",
+   "title": "Information Technology Manager (Cybersecurity and Network) (Ref. No.: 26270193)",
+   "company": "HONG KONG BAPTIST UNIVERSITY",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/information-technology-manager-cybersecurity-and-network-ref-no-26270193-4285981",
+   "postedDaysAgo": 11,
+   "postedDate": "2026-12-10",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "SCHOOL OF CONTINUING EDUCATION The School of Continuing Education, one of the seven Faculties/Schools of the University and a major provider of continuing and professional education in Hong Kong, offe",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285910",
+   "source": "cpjobs",
+   "title": "Lead Solution Architect / Enterprise Architect (over $80K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tai Kok Tsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285910",
+   "postedDaysAgo": 11,
+   "postedDate": "2026-12-10",
+   "role": "General IT",
+   "skills": [],
+   "snippet": "Key Responsibilities Lead solution architecture design across enterprise application projects Manage and mentor a team of Solution Architects Translate business requirements into scalable solution str",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285905",
+   "source": "cpjobs",
+   "title": "Project Team Lead (Banking, Infrastructure, 5 days work, $30K-$35K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285905",
+   "postedDaysAgo": 11,
+   "postedDate": "2026-12-10",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Job Duties: Plan and coordinate workplace improvement and BAU activities Manage communication among the customer, internal teams, vendors and other stakeholders Coordinate follow-up actions, maintain ",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4283354",
+   "source": "cpjobs",
+   "title": "SALES MANAGER — mechanical hardware & component of computer server & rack system manufacturer (Kwai Fong)",
+   "company": "JPC TEXSON LTD",
+   "location": "Kwai Fong",
+   "url": "https://www.cpjobs.com/hk/en/job/sales-manager-mechanical-hardware-component-of-computer-server-rack-system-manufacturer-kwai-fong-4283354",
+   "postedDaysAgo": 11,
+   "postedDate": "2026-12-10",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "COMPANY OVERVIEW We are an established precision manufacturing group with more than four decades of experience in mechanical engineering, advanced manufacturing, and end-to-end production services. We",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285906",
+   "source": "cpjobs",
+   "title": "Senior Infrastructure Engineer (Linux, Over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285906",
+   "postedDaysAgo": 11,
+   "postedDate": "2026-12-10",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "Linux"
+   ],
+   "snippet": "Job description: Design, deploy, and maintain server infrastructure. Deliver technical support across system programming, configuration management, system monitoring, change management, and troublesho",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285904",
+   "source": "cpjobs",
+   "title": "System Engineer (Backup & Recovery System)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285904",
+   "postedDaysAgo": 11,
+   "postedDate": "2026-12-10",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "Key responsibilities: Support, upgrade and patch BRS platforms, including NetBackup, Huawei OceanProtect and Veeam. Assist the BRS team lead in arranging schedules for backup job migrations. Perform b",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285909",
+   "source": "cpjobs",
+   "title": "Web Application Support Engineer (J2EE, Cloud, Over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285909",
+   "postedDaysAgo": 11,
+   "postedDate": "2026-12-10",
+   "role": "IT Support & Operations",
+   "skills": [
+    "Java",
+    "JavaScript"
+   ],
+   "snippet": "Job Description: Support the implementation, ongoing maintenance, and system enhancement of e-Services and related internal systems, and monitor the performance of external contractors. Support the pa",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285815",
+   "source": "cpjobs",
+   "title": "Java Programmer / Software Engineer (Multiple vacancies)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsuen Wan",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285815",
+   "postedDaysAgo": 12,
+   "postedDate": "2026-12-09",
+   "role": "Software Engineering",
+   "skills": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Angular",
+    "Vue.js",
+    "Node.js"
+   ],
+   "snippet": "Key responsibilities: Assist with the development and enhancement of the unified e-Consent platform. Support the digitisation of paper forms through Optical Character Recognition (OCR) technologies. U",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285890",
+   "source": "cpjobs",
+   "title": "Research Assistant (AI and Educational Technology)",
+   "company": "THE HONG KONG  UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+   "location": "Sai Kung",
+   "url": "https://www.cpjobs.com/hk/en/job/research-assistant-ai-and-educational-technology-4285890",
+   "postedDaysAgo": 12,
+   "postedDate": "2026-12-09",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "Statistics",
+    "Data Analytics",
+    "Hugging Face",
+    "LLM",
+    "NLP",
+    "Prompt Engineering",
+    "Git"
+   ],
+   "snippet": "Job Title: Research Assistant (AI and Educational Technology) Department: Center for Language Education Job ID: 197652 Job Posting Details The Center is looking for a motivated, technically capable Re",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285900",
+   "source": "cpjobs",
+   "title": "Temporary Officer – Information Technology (Systems Management)",
+   "company": "Hong Kong Examinations and Assessment Authority",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/temporary-officer-information-technology-systems-management-4285900",
+   "postedDaysAgo": 12,
+   "postedDate": "2026-12-09",
+   "role": "IT Management",
+   "skills": [
+    "DevOps",
+    "HTML/CSS"
+   ],
+   "snippet": "The Hong Kong Examinations and Assessment Authority (HKEAA) is an independent and not-for-profit statutory body which administers public examinations in Hong Kong. In addition to the Hong Kong Diploma",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285749",
+   "source": "cpjobs",
+   "title": "AI Engineer / AI Specialist (AI development and digital transformation)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285749",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "LLM",
+    "Generative AI",
+    "AI Agents"
+   ],
+   "snippet": "Key Responsibilities Design, develop, and maintain AI applications and intelligent automation solutions. Build and implement Generative AI and Large Language Model (LLM)-based applications. Develop AI",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285791",
+   "source": "cpjobs",
+   "title": "Assistant Information Technology Manager (Application Development & Delivery) (ref no.: 26270185)",
+   "company": "Hong Kong Baptist University",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/assistant-information-technology-manager-application-development-delivery-ref-no-26270185-4285791",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "IT Management",
+   "skills": [
+    "CI/CD",
+    "DevOps"
+   ],
+   "snippet": "SCHOOL OF CONTINUING EDUCATION The School of Continuing Education (SCE), one of the seven Faculties/Schools of Hong Kong Baptist University (HKBU) and a major provider of continuing and professional e",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285743",
+   "source": "cpjobs",
+   "title": "Cloud Infrastructure Engineer (over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285743",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "AWS",
+    "Azure",
+    "Linux"
+   ],
+   "snippet": "Key Responsibilities: Design, implement, and manage cloud infrastructure in line with organisational requirements and industry best practices Provide technical support covering system programming, con",
+   "query": "cpjobs"
+  },
+  {
    "id": "4239275",
    "source": "cpjobs",
    "title": "Data Engineer (Strong VBA / ACCESS)",
    "company": "EBRO EXECUTIVE SEARCH LIMITED",
    "location": "Within Hong Kong",
    "url": "https://www.cpjobs.com/hk/en/job/ebro-executive-search-limited-4239275",
-   "postedDaysAgo": 11,
-   "postedDate": "2026-12-10",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
    "role": "Data Engineering",
    "skills": [
     "VBA",
@@ -892,139 +2269,165 @@
    "query": "cpjobs"
   },
   {
+   "id": "4285746",
+   "source": "cpjobs",
+   "title": "Deskside Support Engineer (O365, Wan Chai, $24K-$25K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285746",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "IT Support & Operations",
+   "skills": [],
+   "snippet": "5 days work Competitive Pay Stable working environment Job Duties: Provide end-user computing (EUC) support for desktop, laptop, mobile devices, and workplace technologies. Support and maintain Micros",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285790",
+   "source": "cpjobs",
+   "title": "Information Technology Manager (Application Delivery) (Ref. no.: 26270316)",
+   "company": "Hong Kong Baptist University",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/information-technology-manager-application-delivery-ref-no-26270316-4285790",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "IT Management",
+   "skills": [
+    "Python",
+    "SQL",
+    "Java",
+    "ETL",
+    "REST API"
+   ],
+   "snippet": "SCHOOL OF CONTINUING EDUCATION The School of Continuing Education (SCE), one of the seven Faculties/Schools of Hong Kong Baptist University (HKBU) and a major provider of continuing and professional e",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285747",
+   "source": "cpjobs",
+   "title": "Infrastructure Project Team Lead (Banking, 5 days' work, $30K-$35K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285747",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "Network & Infrastructure",
+   "skills": [],
+   "snippet": "5 days work Competitive Pay Stable working environment Job Duties: Plan and coordinate workplace improvement and BAU activities Manage communication among the customer, internal teams, vendors and oth",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4239912",
+   "source": "cpjobs",
+   "title": "IT Infrastructure Engineer",
+   "company": "EBRO EXECUTIVE SEARCH LIMITED",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/ebro-executive-search-limited-4239912",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "AWS",
+    "Azure",
+    "Linux"
+   ],
+   "snippet": "The job Client: A listed Company Position: IT Infrastructure Engineer Responsibilities: Maintain and optimize the company&rsquo;s WAN, LAN, and Wi-Fi infrastructure Design and implement firewall solut",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285740",
+   "source": "cpjobs",
+   "title": "IT Security Specialist (Admiralty, over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Admiralty",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285740",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "Job Duties: Enhance, support and monitor threats and suspicious events of IT security infrastructure including but not limited to end-point protection solution, end-point / network detection and respo",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285745",
+   "source": "cpjobs",
+   "title": "IT Security Specialist (Admiralty, over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Admiralty",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285745",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "Security & Risk",
+   "skills": [],
+   "snippet": "5 days work Competitive Pay Stable working environment Job Duties: Enhance, support and monitor threats and suspicious events of IT security infrastructure including but not limited to end-point prote",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4285741",
+   "source": "cpjobs",
+   "title": "Lead Technical Architect (Cloud, AI, Over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kwun Tong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285741",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "DevOps",
+    "Agile / Scrum"
+   ],
+   "snippet": "Job description: Design and develop clinical products across multiple platforms. Lead product development teams and provide direction. Serve as a technical advisor and influential technical voice. Eng",
+   "query": "cpjobs"
+  },
+  {
    "id": "4285748",
    "source": "cpjobs",
    "title": "Principal Software Engineer / Technical Architect ($60-70K)",
    "company": "CL Technical Services Ltd.",
    "location": "Kowloon Bay",
    "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285748",
-   "postedDaysAgo": 11,
-   "postedDate": "2026-12-10",
+   "postedDaysAgo": 13,
+   "postedDate": "2026-12-08",
    "role": "Software Engineering",
    "skills": [],
    "snippet": "Micro services development Competitive salary AI knowledge Duties: Products design and development across various platforms. Lead and provide guidance to product development teams. Act as a technical ",
    "query": "cpjobs"
   },
   {
-   "id": "4285711",
+   "id": "4285742",
    "source": "cpjobs",
-   "title": "Application Engineering Lead",
-   "company": "CONSTRUCTION INDUSTRY COUNCIL",
-   "location": "Within Hong Kong",
-   "url": "https://www.cpjobs.com/hk/en/job/application-engineering-lead-4285711",
-   "postedDaysAgo": 12,
-   "postedDate": "2026-12-09",
-   "role": "Software Engineering",
-   "skills": [],
-   "snippet": "The applicant must possess: recognized degree in Information Systems, Computer Science, Software Engineering, or other related disciplines. a minimum of 10 years of relevant experience in application ",
-   "query": "cpjobs"
-  },
-  {
-   "id": "4285379",
-   "source": "cpjobs",
-   "title": "Data Engineer",
-   "company": "ANGLO-EASTERN SHIP MANAGEMENT LTD",
-   "location": "Within Hong Kong",
-   "url": "https://www.cpjobs.com/hk/en/job/anglo-eastern-ship-management-ltd-4285379",
-   "postedDaysAgo": 12,
-   "postedDate": "2026-12-09",
-   "role": "Data Engineering",
-   "skills": [
-    "SQL",
-    "Data Modeling",
-    "ETL",
-    "Data Pipelines",
-    "Data Governance",
-    "Data Quality"
-   ],
-   "snippet": "Design, develop, and maintain data integration, transformation, and loading processes supporting enterprise reporting and analytics requirements. Support existing SQL Server databases, ETL processes, ",
-   "query": "cpjobs"
-  },
-  {
-   "id": "4285499",
-   "source": "cpjobs",
-   "title": "Java Programmer / Software Developer ($33K - $50K)",
-   "company": "CL Technical Services Ltd.",
-   "location": "Yaumatei",
-   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285499",
-   "postedDaysAgo": 12,
-   "postedDate": "2026-12-09",
-   "role": "Software Engineering",
-   "skills": [
-    "Java",
-    "JavaScript",
-    "TypeScript",
-    "Data Analytics",
-    "React",
-    "HTML/CSS",
-    "Agile / Scrum"
-   ],
-   "snippet": "Key Responsibilities Design and develop innovative web application systems that meet organizational needs. Build and integrate system interfaces to ensure seamless communication between departmental p",
-   "query": "cpjobs"
-  },
-  {
-   "id": "4285505",
-   "source": "cpjobs",
-   "title": "Java Programmer / Software Developer ($33K - $48K)",
-   "company": "CL Technical Services Ltd.",
-   "location": "Within Hong Kong",
-   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285505",
-   "postedDaysAgo": 13,
-   "postedDate": "2026-12-08",
-   "role": "Software Engineering",
-   "skills": [
-    "Java",
-    "JavaScript",
-    "Data Analytics",
-    "HTML/CSS",
-    "Agile / Scrum"
-   ],
-   "snippet": "Key Responsibilities Design and develop innovative web application systems that meet organizational needs. Build and integrate system interfaces to ensure seamless communication between departmental p",
-   "query": "cpjobs"
-  },
-  {
-   "id": "4285532",
-   "source": "cpjobs",
-   "title": "Senior Cloud Engineer (Private & public cloud, over $58K)",
+   "title": "System Analyst (Linux, x86, over $58K)",
    "company": "CL Technical Services Ltd.",
    "location": "Kowloon Bay",
-   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285532",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285742",
    "postedDaysAgo": 13,
    "postedDate": "2026-12-08",
-   "role": "Cloud & Platform",
+   "role": "Business & Systems Analysis",
    "skills": [
-    "AWS",
-    "Azure",
     "Linux"
    ],
-   "snippet": "Linux administration Private Cloud security System programming Job Duties: Design, implement and manage cloud infrastructure. Provide technical support including system programming, configuration mana",
+   "snippet": "Key responsibilities Design, implement and manage server infrastructure. Provide technical support covering system programming, configuration management, system monitoring, change management and troub",
    "query": "cpjobs"
   },
   {
-   "id": "4285506",
+   "id": "4285793",
    "source": "cpjobs",
-   "title": "Senior DevOps Engineer/ OpenShift Platform Engineer (over $60K)",
-   "company": "CL Technical Services Ltd.",
+   "title": "Systems Analyst (Application Development & Support) (Ref. no.: 26270115)",
+   "company": "Hong Kong Baptist University",
    "location": "Within Hong Kong",
-   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285506",
+   "url": "https://www.cpjobs.com/hk/en/job/systems-analyst-application-development-support-ref-no-26270115-4285793",
    "postedDaysAgo": 13,
    "postedDate": "2026-12-08",
-   "role": "Cloud & Platform",
+   "role": "Business & Systems Analysis",
    "skills": [
+    "Python",
+    "SQL",
     "Java",
-    "Data Visualization",
-    "Azure",
-    "Docker",
-    "Kubernetes",
-    "Terraform",
-    "Linux",
-    "Git",
-    "CI/CD",
-    "Microservices",
-    "DevOps",
-    "Spring Boot"
+    "Bash / Shell",
+    "REST API",
+    "DevOps"
    ],
-   "snippet": "Job Duties: Gather business and technical requirements, perform system analysis, and prepare functional and technical specifications. Deploy, configure, operate, and troubleshoot applications and serv",
+   "snippet": "SCHOOL OF CONTINUING EDUCATION The School of Continuing Education (SCE), one of the seven Faculties/Schools of Hong Kong Baptist University (HKBU) and a major provider of continuing and professional e",
    "query": "cpjobs"
   },
   {
@@ -1045,7 +2448,7 @@
     "Generative AI",
     "AI Agents"
    ],
-   "snippet": "Applicants are welcome to submit application at the HKPC e-Recruitment System (careers.hkpc.org) in 1 week from the posting date. Recruitment will continue until the position is filled.",
+   "snippet": "",
    "query": "data analyst Hong Kong posted this week"
   },
   {
@@ -1067,6 +2470,74 @@
    ],
    "snippet": "The Department The Investment Risk Department is an integral part of the Investment Office as is deeply involved in the investment management process. The department is responsible for providing an in",
    "query": "senior data analyst Hong Kong hiring now"
+  },
+  {
+   "id": "4284925",
+   "source": "cpjobs",
+   "title": "Assistant Director of Information Technology (Digital Transformation) (ITO) (Ref: 26002PG)",
+   "company": "Hong Kong Metropolitan University",
+   "location": "Ngau Tau Kok",
+   "url": "https://www.cpjobs.com/hk/en/job/assistant-director-of-information-technology-digital-transformation-ito-ref-26002pg-4284925",
+   "postedDaysAgo": 21,
+   "postedDate": "2026-11-30",
+   "role": "IT Management",
+   "skills": [
+    "C#",
+    "Data Quality"
+   ],
+   "snippet": "We are now looking for a suitable person to fill the following position in the Information Technology Office : Assistant Director of Information Technology (Digital Transformation) (ITO) (Ref: 26002PG",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4284926",
+   "source": "cpjobs",
+   "title": "Assistant Director of Information Technology (Management Information Systems) (ITO) (Ref: 26002PF)",
+   "company": "Hong Kong Metropolitan University",
+   "location": "Ngau Tau Kok",
+   "url": "https://www.cpjobs.com/hk/en/job/assistant-director-of-information-technology-management-information-systems-ito-ref-26002pf-4284926",
+   "postedDaysAgo": 21,
+   "postedDate": "2026-11-30",
+   "role": "IT Management",
+   "skills": [
+    "C#"
+   ],
+   "snippet": "We are now looking for a suitable person to fill the following position in the Information Technology Office : Assistant Director of Information Technology (Management Information Systems) (ITO) (Ref:",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4284927",
+   "source": "cpjobs",
+   "title": "Senior Information Technology Manager (Digital Transformation) (ITO) (Ref: 26002P0)",
+   "company": "Hong Kong Metropolitan University",
+   "location": "Ngau Tau Kok",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-information-technology-manager-digital-transformation-ito-ref-26002p0-4284927",
+   "postedDaysAgo": 21,
+   "postedDate": "2026-11-30",
+   "role": "IT Management",
+   "skills": [
+    "C#",
+    "AI Agents"
+   ],
+   "snippet": "We are now looking for a suitable person to fill the following position in the Information Technology Office : Senior Information Technology Manager (Digital Transformation) (ITO) (Ref: 26002P0) Major",
+   "query": "cpjobs"
+  },
+  {
+   "id": "4284735",
+   "source": "cpjobs",
+   "title": "Assistant Manager - IT Infrastructure Engineering",
+   "company": "MTR Corporation Limited 香港鐵路有限公司",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/assistant-manager-it-infrastructure-engineering-4284735",
+   "postedDaysAgo": 24,
+   "postedDate": "2026-11-27",
+   "role": "Network & Infrastructure",
+   "skills": [
+    "SQL",
+    "Data Visualization",
+    "Data Analytics"
+   ],
+   "snippet": "Responsibilities Lead a team of Information Technology professionals to design, implement and support Server and Database systems including Microsoft Windows Servers, Microsoft SQL Cluster & Always-On",
+   "query": "cpjobs"
   },
   {
    "id": "4284748",
@@ -1200,7 +2671,7 @@
    "postedDate": "2026-11-21",
    "role": "Data Analyst & BI",
    "skills": [],
-   "snippet": "It sits at the centre of our institutional business, working directly with",
+   "snippet": "This role owns those programs end to end: designing them, modelling what",
    "query": "data analyst Hong Kong posted this week"
   },
   {
@@ -1233,6 +2704,20 @@
     "Python",
     "Java"
    ],
+   "snippet": "",
+   "query": "senior data analyst Hong Kong hiring now"
+  },
+  {
+   "id": "4129288753",
+   "source": "LinkedIn",
+   "title": "Agency Data Science, Consultant (Manager Level)",
+   "company": "AIA Hong Kong and Macau Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/agency-data-science-consultant-manager-level-at-aia-hong-kong-and-macau-4129288753",
+   "postedDaysAgo": 60,
+   "postedDate": "2026-10-22",
+   "role": "Data Science",
+   "skills": [],
    "snippet": "",
    "query": "senior data analyst Hong Kong hiring now"
   },
@@ -1318,11 +2803,8 @@
    "postedDaysAgo": 180,
    "postedDate": "2026-06-24",
    "role": "Data Analyst & BI",
-   "skills": [
-    "Machine Learning",
-    "Deep Learning"
-   ],
-   "snippet": "Job DescriptionNeuron is seeking a highly analytical and detail-oriented Data Analyst to join our team. In this exciting role, you'll play a key role in extracting valuable knowledge from research dat",
+   "skills": [],
+   "snippet": "Job DescriptionNeuron is seeking a highly analytical and detail-oriented Data Analyst to join our team.",
    "query": "data analyst Hong Kong posted this week"
   },
   {
@@ -1336,8 +2818,31 @@
    "postedDate": "2026-05-25",
    "role": "Data Analyst & BI",
    "skills": [],
-   "snippet": "Analyst / Associate – Client Solutions & Analytics PIMCO is seeking an Associate to",
+   "snippet": "The Analyst/Associate will assist Strategists in the group in running analysis on",
    "query": "data analyst Hong Kong posted this week"
+  },
+  {
+   "id": "4040643614",
+   "source": "LinkedIn",
+   "title": "Business Analytics - Customer Onboarding & Review Team, Institutional Banking Group",
+   "company": "DBS Bank",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/business-analytics-customer-onboarding-review-team-institutional-banking-group-at-dbs-bank-4040643614",
+   "postedDaysAgo": 210,
+   "postedDate": "2026-05-25",
+   "role": "Data Analyst & BI",
+   "skills": [
+    "Python",
+    "SAS",
+    "VBA",
+    "Excel",
+    "Data Modeling",
+    "Data Visualization",
+    "Statistics",
+    "Data Analytics"
+   ],
+   "snippet": "",
+   "query": "senior data analyst Hong Kong hiring now"
   },
   {
    "id": "3998660435",
@@ -1401,7 +2906,7 @@
    "skills": [
     "Data Analytics"
    ],
-   "snippet": "He / She also helps to provide strategic insights backed by data and develop relevant tools / reports to measure sales performance and campaign effectiveness.Roles And ResponsibilitiesPremium Financin",
+   "snippet": "So if you believe in inspiring a better future, read on.About The RoleThe jobholder is responsible for driving High Net Worth (HNW) customers' sales growth through handling the premium financing case ",
    "query": "senior data analyst Hong Kong hiring now"
   },
   {
@@ -1607,7 +3112,7 @@
    "skills": [
     "Data Analytics"
    ],
-   "snippet": "This role involves setting up the structure for marketing analytics and reporting,",
+   "snippet": "Join the Qantas Group Asia Marketing team as a Marketing Intern specializing in Data",
    "query": "data analyst Hong Kong posted this week"
   },
   {
@@ -1630,7 +3135,7 @@
     "Statistics",
     "Data Analytics"
    ],
-   "snippet": "You will have the opportunity to thrive alongside the company through equity options. If you're ready to take your career to the next level and assume a larger role, we look forward to meeting you! As",
+   "snippet": "Join SleekFlow, a thriving SaaS startup that is experiencing rapid growth globally thanks to the support of renowned investors like Alibaba Entrepreneurs Fund and Tiger Global. Our mission is to devel",
    "query": "senior data analyst Hong Kong hiring now"
   },
   {
@@ -1658,7 +3163,7 @@
    "postedDate": "2024-12-21",
    "role": "Data Science",
    "skills": [],
-   "snippet": "Reporting ... the ... and ... revenue ... for",
+   "snippet": "to the ... AM Asia Head ... Analytics, the Senior ... take a leading ... in developing ... managing world class, robust ... revenue generating, advanced ... program for the Retirement",
    "query": "senior data analyst Hong Kong hiring now"
   },
   {
