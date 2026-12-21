@@ -68,6 +68,16 @@ if (!files.length) {
       else ok.push(`${site}: ${n} ads (cap ${MAX_PER_SITE}).`);
     }
 
+    // cpjobs is an extra source. A failed read is a warning, not a failure.
+    const cp = s.cpjobs || null;
+    if (!cp) warns.push("cpjobs: no record in today's snapshot (run the scrape again).");
+    else if ((cp.errors || []).length) {
+      const codes = [...new Set(cp.errors.map((e) => e.code))].join(", ");
+      warns.push(`cpjobs: ${cp.errors.length} read error(s) [${codes}]. Other data is kept.`);
+    } else if (!(cp.perQuery || []).length) {
+      warns.push("cpjobs: no result pages read in today's snapshot.");
+    } else ok.push(`cpjobs: ${bySite.cpjobs || 0} ads from ${cp.perQuery.length} result pages, no errors.`);
+
     // Jobsdb is an extra source. A blocked read is a warning, not a failure.
     const jd = s.jobsdb || null;
     if (!jd) warns.push("Jobsdb: no record in today's snapshot (run the scrape again).");
