@@ -1,8 +1,8 @@
 name: Daily job log
 
 # Runs every day at 08:15 Hong Kong time (00:15 UTC) and can be started by hand
-# from the Actions tab. It scrapes LinkedIn public job ads, rebuilds the page
-# data, checks the result, and commits the new day to this repository.
+# from the Actions tab. It reads LinkedIn and Jobsdb public job ads, rebuilds
+# the page data, checks the result, and commits the new day to this repository.
 on:
   schedule:
     - cron: "15 0 * * *"
@@ -27,6 +27,16 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      # Jobsdb answers plain HTTP clients with a bot check, so its pages are
+      # read in a headless browser. When this step fails, the scrape skips
+      # Jobsdb and keeps the LinkedIn data.
+      - name: Install the browser for Jobsdb
+        run: npx playwright install --with-deps chromium
+        continue-on-error: true
 
       - name: Install agent-reach
         run: |
