@@ -1,0 +1,52 @@
+name: Daily job log
+
+# Runs every day at 08:15 Hong Kong time (00:15 UTC) and can be started by hand
+# from the Actions tab. It scrapes LinkedIn public job ads, rebuilds the page
+# data, checks the result, and commits the new day to this repository.
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-job-log
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Get the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install agent-reach
+        run: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.local/bin:$PATH"
+          uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip
+          agent-reach setup
+
+      - name: Scrape, build and check
+        run: node scripts/scheduler.mjs --once
+
+      - name: Save the new day to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots public/data/insights.json data/daily-log.txt
+          if git diff --cached --quiet; then
+            echo "No data change to save."
+          else
+            git commit -m "Daily job log: $(TZ=Asia/Hong_Kong date +%F)"
+            git push
+          fi
