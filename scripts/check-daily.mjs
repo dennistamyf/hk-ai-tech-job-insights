@@ -16,6 +16,8 @@ const hkDate = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Hong_Ko
 const TODAY = hkDate(new Date());
 const problems = [];
 const ok = [];
+const warns = [];
+const MAX_PER_SITE = 200;
 
 const files = existsSync(SNAPSHOTS)
   ? (await readdir(SNAPSHOTS)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort()
@@ -58,6 +60,24 @@ if (!files.length) {
     if (!missing.length && !(s.errors || []).length) ok.push(`All ${all.length} queries have a result in today's snapshot, no errors.`);
     ok.push(`Today's snapshot has ${s.jobs.length} unique ads in scope.`);
 
+    // One cap per job site: no site may add more than MAX_PER_SITE ads.
+    const bySite = {};
+    for (const j of s.jobs) bySite[j.source || "LinkedIn"] = (bySite[j.source || "LinkedIn"] || 0) + 1;
+    for (const [site, n] of Object.entries(bySite)) {
+      if (n > MAX_PER_SITE) problems.push(`Today's snapshot: ${n} ads from ${site}; the cap is ${MAX_PER_SITE} per site.`);
+      else ok.push(`${site}: ${n} ads (cap ${MAX_PER_SITE}).`);
+    }
+
+    // Jobsdb is an extra source. A blocked read is a warning, not a failure.
+    const jd = s.jobsdb || null;
+    if (!jd) warns.push("Jobsdb: no record in today's snapshot (run the scrape again).");
+    else if ((jd.errors || []).length) {
+      const codes = [...new Set(jd.errors.map((e) => e.code))].join(", ");
+      warns.push(`Jobsdb: ${jd.errors.length} read error(s) [${codes}]. LinkedIn data is kept.`);
+    } else if (!(jd.perQuery || []).length) {
+      warns.push("Jobsdb: no result pages read in today's snapshot.");
+    } else ok.push(`Jobsdb: ${bySite.Jobsdb || 0} ads from ${jd.perQuery.length} result pages, no errors.`);
+
     const rawToday = existsSync(RAW) ? (await readdir(RAW)).filter((f) => f.startsWith(TODAY)).length : 0;
     if (rawToday) ok.push(`Raw query results saved for today: ${rawToday} files.`);
     else problems.push("No raw query results saved for today in data/raw/queries.");
@@ -78,6 +98,7 @@ if (!existsSync(INSIGHTS)) {
 console.log(`Daily log check for ${TODAY} (Hong Kong)`);
 console.log(`Snapshots on file: ${days.length} day(s)${days.length ? ` (${days.join(", ")})` : ""}`);
 for (const line of ok) console.log(`  OK   ${line}`);
+for (const line of warns) console.log(`  WARN ${line}`);
 for (const line of problems) console.log(`  FAIL ${line}`);
 console.log(problems.length ? `\nResult: FAILED (${problems.length} problem(s)).` : "\nResult: PASSED.");
 process.exit(problems.length ? 1 : 0);
