@@ -38,7 +38,7 @@
   {
    "query": "data analyst Hong Kong posted this week",
    "results": 50,
-   "kept": 2
+   "kept": 1
   },
   {
    "query": "senior data analyst Hong Kong hiring now",
@@ -53,7 +53,7 @@
   {
    "query": "data analytics Hong Kong posted this week",
    "results": 50,
-   "kept": 3
+   "kept": 2
   },
   {
    "query": "business intelligence analyst Hong Kong hiring now",
@@ -68,7 +68,7 @@
   {
    "query": "data engineer Hong Kong posted this week",
    "results": 50,
-   "kept": 3
+   "kept": 2
   },
   {
    "query": "senior data engineer Hong Kong hiring now",
@@ -78,7 +78,7 @@
   {
    "query": "analytics engineer Hong Kong hiring now",
    "results": 50,
-   "kept": 2
+   "kept": 1
   },
   {
    "query": "data architect Hong Kong hiring now",
@@ -103,7 +103,7 @@
   {
    "query": "generative AI developer Hong Kong hiring now",
    "results": 50,
-   "kept": 3
+   "kept": 2
   },
   {
    "query": "LLM engineer Hong Kong hiring now",
@@ -128,7 +128,7 @@
   {
    "query": "software engineer Hong Kong posted this week",
    "results": 50,
-   "kept": 6
+   "kept": 7
   },
   {
    "query": "backend developer Hong Kong hiring now",
@@ -138,12 +138,12 @@
   {
    "query": "Python developer Hong Kong hiring now",
    "results": 50,
-   "kept": 4
+   "kept": 3
   },
   {
    "query": "full stack developer Hong Kong hiring now",
    "results": 49,
-   "kept": 3
+   "kept": 2
   },
   {
    "query": "cloud data engineer Hong Kong hiring now",
@@ -153,22 +153,22 @@
   {
    "query": "AI data analyst Hong Kong hiring now",
    "results": 50,
-   "kept": 2
+   "kept": 1
   },
   {
    "query": "AI Hong Kong posted this week",
    "results": 50,
-   "kept": 3
+   "kept": 2
   },
   {
    "query": "machine learning Hong Kong hiring now",
    "results": 50,
-   "kept": 5
+   "kept": 4
   },
   {
    "query": "data science Hong Kong hiring now",
    "results": 50,
-   "kept": 2
+   "kept": 1
   },
   {
    "query": "software developer Hong Kong hiring now",
@@ -178,12 +178,12 @@
   {
    "query": "analytics Hong Kong hiring now",
    "results": 50,
-   "kept": 3
+   "kept": 1
   },
   {
    "query": "big data Hong Kong hiring now",
    "results": 50,
-   "kept": 3
+   "kept": 2
   }
  ],
  "errors": [],
