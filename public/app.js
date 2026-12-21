@@ -397,7 +397,9 @@ async function main() {
     .map(([name, n]) => `${name}: ${n} ads`)
     .join(", ");
   $("#method").innerHTML = [
-    `Source: ${esc(m.source)} The script ran ${esc(m.queries)} LinkedIn search queries and ${
+    `Source: ${esc(m.source)} The script ran ${esc(m.queries)} LinkedIn search queries, ${esc(
+      m.cpjobsPages || 0
+    )} cpjobs result pages and ${
       m.jobsdbQueries || 0
     } Jobsdb result pages for Hong Kong.${sources ? ` Ads in this snapshot: ${esc(sources)}.` : ""}`,
     esc(m.note),
