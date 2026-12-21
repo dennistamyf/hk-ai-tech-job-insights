@@ -76,7 +76,14 @@ async function step(name, file) {
     return { ok: true, stdout };
   } catch (err) {
     const secs = ((Date.now() - started) / 1000).toFixed(1);
-    const tail = String(err.stderr || err.message || err).trim().split("\n").slice(-3).join(" | ");
+    // Print the child output so the reason shows in the Actions log.
+    const stdout = String(err.stdout || "").trim();
+    const stderr = String(err.stderr || "").trim();
+    if (stdout) console.log(stdout);
+    if (stderr) console.error(stderr);
+    // Keep the failing lines in the daily log.
+    const fails = stdout.split("\n").filter((l) => l.includes("FAIL")).slice(-4).join(" | ");
+    const tail = fails || stderr.split("\n").filter(Boolean).slice(-3).join(" | ") || err.message;
     await log(`${name}: FAILED (${secs}s) - ${tail}`);
     return { ok: false };
   }
