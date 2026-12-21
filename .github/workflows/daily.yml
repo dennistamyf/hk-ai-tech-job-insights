@@ -1,8 +1,9 @@
 name: Daily job log
 
 # Runs every day at 08:15 Hong Kong time (00:15 UTC) and can be started by hand
-# from the Actions tab. It reads LinkedIn and Jobsdb public job ads, rebuilds
-# the page data, checks the result, and commits the new day to this repository.
+# from the Actions tab. It reads LinkedIn and cpjobs public job ads, appends them
+# to the ads from earlier days, rebuilds the page data, checks the result, and
+# commits the new day to this repository.
 on:
   schedule:
     - cron: "15 0 * * *"
@@ -33,7 +34,7 @@ jobs:
 
       # Jobsdb answers plain HTTP clients with a bot check, so its pages are
       # read in a headless browser. When this step fails, the scrape skips
-      # Jobsdb and keeps the LinkedIn data.
+      # Jobsdb and keeps the other sites.
       - name: Install the browser for Jobsdb
         run: npx playwright install --with-deps chromium
         continue-on-error: true
@@ -46,8 +47,12 @@ jobs:
           uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip
           agent-reach setup
 
-      - name: Scrape, build and check
-        run: node scripts/scheduler.mjs --once
+      - name: Scrape, merge, build and check
+        run: |
+          node scripts/scrape.mjs
+          node scripts/merge-snapshots.mjs
+          node scripts/build.mjs
+          node scripts/check-daily.mjs
 
       - name: Save the new day to the repository
         run: |
