@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// Read public job ads for Hong Kong from LinkedIn (agent-reach) and Jobsdb
-// (headless browser), then keep the ads that are (1) in Hong Kong and (2) in
-// scope (AI, data, software). Ads of any age are kept; the page has a time
-// filter. Each site is capped at MAX_PER_SITE ads. One snapshot per day.
+// Read public job ads for Hong Kong from LinkedIn (agent-reach), cpjobs.com
+// (plain requests) and Jobsdb (headless browser), then keep the ads that are
+// (1) in Hong Kong and (2) in scope (AI, data, software). Ads of any age are
+// kept; the page has a time filter. Each site is capped at MAX_PER_SITE ads.
+// One snapshot per day.
 
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
@@ -22,6 +23,7 @@ const PATH_WITH_LOCAL = `${process.env.HOME}/.local/bin:${process.env.PATH}`;
 const LIMIT = 50;
 const MAX_PER_SITE = 200; // ads kept per job site in one snapshot
 const JOBSDB_PAGES = 3; // result pages read per Jobsdb keyword
+const CPJOBS_PAGES = 15; // result pages read on cpjobs (15 cards each)
 const QUERY_GAP_MS = 10_000;
 const STOP_CODES = new Set(["RATE_LIMITED", "PLATFORM_BLOCKED", "NEED_LOGIN", "BUSY", "TIMEOUT", "UPSTREAM_BROKEN"]);
 
@@ -31,6 +33,13 @@ const FRESH = args.has("--fresh");
 const TRAINING = args.has("--dry"); // parse saved raw results only, do not call LinkedIn
 const ONLY_QUERY = argv.find((a) => a.startsWith("--only="))?.slice(7);
 const MAX_NEW = Number(argv.find((a) => a.startsWith("--max-new="))?.slice(10) || 99);
+// Which sites to read. Default: all. Example: --sources=cpjobs
+const SOURCES = new Set(
+  (argv.find((a) => a.startsWith("--sources="))?.slice(10) || "linkedin,jobsdb,cpjobs")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean)
+);
 
 const skills = JSON.parse(await readFile(path.join(ROOT, "scripts", "skills.json"), "utf8"));
 for (const s of skills) s.rx = new RegExp(s.re, s.flags ?? "i");
@@ -223,7 +232,7 @@ await mkdir(RAW_QUERIES, { recursive: true });
 await mkdir(SNAPSHOTS, { recursive: true });
 
 const allQueries = JSON.parse(await readFile(path.join(ROOT, "scripts", "queries.json"), "utf8"));
-const queries = allQueries.filter((q) => !ONLY_QUERY || q.includes(ONLY_QUERY));
+const queries = SOURCES.has("linkedin") ? allQueries.filter((q) => !ONLY_QUERY || q.includes(ONLY_QUERY)) : [];
 
 const all = [];
 const drops = {};
@@ -273,11 +282,46 @@ for (const q of queries) {
   console.log(`query ok: ${items.length} results, ${all.length - before} in scope | ${q}`);
 }
 
+// ---------- cpjobs ---------------------------------------------------------
+// cpjobs answers plain HTTP requests, so no browser is needed. A failed read
+// never stops the other sites.
+let cpjobs = { category: "information-technology", perQuery: [], items: [], errors: [], drops: {} };
+if (!TRAINING && SOURCES.has("cpjobs")) {
+  const { collectCpjobs } = await import("./cpjobs.mjs");
+  cpjobs = await collectCpjobs({
+    pages: CPJOBS_PAGES,
+    limit: MAX_PER_SITE,
+    accept: (job) => Boolean(classifyRole(job.title)),
+  });
+  for (const [why, n] of Object.entries(cpjobs.drops || {})) drops[why] = (drops[why] || 0) + n;
+  for (const it of cpjobs.items) {
+    const role = classifyRole(it.title);
+    if (!role) continue; // already counted as out of scope by the reader
+    const hay = `${it.title}\n${it.text || ""}`;
+    const found = [];
+    for (const s of skills) if (s.rx.test(hay)) found.push(s.name);
+    all.push({
+      id: it.id,
+      source: "cpjobs",
+      title: it.title,
+      company: it.company,
+      location: it.location,
+      url: it.url,
+      postedDaysAgo: it.postedDaysAgo,
+      postedDate: addDays(TODAY, -it.postedDaysAgo),
+      role,
+      skills: found,
+      snippet: it.snippet || "",
+      query: "cpjobs",
+    });
+  }
+}
+
 // ---------- Jobsdb ---------------------------------------------------------
 // Jobsdb blocks plain HTTP clients, so its pages are read in a headless
 // browser. A Jobsdb failure never stops the LinkedIn data.
 let jobsdb = { keywords: [], items: [], perQuery: [], errors: [], drops: {} };
-if (!TRAINING && !ONLY_QUERY) {
+if (!TRAINING && !ONLY_QUERY && SOURCES.has("jobsdb")) {
   const { collectJobsdb } = await import("./jobsdb.mjs");
   jobsdb = await collectJobsdb({ pages: JOBSDB_PAGES });
   for (const [why, n] of Object.entries(jobsdb.drops || {})) drops[why] = (drops[why] || 0) + n;
@@ -352,10 +396,16 @@ await writeFile(
       date: TODAY,
       windowDays: null,
       source:
-        "Public LinkedIn job listings found with agent-reach (public-web search) and public Jobsdb Hong Kong job ads read in a headless browser.",
+        "Public LinkedIn job listings found with agent-reach (public-web search), public cpjobs.com Hong Kong job ads, and public Jobsdb Hong Kong job ads read in a headless browser.",
       queries: allQueries,
       perQuery: mergedPerQuery,
       errors,
+      cpjobs: {
+        category: cpjobs.category || "information-technology",
+        perQuery: cpjobs.perQuery || [],
+        errors: cpjobs.errors || [],
+        drops: cpjobs.drops || {},
+      },
       jobsdb: {
         keywords: jobsdb.keywords || [],
         perQuery: jobsdb.perQuery || [],
@@ -374,6 +424,7 @@ console.log(`\nToday ${TODAY}: ${finalJobs.length} unique jobs in scope (any age
 console.log("Per site:", JSON.stringify(countBySite(finalJobs)), `(cap ${MAX_PER_SITE} per site)`);
 console.log("Dropped:", drops);
 if (errors.length) console.log("LinkedIn errors:", errors.map((e) => `${e.code} (${e.query})`).join("; "));
+if (cpjobs.errors.length) console.log("cpjobs errors:", cpjobs.errors.map((e) => `${e.code} (${e.query})`).join("; "));
 if (jobsdb.errors.length) console.log("Jobsdb errors:", jobsdb.errors.map((e) => `${e.code} (${e.query})`).join("; "));
 console.log(`Posted in last 7 days (0-6 days ago): ${finalJobs.filter((j) => j.postedDaysAgo <= 6).length}; companies: ${new Set(finalJobs.map((j) => j.company)).size}`);
 console.log("Snapshot:", path.relative(ROOT, snapshotFile));
