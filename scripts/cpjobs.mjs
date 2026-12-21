@@ -2,8 +2,15 @@
 // Read public cpjobs.com job ads. cpjobs answers plain HTTP requests, so no
 // browser is needed: the search listing carries the job cards inside the page,
 // and each job page carries the full ad text as schema.org data.
-// Ads of any age are kept; the page has a time filter.
+// Every ad of the listed section is saved to data/cpjobs-all.json, and the ads
+// the caller accepts (the narrow AI, data and software scope) are returned.
 
+import { writeFile } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const ALL_FILE = path.join(ROOT, "data", "cpjobs-all.json");
 const BASE = "https://www.cpjobs.com";
 const CATEGORY = "information-technology";
 const USER_AGENT =
@@ -186,23 +193,18 @@ export async function collectCpjobs({ pages = 15, limit = 200, accept = () => tr
         drop("not in Hong Kong");
         continue;
       }
-      const job = {
+      byId.set(String(c.id), {
         id: String(c.id),
         title: String(c.title).trim(),
         company: String(c.companyName || "").trim() || "Not stated",
         location: String(c.location || "").trim() || "Hong Kong",
         url: `${BASE}/hk/en/job/${c.slug || "job"}-${c.id}`,
         postedDaysAgo: days,
-      };
-      if (!accept(job)) {
-        drop("role out of scope");
-        continue;
-      }
-      byId.set(job.id, job);
+      });
       kept++;
     }
     result.perQuery.push({ query: `${CATEGORY} page ${page}`, results: cards.length, kept });
-    log(`cpjobs ok: ${cards.length} cards, ${kept} in scope | page ${page}`);
+    log(`cpjobs ok: ${cards.length} cards, ${kept} kept | page ${page}`);
     if (byId.size >= limit) break;
   }
 
@@ -219,6 +221,27 @@ export async function collectCpjobs({ pages = 15, limit = 200, accept = () => tr
       return { ...job, snippet: "", text: "" };
     }
   });
+
+  // Keep every IT ad for the IT role step, then return only the ads the caller
+  // accepts (the narrow AI, data and software scope).
+  await writeFile(
+    ALL_FILE,
+    JSON.stringify(
+      result.items.map((j) => ({
+        id: j.id,
+        title: j.title,
+        company: j.company,
+        location: j.location,
+        url: j.url,
+        postedDaysAgo: j.postedDaysAgo,
+        snippet: j.snippet,
+        text: String(j.text || "").slice(0, 4000),
+      })),
+      null,
+      1
+    )
+  ).catch(() => {});
+  result.items = result.items.filter((j) => accept(j));
 
   return result;
 }
