@@ -6,7 +6,7 @@
     <title>Hong Kong AI &amp; Tech Job Insights</title>
     <meta
       name="description"
-      content="Daily view of Hong Kong AI, data and software job ads on LinkedIn: top skills, role groups, industries, companies hiring and sample jobs."
+      content="Daily view of Hong Kong AI, data and software job ads on LinkedIn and Jobsdb: top skills, role groups, industries, companies hiring and sample jobs."
     />
     <link
       rel="icon"
@@ -20,14 +20,19 @@
         <p class="eyebrow">Hong Kong · AI, data &amp; software roles</p>
         <h1>Which skills do Hong Kong tech employers ask for?</h1>
         <p class="lede">
-          A daily count of public LinkedIn job ads in Hong Kong, posted in the last 30 days. Use it to choose your
-          next skill to learn.
+          A daily count of public LinkedIn and Jobsdb job ads in Hong Kong. Use the time buttons to set how old an ad
+          can be. Use it to choose your next skill to learn.
         </p>
         <p class="stamp" id="stamp">Loading the latest snapshot…</p>
       </div>
     </header>
 
     <main class="wrap">
+      <section class="time-bar" aria-labelledby="time-title">
+        <span class="time-title" id="time-title">Time range</span>
+        <div class="chips" id="time-filters" role="group" aria-label="Filter ads by posting age"></div>
+      </section>
+
       <section class="cards" id="cards" aria-label="Summary"></section>
 
       <section class="panel" id="sector-panel" aria-labelledby="sector-title">
@@ -56,7 +61,7 @@
           </div>
           <div>
             <h3>By work field</h3>
-            <p class="sub small">Share is taken from all ads in the 30-day window.</p>
+            <p class="sub small">Share is taken from all ads in the chosen time range.</p>
             <div id="fields" class="bar-list"></div>
           </div>
         </div>
@@ -67,8 +72,8 @@
           <div>
             <h2 id="skills-title">Top skills in job ads</h2>
             <p class="sub" id="skills-sub">
-              The number shows how many ads in the window mention the skill. The change compares ads posted in the
-              last 7 days with ads posted 8–14 days ago.
+              The number shows how many ads in the chosen time range mention the skill. The change compares ads posted
+              in the last 7 days with ads posted 7–13 days ago.
             </p>
           </div>
           <div class="chips" id="skill-filters" role="group" aria-label="Filter skills by category"></div>
@@ -79,13 +84,13 @@
       <div class="grid-2">
         <section class="panel" aria-labelledby="roles-title">
           <h2 id="roles-title">Role groups</h2>
-          <p class="sub">All ads in the window, grouped by the role named in the title. The sector filters do not change this panel.</p>
+          <p class="sub">All ads in the chosen time range, grouped by the role named in the title. The sector filters do not change this panel.</p>
           <div id="roles" class="bar-list"></div>
         </section>
 
         <section class="panel" aria-labelledby="activity-title">
           <h2 id="activity-title">Hiring activity by week</h2>
-          <p class="sub">When all ads in the 30-day window were posted. The sector filters do not change this panel.</p>
+          <p class="sub">When all ads in the chosen time range were posted. The sector filters do not change this panel.</p>
           <div id="activity" class="bar-list"></div>
         </section>
       </div>
@@ -93,13 +98,13 @@
       <div class="grid-2">
         <section class="panel" aria-labelledby="companies-title">
           <h2 id="companies-title">Companies hiring most</h2>
-          <p class="sub">Companies with the most ads in the window. The sector filters do not change this panel.</p>
+          <p class="sub">Companies with the most ads in the chosen time range. The sector filters do not change this panel.</p>
           <div id="companies" class="bar-list"></div>
         </section>
 
         <section class="panel" aria-labelledby="history-title">
           <h2 id="history-title">Snapshot history</h2>
-          <p class="sub">One snapshot is saved each day. The change over time grows as days are added.</p>
+          <p class="sub">One snapshot is saved each day. The bars count the ads in the chosen time range, so the change over time grows as days are added.</p>
           <div id="history" class="bar-list"></div>
         </section>
       </div>
@@ -107,8 +112,8 @@
       <section class="panel" id="jobs-panel" aria-labelledby="jobs-title">
         <div class="panel-head">
           <div>
-            <h2 id="jobs-title">Job ads in the window</h2>
-            <p class="sub">Each row links to the public LinkedIn job page. Job text stays as the employer wrote it.</p>
+            <h2 id="jobs-title">Job ads in the time range</h2>
+            <p class="sub">Each row links to the public job page on LinkedIn or Jobsdb. Job text stays as the employer wrote it.</p>
           </div>
           <span class="pill" id="jobs-count"></span>
         </div>
