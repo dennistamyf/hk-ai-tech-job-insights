@@ -3,33 +3,122 @@
   "industries": [
     {
       "name": "Technology & telecom",
-      "keywords": ["technology", "technologies", "software", "tech", "telecom", "telecommunications", "digital", "cloud", "data centre", "saas", "blockchain", "web3", "electronics", "smart tv", "cybersecurity", "information technology"]
+      "keywords": [
+        "technology",
+        "technologies",
+        "software",
+        "tech",
+        "telecom",
+        "telecommunications",
+        "digital",
+        "cloud",
+        "data centre",
+        "saas",
+        "blockchain",
+        "web3",
+        "electronics",
+        "smart tv",
+        "cybersecurity",
+        "information technology"
+      ]
     },
     {
       "name": "Finance, banking & insurance",
-      "keywords": ["bank", "banking", "insurance", "finance", "financial", "asset management", "securities", "exchange", "fintech", "payments", "investment", "trading"]
+      "keywords": [
+        "bank",
+        "banking",
+        "insurance",
+        "finance",
+        "financial",
+        "asset management",
+        "securities",
+        "exchange",
+        "fintech",
+        "payments",
+        "investment",
+        "trading"
+      ]
     },
     {
       "name": "Engineering, construction & property",
-      "keywords": ["engineering", "construction", "property", "real estate", "architecture", "building", "civil", "electrical", "mechanical", "facilities", "estates"]
+      "keywords": [
+        "engineering",
+        "construction",
+        "property",
+        "real estate",
+        "architecture",
+        "building",
+        "civil",
+        "electrical",
+        "mechanical",
+        "facilities",
+        "estates"
+      ]
     },
     {
       "name": "Consulting & professional services",
-      "keywords": ["consulting", "consultancy", "advisory", "professional services", "accounting", "audit", "legal"]
+      "keywords": [
+        "consulting",
+        "consultancy",
+        "advisory",
+        "professional services",
+        "accounting",
+        "audit",
+        "legal"
+      ]
     },
     {
       "name": "Government, public & education",
-      "keywords": ["government", "public", "education", "university", "school", "council", "authority", "statutory", "hospital", "health"]
+      "keywords": [
+        "government",
+        "public",
+        "education",
+        "university",
+        "school",
+        "council",
+        "authority",
+        "statutory",
+        "hospital",
+        "health"
+      ]
     },
     {
       "name": "Retail, media & consumer",
-      "keywords": ["retail", "media", "advertising", "marketing", "consumer", "food", "fashion", "beauty", "entertainment", "e-commerce", "ecommerce", "travel", "hotel", "gaming", "leisure"]
+      "keywords": [
+        "retail",
+        "media",
+        "advertising",
+        "marketing",
+        "consumer",
+        "food",
+        "fashion",
+        "beauty",
+        "entertainment",
+        "e-commerce",
+        "ecommerce",
+        "travel",
+        "hotel",
+        "gaming",
+        "leisure"
+      ]
     },
-    { "name": "Other", "keywords": [] }
+    {
+      "name": "Other",
+      "keywords": []
+    }
   ],
   "recruiter": {
     "name": "Recruitment agency",
-    "keywords": ["recruitment", "recruiting", "staffing", "talent search", "talent solutions", "executive search", "headhunt", "employment agency"]
+    "keywords": [
+      "recruitment",
+      "recruiting",
+      "staffing",
+      "talent search",
+      "talent solutions",
+      "executive search",
+      "headhunt",
+      "employment agency"
+    ]
   },
   "companies": {
     "OKX": "Finance, banking & insurance",
@@ -103,13 +192,46 @@
     "ASTRI": "Government, public & education"
   },
   "fields": [
-    { "name": "AI & Machine Learning", "roles": ["AI & Machine Learning"] },
+    {
+      "name": "AI & Machine Learning",
+      "roles": [
+        "AI & Machine Learning"
+      ]
+    },
     {
       "name": "Data & Analytics",
-      "roles": ["Data Science", "Data Analyst & BI", "Data Engineering", "Analytics Engineering", "Data Architecture"]
+      "roles": [
+        "Data Science",
+        "Data Analyst & BI",
+        "Data Engineering",
+        "Analytics Engineering",
+        "Data Architecture",
+        "Business & Systems Analysis"
+      ]
     },
-    { "name": "Software Engineering", "roles": ["Software Engineering"] },
-    { "name": "Cloud & Platform", "roles": ["Cloud & Platform"] }
+    {
+      "name": "Software Engineering",
+      "roles": [
+        "Software Engineering",
+        "QA & Testing"
+      ]
+    },
+    {
+      "name": "Cloud & Platform",
+      "roles": [
+        "Cloud & Platform"
+      ]
+    },
+    {
+      "name": "IT Operations & Support",
+      "roles": [
+        "Network & Infrastructure",
+        "IT Support & Operations",
+        "Security & Risk",
+        "Database",
+        "IT Management"
+      ]
+    }
   ],
   "defaultIndustry": "Other"
 }
