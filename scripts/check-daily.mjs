@@ -1,0 +1,77 @@
+#!/usr/bin/env node
+// Check that the daily log exists for today (Hong Kong date) and that the
+// page data was built from it. Exit code 1 when a check fails.
+
+import { readFile, readdir } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const SNAPSHOTS = path.join(ROOT, "data", "snapshots");
+const RAW = path.join(ROOT, "data", "raw", "queries");
+const INSIGHTS = path.join(ROOT, "public", "data", "insights.json");
+
+const hkDate = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Hong_Kong" }).format(d);
+const TODAY = hkDate(new Date());
+const problems = [];
+const ok = [];
+
+const files = existsSync(SNAPSHOTS)
+  ? (await readdir(SNAPSHOTS)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort()
+  : [];
+const days = files.map((f) => f.slice(0, 10));
+
+if (!files.length) {
+  problems.push("No snapshot files in data/snapshots.");
+} else {
+  const latest = days[days.length - 1];
+  if (latest === TODAY) ok.push(`Snapshot for today exists: data/snapshots/${TODAY}.json`);
+  else problems.push(`Latest snapshot is ${latest}; today (Hong Kong) is ${TODAY}. Run: npm run daily`);
+
+  // Every snapshot: valid JSON, date matches file name, jobs list present.
+  for (const day of days) {
+    try {
+      const s = JSON.parse(await readFile(path.join(SNAPSHOTS, `${day}.json`), "utf8"));
+      if (s.date !== day) problems.push(`Snapshot ${day}: date field is ${s.date}.`);
+      if (!Array.isArray(s.jobs) || !s.jobs.length) problems.push(`Snapshot ${day}: no jobs.`);
+    } catch (e) {
+      problems.push(`Snapshot ${day}: cannot read JSON (${e.message}).`);
+    }
+  }
+
+  // Today's run: all queries answered, no query errors.
+  const todayFile = path.join(SNAPSHOTS, `${TODAY}.json`);
+  if (existsSync(todayFile)) {
+    const s = JSON.parse(await readFile(todayFile, "utf8"));
+    const all = [...new Set(s.queries || [])];
+    const seen = new Set((s.perQuery || []).map((p) => p.query));
+    const missing = all.filter((q) => !seen.has(q));
+    if (missing.length) problems.push(`Today's snapshot: ${missing.length} queries have no result record.`);
+    if ((s.errors || []).length) problems.push(`Today's snapshot: ${s.errors.length} query errors (${s.errors.map((e) => e.code || e.query).join(", ")}).`);
+    if (!missing.length && !(s.errors || []).length) ok.push(`All ${all.length} queries have a result in today's snapshot, no errors.`);
+    ok.push(`Today's snapshot has ${s.jobs.length} unique ads in scope.`);
+
+    const rawToday = existsSync(RAW) ? (await readdir(RAW)).filter((f) => f.startsWith(TODAY)).length : 0;
+    if (rawToday) ok.push(`Raw query results saved for today: ${rawToday} files.`);
+    else problems.push("No raw query results saved for today in data/raw/queries.");
+  }
+}
+
+// Page data must come from today's snapshot.
+if (!existsSync(INSIGHTS)) {
+  problems.push("public/data/insights.json is missing. Run: npm run build");
+} else {
+  const d = JSON.parse(await readFile(INSIGHTS, "utf8"));
+  if (d.snapshotDate === TODAY) ok.push(`insights.json is built from ${TODAY} (history days: ${d.history?.length || 0}).`);
+  else problems.push(`insights.json is built from ${d.snapshotDate}; today is ${TODAY}. Run: npm run build`);
+  const lastHist = d.history?.[d.history.length - 1];
+  if (lastHist && lastHist.date !== d.snapshotDate) problems.push(`History ends at ${lastHist.date}, but snapshot date is ${d.snapshotDate}.`);
+}
+
+console.log(`Daily log check for ${TODAY} (Hong Kong)`);
+console.log(`Snapshots on file: ${days.length} day(s)${days.length ? ` (${days.join(", ")})` : ""}`);
+for (const line of ok) console.log(`  OK   ${line}`);
+for (const line of problems) console.log(`  FAIL ${line}`);
+console.log(problems.length ? `\nResult: FAILED (${problems.length} problem(s)).` : "\nResult: PASSED.");
+process.exit(problems.length ? 1 : 0);

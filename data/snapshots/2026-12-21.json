@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-21",
+ "windowDays": 30,
+ "source": "Public LinkedIn job listings found with agent-reach (public-web search).",
+ "queries": [
+  "data analyst Hong Kong posted this week",
+  "senior data analyst Hong Kong hiring now",
+  "junior data analyst Hong Kong hiring now",
+  "data analytics Hong Kong posted this week",
+  "business intelligence analyst Hong Kong hiring now",
+  "Power BI analyst Hong Kong hiring now",
+  "data engineer Hong Kong posted this week",
+  "senior data engineer Hong Kong hiring now",
+  "analytics engineer Hong Kong hiring now",
+  "data architect Hong Kong hiring now",
+  "data scientist Hong Kong posted this week",
+  "machine learning engineer Hong Kong posted this week",
+  "AI engineer Hong Kong hiring now",
+  "generative AI developer Hong Kong hiring now",
+  "LLM engineer Hong Kong hiring now",
+  "MLOps engineer Hong Kong hiring now",
+  "computer vision engineer Hong Kong hiring now",
+  "NLP engineer Hong Kong hiring now",
+  "software engineer Hong Kong posted this week",
+  "backend developer Hong Kong hiring now",
+  "Python developer Hong Kong hiring now",
+  "full stack developer Hong Kong hiring now",
+  "cloud data engineer Hong Kong hiring now",
+  "AI data analyst Hong Kong hiring now",
+  "AI Hong Kong posted this week",
+  "machine learning Hong Kong hiring now",
+  "data science Hong Kong hiring now",
+  "software developer Hong Kong hiring now",
+  "analytics Hong Kong hiring now",
+  "big data Hong Kong hiring now"
+ ],
+ "perQuery": [
+  {
+   "query": "data analyst Hong Kong posted this week",
+   "results": 50,
+   "kept": 2
+  },
+  {
+   "query": "senior data analyst Hong Kong hiring now",
+   "results": 50,
+   "kept": 2
+  },
+  {
+   "query": "junior data analyst Hong Kong hiring now",
+   "results": 50,
+   "kept": 1
+  },
+  {
+   "query": "data analytics Hong Kong posted this week",
+   "results": 50,
+   "kept": 3
+  },
+  {
+   "query": "business intelligence analyst Hong Kong hiring now",
+   "results": 50,
+   "kept": 1
+  },
+  {
+   "query": "Power BI analyst Hong Kong hiring now",
+   "results": 50,
+   "kept": 1
+  },
+  {
+   "query": "data engineer Hong Kong posted this week",
+   "results": 50,
+   "kept": 3
+  },
+  {
+   "query": "senior data engineer Hong Kong hiring now",
+   "results": 50,
+   "kept": 1
+  },
+  {
+   "query": "analytics engineer Hong Kong hiring now",
+   "results": 50,
+   "kept": 2
+  },
+  {
+   "query": "data architect Hong Kong hiring now",
+   "results": 50,
+   "kept": 3
+  },
+  {
+   "query": "data scientist Hong Kong posted this week",
+   "results": 50,
+   "kept": 3
+  },
+  {
+   "query": "machine learning engineer Hong Kong posted this week",
+   "results": 50,
+   "kept": 3
+  },
+  {
+   "query": "AI engineer Hong Kong hiring now",
+   "results": 50,
+   "kept": 2
+  },
+  {
+   "query": "generative AI developer Hong Kong hiring now",
+   "results": 50,
+   "kept": 3
+  },
+  {
+   "query": "LLM engineer Hong Kong hiring now",
+   "results": 50,
+   "kept": 2
+  },
+  {
+   "query": "MLOps engineer Hong Kong hiring now",
+   "results": 50,
+   "kept": 4
+  },
+  {
+   "query": "computer vision engineer Hong Kong hiring now",
+   "results": 50,
+   "kept": 2
+  },
+  {
+   "query": "NLP engineer Hong Kong hiring now",
+   "results": 50,
+   "kept": 1
+  },
+  {
+   "query": "software engineer Hong Kong posted this week",
+   "results": 50,
+   "kept": 6
+  },
+  {
+   "query": "backend developer Hong Kong hiring now",
+   "results": 50,
+   "kept": 3
+  },
+  {
+   "query": "Python developer Hong Kong hiring now",
+   "results": 50,
+   "kept": 4
+  },
+  {
+   "query": "full stack developer Hong Kong hiring now",
+   "results": 49,
+   "kept": 3
+  },
+  {
+   "query": "cloud data engineer Hong Kong hiring now",
+   "results": 50,
+   "kept": 2
+  },
+  {
+   "query": "AI data analyst Hong Kong hiring now",
+   "results": 50,
+   "kept": 2
+  },
+  {
+   "query": "AI Hong Kong posted this week",
+   "results": 50,
+   "kept": 3
+  },
+  {
+   "query": "machine learning Hong Kong hiring now",
+   "results": 50,
+   "kept": 5
+  },
+  {
+   "query": "data science Hong Kong hiring now",
+   "results": 50,
+   "kept": 2
+  },
+  {
+   "query": "software developer Hong Kong hiring now",
+   "results": 50,
+   "kept": 5
+  },
+  {
+   "query": "analytics Hong Kong hiring now",
+   "results": 50,
+   "kept": 3
+  },
+  {
+   "query": "big data Hong Kong hiring now",
+   "results": 50,
+   "kept": 3
+  }
+ ],
+ "errors": [],
+ "jobs": [
+  {
+   "id": "4457415399",
+   "title": "Head of AI Productivity & Governance",
+   "company": "MC Group",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/head-of-ai-productivity-governance-at-mc-group-4457415399",
+   "postedDaysAgo": 2,
+   "postedDate": "2026-12-19",
+   "role": "AI & Machine Learning",
+   "skills": [],
+   "snippet": "We are seeking a Head of AI Productivity & Governance — a hands-on AI architecture and transformation leader responsible for establishing the company's enterprise AI productivity and acceptance framew",
+   "query": "data architect Hong Kong hiring now"
+  },
+  {
+   "id": "4387272139",
+   "title": "Machine Learning Engineer",
+   "company": "Tower Research Capital Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/machine-learning-engineer-at-tower-research-capital-4387272139",
+   "postedDaysAgo": 4,
+   "postedDate": "2026-12-17",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "Data Pipelines",
+    "Data Governance",
+    "Machine Learning",
+    "TensorFlow",
+    "PyTorch",
+    "Docker",
+    "Kubernetes",
+    "Linux"
+   ],
+   "snippet": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track recor",
+   "query": "machine learning engineer Hong Kong posted this week"
+  },
+  {
+   "id": "4413533353",
+   "title": "AI Agent Product Expert (Middleware)",
+   "company": "OKX Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/ai-agent-product-expert-middleware-at-okx-4413533353",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "AI Agents",
+    "CI/CD",
+    "DevOps"
+   ],
+   "snippet": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, gi",
+   "query": "AI engineer Hong Kong hiring now"
+  },
+  {
+   "id": "4398455565",
+   "title": "C++ Trading Developer, Quant Trading Team",
+   "company": "Crypto.com Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/c%2B%2B-trading-developer-quant-trading-team-at-crypto-com-4398455565",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Software Engineering",
+   "skills": [
+    "C++",
+    "MongoDB"
+   ],
+   "snippet": "Continuously improve the design and performance of our automated trading system, including exchange connectivity, derivatives pricing model, order and risk management system Implementing trading strat",
+   "query": "software engineer Hong Kong posted this week"
+  },
+  {
+   "id": "4478196760",
+   "title": "Consultant, AI Agents & Data Analytics for AI City Brain (Ref: SCD/11110)",
+   "company": "HKPC - Hong Kong Productivity Council",
+   "location": "Kowloon, Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/consultant-ai-agents-data-analytics-for-ai-city-brain-ref-scd-11110-at-hkpc-hong-kong-productivity-council-4478196760",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "SQL",
+    "Statistics",
+    "Data Analytics",
+    "Generative AI",
+    "AI Agents"
+   ],
+   "snippet": "HKPC will take into consideration both the quantitative and qualitative requirements of the position when selecting the suitable candidates. A competitive salary package commensurate with academic qua",
+   "query": "data analyst Hong Kong posted this week"
+  },
+  {
+   "id": "4405966759",
+   "title": "Global Banking & Markets, Goldman Sachs Electronic Trading (GSET) C++/Java Developer, Vice President, Hong Kong/ Tokyo",
+   "company": "Goldman Sachs Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/global-banking-markets-goldman-sachs-electronic-trading-gset-c%2B%2B-java-developer-vice-president-hong-kong-tokyo-at-goldman-sachs-4405966759",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Software Engineering",
+   "skills": [
+    "Java",
+    "C++",
+    "Data Analytics",
+    "Machine Learning",
+    "Linux",
+    "Agile / Scrum"
+   ],
+   "snippet": "Job Description What We Do At Goldman Sachs, our Engineers don't just make things – we make things possible. Change the world by connecting people and capital with ideas. Solve the most challenging an",
+   "query": "software engineer Hong Kong posted this week"
+  },
+  {
+   "id": "4432014719",
+   "title": "Lead eSoftware engineer, Smart Order Routing C++, Equities Technologies Team",
+   "company": "JPMorganChase",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/lead-esoftware-engineer-smart-order-routing-c%2B%2B-equities-technologies-team-at-jpmorganchase-4432014719",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Software Engineering",
+   "skills": [
+    "C++",
+    "Machine Learning",
+    "CI/CD",
+    "Agile / Scrum"
+   ],
+   "snippet": "Job Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Lead Software Engineer at JPMorgan Chase within the Corpora",
+   "query": "software engineer Hong Kong posted this week"
+  },
+  {
+   "id": "4431888561",
+   "title": "MARKETING ANALYTICS & PERFORMANCE INSIGHTS MANAGER",
+   "company": "SatelitArt Advertising Limited",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/marketing-analytics-performance-insights-manager-at-satelitart-advertising-limited-4431888561",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Data Analyst & BI",
+   "skills": [
+    "Looker",
+    "Data Visualization",
+    "Data Analytics"
+   ],
+   "snippet": "home / Career / Marketing Analytics & Performance Insights Manager Full-Time Office+Remote Marketing Analytics & Performance Insights Manager We are a marketing agency focused on building performance-",
+   "query": "analytics Hong Kong hiring now"
+  },
+  {
+   "id": "4220376807",
+   "title": "Senior Data Analyst",
+   "company": "Tiger-Recruitment Agency",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-data-analyst-at-tiger-recruitment-agency-4220376807",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Data Analyst & BI",
+   "skills": [
+    "Python",
+    "SQL",
+    "Power BI",
+    "Tableau",
+    "Data Governance",
+    "Data Quality",
+    "Data Visualization",
+    "Statistics",
+    "Data Analytics",
+    "Machine Learning"
+   ],
+   "snippet": "We are an innovative leader in the [industry/sector], utilizing data-driven strategies to drive business performance. We are looking for a highly skilled Senior Data Analyst to join our dynamic team. ",
+   "query": "data analyst Hong Kong posted this week"
+  },
+  {
+   "id": "4433671098",
+   "title": "Senior Staff Software Engineer, Mobile Infrastructure",
+   "company": "OKX Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-staff-software-engineer-mobile-infrastructure-at-okx-4433671098",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Software Engineering",
+   "skills": [
+    "Java",
+    "C++",
+    "Kotlin",
+    "Swift",
+    "React",
+    "Flutter",
+    "Android",
+    "iOS"
+   ],
+   "snippet": "OKX will be prioritising applicants who have a current right to work in Hong Kong, and do not require OKX's sponsorship of a visa. Who We Are At OKX, we believe that the future will be reshaped by cry",
+   "query": "software engineer Hong Kong posted this week"
+  },
+  {
+   "id": "4246229247",
+   "title": "Site reliability engineer – Python Developer – Global Tier-One Hedge Fund",
+   "company": "BAH Partners Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/site-reliability-engineer-%E2%80%93-python-developer-%E2%80%93-global-tier-one-hedge-fund-at-bah-partners-4246229247",
+   "postedDaysAgo": 7,
+   "postedDate": "2026-12-14",
+   "role": "Cloud & Platform",
+   "skills": [
+    "Python",
+    "Kafka",
+    "PostgreSQL",
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "Linux",
+    "CI/CD",
+    "DevOps"
+   ],
+   "snippet": "Site Reliability Engineer – Python Developer – Global Tier-One Hedge Fund Are you a strong Python engineer with great communication skills and a passion for solving complex problems in finance? Join a",
+   "query": "Python developer Hong Kong hiring now"
+  },
+  {
+   "id": "4119662760",
+   "title": "Senior Manager, Investment Risk (Data Engineering)",
+   "company": "The Hong Kong Jockey Club Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-manager-investment-risk-data-engineering-at-the-hong-kong-jockey-club-4119662760",
+   "postedDaysAgo": 14,
+   "postedDate": "2026-12-07",
+   "role": "Data Engineering",
+   "skills": [
+    "Python",
+    "SQL",
+    "Excel",
+    "Alteryx",
+    "ETL"
+   ],
+   "snippet": "The Department The Investment Risk Department is an integral part of the Investment Office as is deeply involved in the investment management process. The department is responsible for providing an in",
+   "query": "senior data analyst Hong Kong hiring now"
+  },
+  {
+   "id": "4432187198",
+   "title": "Software Engineer, Framework Engineering",
+   "company": "Nex Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/software-engineer-framework-engineering-at-nex-4432187198",
+   "postedDaysAgo": 14,
+   "postedDate": "2026-12-07",
+   "role": "Software Engineering",
+   "skills": [
+    "Java",
+    "C++",
+    "C#",
+    "Rust",
+    "Machine Learning",
+    "Computer Vision",
+    "CI/CD"
+   ],
+   "snippet": "Nex is located in San Jose, California, USA and Hong Kong.",
+   "query": "computer vision engineer Hong Kong hiring now"
+  },
+  {
+   "id": "4426215961",
+   "title": "AI Engineering Manager/ Senior Manager - LLMs, RAG, agentic workflows",
+   "company": "WilliamSELECT Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/ai-engineering-manager-senior-manager-llms-rag-agentic-workflows-at-williamselect-4426215961",
+   "postedDaysAgo": 21,
+   "postedDate": "2026-11-30",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "Machine Learning",
+    "PyTorch",
+    "Hugging Face",
+    "LangChain",
+    "LLM",
+    "Generative AI",
+    "AI Agents",
+    "MLOps",
+    "AWS",
+    "Azure",
+    "Google Cloud"
+   ],
+   "snippet": "This is an exciting opportunity in a global consulting firm (3,000+ consultants, 19 countries) where data, AI, and creativity drive real business transformation. We’re hiring an AI Engineering Manager",
+   "query": "AI engineer Hong Kong hiring now"
+  },
+  {
+   "id": "4235401224",
+   "title": "Data Architect",
+   "company": "Whale TV Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-architect-at-whale-tv-4235401224",
+   "postedDaysAgo": 21,
+   "postedDate": "2026-11-30",
+   "role": "Data Architecture",
+   "skills": [
+    "Data Warehousing",
+    "ETL",
+    "Data Analytics"
+   ],
+   "snippet": "Keywords: Data Architecture, Data Warehouse, Data Processing, Data Mining Referrals increase your chances of interviewing at Whale TV by 2x",
+   "query": "data architect Hong Kong hiring now"
+  },
+  {
+   "id": "4430338629",
+   "title": "Senior System Analyst / Tech Lead (Java/Python/ AI) - Multiple headcount",
+   "company": "Gravitas Recruitment Group (Global) Ltd Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-system-analyst-tech-lead-java-python-ai-multiple-headcount-at-gravitas-recruitment-group-global-ltd-4430338629",
+   "postedDaysAgo": 21,
+   "postedDate": "2026-11-30",
+   "role": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "Java",
+    "MLOps",
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Microservices"
+   ],
+   "snippet": "IT System Custom Software Development and IT System Data Services",
+   "query": "MLOps engineer Hong Kong hiring now"
+  }
+ ]
+}

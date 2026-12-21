@@ -1,0 +1,6 @@
+/freebuff-sites-build/
+node_modules/
+tmp/
+data/raw/
+data/scheduler.log
+data/scheduler.pid

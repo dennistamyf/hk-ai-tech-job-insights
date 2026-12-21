@@ -1,0 +1,12 @@
+[2026-12-21 01:46:43 HKT] Daily job start (snapshot day 2026-12-21).
+[2026-12-21 01:46:43 HKT] scrape: OK (0.2s) - Snapshot: data/snapshots/2026-12-21.json
+[2026-12-21 01:46:43 HKT] build: OK (0.1s) - Fields: AI & Machine Learning 6 | Software Engineering 5 | Data & Analytics 4 | Cloud & Platform 1
+[2026-12-21 01:46:43 HKT] check: OK (0.1s) - Result: PASSED.
+[2026-12-21 01:46:43 HKT] Daily job: PASSED. Data is built locally; publish needs a deploy in Freebuff.
+[2026-12-21 01:46:43 HKT] Scheduler started (pid 9172). Daily job at 08:00 Hong Kong time.
+[2026-12-21 01:46:43 HKT] Scheduler: sleeping until 2026-12-21 08:00:00 HKT.
+[2026-12-21 13:30:25 HKT] Daily job start (snapshot day 2026-12-21).
+[2026-12-21 13:30:26 HKT] scrape: OK (0.4s) - Snapshot: data/snapshots/2026-12-21.json
+[2026-12-21 13:30:26 HKT] build: OK (0.2s) - Fields: AI & Machine Learning 6 | Software Engineering 5 | Data & Analytics 4 | Cloud & Platform 1
+[2026-12-21 13:30:26 HKT] check: OK (0.2s) - Result: PASSED.
+[2026-12-21 13:30:26 HKT] Daily job: PASSED. Data is built locally; publish needs a deploy in Freebuff.

@@ -1,0 +1,824 @@
+{
+ "generatedAt": "2026-12-21T05:30:26.386Z",
+ "snapshotDate": "2026-12-21",
+ "windowDays": 30,
+ "totals": {
+  "jobs": 16,
+  "jobsLast7": 2,
+  "companies": 15,
+  "skillsTracked": 48,
+  "skillListSize": 97,
+  "roles": 6,
+  "namedEmployerAds": 12,
+  "recruiterAds": 4
+ },
+ "skills": [
+  {
+   "name": "Python",
+   "category": "Languages",
+   "count": 7,
+   "share": 43.8,
+   "thisWeek": 1,
+   "prevWeek": 3,
+   "weekChange": -2
+  },
+  {
+   "name": "Machine Learning",
+   "category": "AI & ML",
+   "count": 6,
+   "share": 37.5,
+   "thisWeek": 1,
+   "prevWeek": 3,
+   "weekChange": -2
+  },
+  {
+   "name": "C++",
+   "category": "Languages",
+   "count": 5,
+   "share": 31.3,
+   "thisWeek": 0,
+   "prevWeek": 4,
+   "weekChange": -4
+  },
+  {
+   "name": "Data Analytics",
+   "category": "Data & BI",
+   "count": 5,
+   "share": 31.3,
+   "thisWeek": 0,
+   "prevWeek": 4,
+   "weekChange": -4
+  },
+  {
+   "name": "CI/CD",
+   "category": "Cloud & DevOps",
+   "count": 4,
+   "share": 25,
+   "thisWeek": 0,
+   "prevWeek": 3,
+   "weekChange": -3
+  },
+  {
+   "name": "Java",
+   "category": "Languages",
+   "count": 4,
+   "share": 25,
+   "thisWeek": 0,
+   "prevWeek": 2,
+   "weekChange": -2
+  },
+  {
+   "name": "AI Agents",
+   "category": "AI & ML",
+   "count": 3,
+   "share": 18.8,
+   "thisWeek": 0,
+   "prevWeek": 2,
+   "weekChange": -2
+  },
+  {
+   "name": "AWS",
+   "category": "Cloud & DevOps",
+   "count": 3,
+   "share": 18.8,
+   "thisWeek": 0,
+   "prevWeek": 1,
+   "weekChange": -1
+  },
+  {
+   "name": "Azure",
+   "category": "Cloud & DevOps",
+   "count": 3,
+   "share": 18.8,
+   "thisWeek": 0,
+   "prevWeek": 1,
+   "weekChange": -1
+  },
+  {
+   "name": "Linux",
+   "category": "Cloud & DevOps",
+   "count": 3,
+   "share": 18.8,
+   "thisWeek": 1,
+   "prevWeek": 2,
+   "weekChange": -1
+  },
+  {
+   "name": "SQL",
+   "category": "Languages",
+   "count": 3,
+   "share": 18.8,
+   "thisWeek": 0,
+   "prevWeek": 2,
+   "weekChange": -2
+  },
+  {
+   "name": "Agile / Scrum",
+   "category": "Ways of working",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 0,
+   "prevWeek": 2,
+   "weekChange": -2
+  },
+  {
+   "name": "Data Governance",
+   "category": "Data & BI",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 1,
+   "prevWeek": 1,
+   "weekChange": 0
+  },
+  {
+   "name": "Data Visualization",
+   "category": "Data & BI",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 0,
+   "prevWeek": 2,
+   "weekChange": -2
+  },
+  {
+   "name": "DevOps",
+   "category": "Cloud & DevOps",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 0,
+   "prevWeek": 2,
+   "weekChange": -2
+  },
+  {
+   "name": "Docker",
+   "category": "Cloud & DevOps",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 1,
+   "prevWeek": 0,
+   "weekChange": 1
+  },
+  {
+   "name": "ETL",
+   "category": "Data & BI",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 0,
+   "prevWeek": 0,
+   "weekChange": 0
+  },
+  {
+   "name": "Generative AI",
+   "category": "AI & ML",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 0,
+   "prevWeek": 1,
+   "weekChange": -1
+  },
+  {
+   "name": "Google Cloud",
+   "category": "Cloud & DevOps",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 0,
+   "prevWeek": 1,
+   "weekChange": -1
+  },
+  {
+   "name": "Kubernetes",
+   "category": "Cloud & DevOps",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 1,
+   "prevWeek": 0,
+   "weekChange": 1
+  },
+  {
+   "name": "MLOps",
+   "category": "AI & ML",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 0,
+   "prevWeek": 0,
+   "weekChange": 0
+  },
+  {
+   "name": "PyTorch",
+   "category": "AI & ML",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 1,
+   "prevWeek": 0,
+   "weekChange": 1
+  },
+  {
+   "name": "Statistics",
+   "category": "Data & BI",
+   "count": 2,
+   "share": 12.5,
+   "thisWeek": 0,
+   "prevWeek": 2,
+   "weekChange": -2
+  },
+  {
+   "name": "Alteryx",
+   "category": "Data & BI",
+   "count": 1,
+   "share": 6.3,
+   "thisWeek": 0,
+   "prevWeek": 0,
+   "weekChange": 0
+  },
+  {
+   "name": "Android",
+   "category": "Software",
+   "count": 1,
+   "share": 6.3,
+   "thisWeek": 0,
+   "prevWeek": 1,
+   "weekChange": -1
+  }
+ ],
+ "skillCategories": {
+  "Python": "Languages",
+  "Machine Learning": "AI & ML",
+  "C++": "Languages",
+  "Data Analytics": "Data & BI",
+  "CI/CD": "Cloud & DevOps",
+  "Java": "Languages",
+  "AI Agents": "AI & ML",
+  "AWS": "Cloud & DevOps",
+  "Azure": "Cloud & DevOps",
+  "Linux": "Cloud & DevOps",
+  "SQL": "Languages",
+  "Agile / Scrum": "Ways of working",
+  "Data Governance": "Data & BI",
+  "Data Visualization": "Data & BI",
+  "DevOps": "Cloud & DevOps",
+  "Docker": "Cloud & DevOps",
+  "ETL": "Data & BI",
+  "Generative AI": "AI & ML",
+  "Google Cloud": "Cloud & DevOps",
+  "Kubernetes": "Cloud & DevOps",
+  "MLOps": "AI & ML",
+  "PyTorch": "AI & ML",
+  "Statistics": "Data & BI",
+  "Alteryx": "Data & BI",
+  "Android": "Software",
+  "C#": "Languages",
+  "Computer Vision": "AI & ML",
+  "Data Pipelines": "Data & BI",
+  "Data Quality": "Data & BI",
+  "Data Warehousing": "Data & BI",
+  "Excel": "Data & BI",
+  "Flutter": "Software",
+  "Hugging Face": "AI & ML",
+  "iOS": "Software",
+  "Kafka": "Data & BI",
+  "Kotlin": "Languages",
+  "LangChain": "AI & ML",
+  "LLM": "AI & ML",
+  "Looker": "Data & BI",
+  "Microservices": "Cloud & DevOps",
+  "MongoDB": "Data & BI",
+  "PostgreSQL": "Data & BI",
+  "Power BI": "Data & BI",
+  "React": "Software",
+  "Rust": "Languages",
+  "Swift": "Languages",
+  "Tableau": "Data & BI",
+  "TensorFlow": "AI & ML"
+ },
+ "industries": [
+  {
+   "name": "Finance, banking & insurance",
+   "count": 6,
+   "share": 50,
+   "recruiter": false,
+   "inShares": true
+  },
+  {
+   "name": "Recruitment agency",
+   "count": 4,
+   "share": null,
+   "recruiter": true,
+   "inShares": false
+  },
+  {
+   "name": "Technology & telecom",
+   "count": 2,
+   "share": 16.7,
+   "recruiter": false,
+   "inShares": true
+  },
+  {
+   "name": "Other",
+   "count": 2,
+   "share": 16.7,
+   "recruiter": false,
+   "inShares": true
+  },
+  {
+   "name": "Government, public & education",
+   "count": 1,
+   "share": 8.3,
+   "recruiter": false,
+   "inShares": true
+  },
+  {
+   "name": "Retail, media & consumer",
+   "count": 1,
+   "share": 8.3,
+   "recruiter": false,
+   "inShares": true
+  },
+  {
+   "name": "Engineering, construction & property",
+   "count": 0,
+   "share": 0,
+   "recruiter": false,
+   "inShares": true
+  },
+  {
+   "name": "Consulting & professional services",
+   "count": 0,
+   "share": 0,
+   "recruiter": false,
+   "inShares": true
+  }
+ ],
+ "fields": [
+  {
+   "name": "AI & Machine Learning",
+   "count": 6,
+   "share": 37.5
+  },
+  {
+   "name": "Software Engineering",
+   "count": 5,
+   "share": 31.3
+  },
+  {
+   "name": "Data & Analytics",
+   "count": 4,
+   "share": 25
+  },
+  {
+   "name": "Cloud & Platform",
+   "count": 1,
+   "share": 6.3
+  }
+ ],
+ "roles": [
+  {
+   "name": "AI & Machine Learning",
+   "count": 6,
+   "share": 37.5
+  },
+  {
+   "name": "Software Engineering",
+   "count": 5,
+   "share": 31.3
+  },
+  {
+   "name": "Data Analyst & BI",
+   "count": 2,
+   "share": 12.5
+  },
+  {
+   "name": "Cloud & Platform",
+   "count": 1,
+   "share": 6.3
+  },
+  {
+   "name": "Data Architecture",
+   "count": 1,
+   "share": 6.3
+  },
+  {
+   "name": "Data Engineering",
+   "count": 1,
+   "share": 6.3
+  }
+ ],
+ "companies": [
+  {
+   "name": "OKX Hong Kong",
+   "count": 2
+  },
+  {
+   "name": "BAH Partners Hong Kong",
+   "count": 1
+  },
+  {
+   "name": "Crypto.com Hong Kong",
+   "count": 1
+  },
+  {
+   "name": "Goldman Sachs Hong Kong",
+   "count": 1
+  },
+  {
+   "name": "Gravitas Recruitment Group (Global) Ltd Hong Kong",
+   "count": 1
+  },
+  {
+   "name": "HKPC - Hong Kong Productivity Council",
+   "count": 1
+  },
+  {
+   "name": "JPMorganChase",
+   "count": 1
+  },
+  {
+   "name": "MC Group",
+   "count": 1
+  },
+  {
+   "name": "Nex Hong Kong",
+   "count": 1
+  },
+  {
+   "name": "SatelitArt Advertising Limited",
+   "count": 1
+  },
+  {
+   "name": "The Hong Kong Jockey Club Hong Kong",
+   "count": 1
+  },
+  {
+   "name": "Tiger-Recruitment Agency",
+   "count": 1
+  }
+ ],
+ "activity": [
+  {
+   "label": "Last 7 days",
+   "count": 2
+  },
+  {
+   "label": "8–14 days ago",
+   "count": 9
+  },
+  {
+   "label": "15–21 days ago",
+   "count": 2
+  },
+  {
+   "label": "22–30 days ago",
+   "count": 3
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "jobs": 16,
+   "companies": 15
+  }
+ ],
+ "sincePrevious": null,
+ "jobs": [
+  {
+   "id": "4457415399",
+   "title": "Head of AI Productivity & Governance",
+   "company": "MC Group",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/head-of-ai-productivity-governance-at-mc-group-4457415399",
+   "postedDate": "2026-12-19",
+   "daysAgo": 2,
+   "role": "AI & Machine Learning",
+   "industry": "Other",
+   "field": "AI & Machine Learning",
+   "skills": [],
+   "snippet": "We are seeking a Head of AI Productivity & Governance — a hands-on AI architecture and transformation leader responsible for establishing the company's enterprise AI productivity and acceptance framew"
+  },
+  {
+   "id": "4387272139",
+   "title": "Machine Learning Engineer",
+   "company": "Tower Research Capital Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/machine-learning-engineer-at-tower-research-capital-4387272139",
+   "postedDate": "2026-12-17",
+   "daysAgo": 4,
+   "role": "AI & Machine Learning",
+   "industry": "Finance, banking & insurance",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "Data Pipelines",
+    "Data Governance",
+    "Machine Learning",
+    "TensorFlow",
+    "PyTorch",
+    "Docker",
+    "Kubernetes",
+    "Linux"
+   ],
+   "snippet": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track recor"
+  },
+  {
+   "id": "4413533353",
+   "title": "AI Agent Product Expert (Middleware)",
+   "company": "OKX Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/ai-agent-product-expert-middleware-at-okx-4413533353",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "AI & Machine Learning",
+   "industry": "Finance, banking & insurance",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "AI Agents",
+    "CI/CD",
+    "DevOps"
+   ],
+   "snippet": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, gi"
+  },
+  {
+   "id": "4398455565",
+   "title": "C++ Trading Developer, Quant Trading Team",
+   "company": "Crypto.com Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/c%2B%2B-trading-developer-quant-trading-team-at-crypto-com-4398455565",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Software Engineering",
+   "industry": "Finance, banking & insurance",
+   "field": "Software Engineering",
+   "skills": [
+    "C++",
+    "MongoDB"
+   ],
+   "snippet": "Continuously improve the design and performance of our automated trading system, including exchange connectivity, derivatives pricing model, order and risk management system Implementing trading strat"
+  },
+  {
+   "id": "4478196760",
+   "title": "Consultant, AI Agents & Data Analytics for AI City Brain (Ref: SCD/11110)",
+   "company": "HKPC - Hong Kong Productivity Council",
+   "location": "Kowloon, Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/consultant-ai-agents-data-analytics-for-ai-city-brain-ref-scd-11110-at-hkpc-hong-kong-productivity-council-4478196760",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "AI & Machine Learning",
+   "industry": "Government, public & education",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "SQL",
+    "Statistics",
+    "Data Analytics",
+    "Generative AI",
+    "AI Agents"
+   ],
+   "snippet": "HKPC will take into consideration both the quantitative and qualitative requirements of the position when selecting the suitable candidates. A competitive salary package commensurate with academic qua"
+  },
+  {
+   "id": "4405966759",
+   "title": "Global Banking & Markets, Goldman Sachs Electronic Trading (GSET) C++/Java Developer, Vice President, Hong Kong/ Tokyo",
+   "company": "Goldman Sachs Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/global-banking-markets-goldman-sachs-electronic-trading-gset-c%2B%2B-java-developer-vice-president-hong-kong-tokyo-at-goldman-sachs-4405966759",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Software Engineering",
+   "industry": "Finance, banking & insurance",
+   "field": "Software Engineering",
+   "skills": [
+    "Java",
+    "C++",
+    "Data Analytics",
+    "Machine Learning",
+    "Linux",
+    "Agile / Scrum"
+   ],
+   "snippet": "Job Description What We Do At Goldman Sachs, our Engineers don't just make things – we make things possible. Change the world by connecting people and capital with ideas. Solve the most challenging an"
+  },
+  {
+   "id": "4432014719",
+   "title": "Lead eSoftware engineer, Smart Order Routing C++, Equities Technologies Team",
+   "company": "JPMorganChase",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/lead-esoftware-engineer-smart-order-routing-c%2B%2B-equities-technologies-team-at-jpmorganchase-4432014719",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Software Engineering",
+   "industry": "Finance, banking & insurance",
+   "field": "Software Engineering",
+   "skills": [
+    "C++",
+    "Machine Learning",
+    "CI/CD",
+    "Agile / Scrum"
+   ],
+   "snippet": "Job Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Lead Software Engineer at JPMorgan Chase within the Corpora"
+  },
+  {
+   "id": "4431888561",
+   "title": "MARKETING ANALYTICS & PERFORMANCE INSIGHTS MANAGER",
+   "company": "SatelitArt Advertising Limited",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/marketing-analytics-performance-insights-manager-at-satelitart-advertising-limited-4431888561",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Data Analyst & BI",
+   "industry": "Retail, media & consumer",
+   "field": "Data & Analytics",
+   "skills": [
+    "Looker",
+    "Data Visualization",
+    "Data Analytics"
+   ],
+   "snippet": "home / Career / Marketing Analytics & Performance Insights Manager Full-Time Office+Remote Marketing Analytics & Performance Insights Manager We are a marketing agency focused on building performance-"
+  },
+  {
+   "id": "4220376807",
+   "title": "Senior Data Analyst",
+   "company": "Tiger-Recruitment Agency",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-data-analyst-at-tiger-recruitment-agency-4220376807",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Data Analyst & BI",
+   "industry": "Recruitment agency",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "SQL",
+    "Power BI",
+    "Tableau",
+    "Data Governance",
+    "Data Quality",
+    "Data Visualization",
+    "Statistics",
+    "Data Analytics",
+    "Machine Learning"
+   ],
+   "snippet": "We are an innovative leader in the [industry/sector], utilizing data-driven strategies to drive business performance. We are looking for a highly skilled Senior Data Analyst to join our dynamic team. "
+  },
+  {
+   "id": "4433671098",
+   "title": "Senior Staff Software Engineer, Mobile Infrastructure",
+   "company": "OKX Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-staff-software-engineer-mobile-infrastructure-at-okx-4433671098",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Software Engineering",
+   "industry": "Finance, banking & insurance",
+   "field": "Software Engineering",
+   "skills": [
+    "Java",
+    "C++",
+    "Kotlin",
+    "Swift",
+    "React",
+    "Flutter",
+    "Android",
+    "iOS"
+   ],
+   "snippet": "OKX will be prioritising applicants who have a current right to work in Hong Kong, and do not require OKX's sponsorship of a visa. Who We Are At OKX, we believe that the future will be reshaped by cry"
+  },
+  {
+   "id": "4246229247",
+   "title": "Site reliability engineer – Python Developer – Global Tier-One Hedge Fund",
+   "company": "BAH Partners Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/site-reliability-engineer-%E2%80%93-python-developer-%E2%80%93-global-tier-one-hedge-fund-at-bah-partners-4246229247",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Cloud & Platform",
+   "industry": "Recruitment agency",
+   "field": "Cloud & Platform",
+   "skills": [
+    "Python",
+    "Kafka",
+    "PostgreSQL",
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "Linux",
+    "CI/CD",
+    "DevOps"
+   ],
+   "snippet": "Site Reliability Engineer – Python Developer – Global Tier-One Hedge Fund Are you a strong Python engineer with great communication skills and a passion for solving complex problems in finance? Join a"
+  },
+  {
+   "id": "4119662760",
+   "title": "Senior Manager, Investment Risk (Data Engineering)",
+   "company": "The Hong Kong Jockey Club Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-manager-investment-risk-data-engineering-at-the-hong-kong-jockey-club-4119662760",
+   "postedDate": "2026-12-07",
+   "daysAgo": 14,
+   "role": "Data Engineering",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "SQL",
+    "Excel",
+    "Alteryx",
+    "ETL"
+   ],
+   "snippet": "The Department The Investment Risk Department is an integral part of the Investment Office as is deeply involved in the investment management process. The department is responsible for providing an in"
+  },
+  {
+   "id": "4432187198",
+   "title": "Software Engineer, Framework Engineering",
+   "company": "Nex Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/software-engineer-framework-engineering-at-nex-4432187198",
+   "postedDate": "2026-12-07",
+   "daysAgo": 14,
+   "role": "Software Engineering",
+   "industry": "Technology & telecom",
+   "field": "Software Engineering",
+   "skills": [
+    "Java",
+    "C++",
+    "C#",
+    "Rust",
+    "Machine Learning",
+    "Computer Vision",
+    "CI/CD"
+   ],
+   "snippet": "Nex is located in San Jose, California, USA and Hong Kong."
+  },
+  {
+   "id": "4426215961",
+   "title": "AI Engineering Manager/ Senior Manager - LLMs, RAG, agentic workflows",
+   "company": "WilliamSELECT Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/ai-engineering-manager-senior-manager-llms-rag-agentic-workflows-at-williamselect-4426215961",
+   "postedDate": "2026-11-30",
+   "daysAgo": 21,
+   "role": "AI & Machine Learning",
+   "industry": "Recruitment agency",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "Machine Learning",
+    "PyTorch",
+    "Hugging Face",
+    "LangChain",
+    "LLM",
+    "Generative AI",
+    "AI Agents",
+    "MLOps",
+    "AWS",
+    "Azure",
+    "Google Cloud"
+   ],
+   "snippet": "This is an exciting opportunity in a global consulting firm (3,000+ consultants, 19 countries) where data, AI, and creativity drive real business transformation. We’re hiring an AI Engineering Manager"
+  },
+  {
+   "id": "4235401224",
+   "title": "Data Architect",
+   "company": "Whale TV Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-architect-at-whale-tv-4235401224",
+   "postedDate": "2026-11-30",
+   "daysAgo": 21,
+   "role": "Data Architecture",
+   "industry": "Technology & telecom",
+   "field": "Data & Analytics",
+   "skills": [
+    "Data Warehousing",
+    "ETL",
+    "Data Analytics"
+   ],
+   "snippet": "Keywords: Data Architecture, Data Warehouse, Data Processing, Data Mining Referrals increase your chances of interviewing at Whale TV by 2x"
+  },
+  {
+   "id": "4430338629",
+   "title": "Senior System Analyst / Tech Lead (Java/Python/ AI) - Multiple headcount",
+   "company": "Gravitas Recruitment Group (Global) Ltd Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-system-analyst-tech-lead-java-python-ai-multiple-headcount-at-gravitas-recruitment-group-global-ltd-4430338629",
+   "postedDate": "2026-11-30",
+   "daysAgo": 21,
+   "role": "AI & Machine Learning",
+   "industry": "Recruitment agency",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "Java",
+    "MLOps",
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Microservices"
+   ],
+   "snippet": "IT System Custom Software Development and IT System Data Services"
+  }
+ ],
+ "method": {
+  "source": "Public LinkedIn job listings found with agent-reach (public-web search).",
+  "queries": 30,
+  "note": "Counts cover ads that were visible on the snapshot date. Skills are matched from the ad title and the public text of the ad. Ads that do not show a posting date, or that show a different location, are left out.",
+  "weekChangeNote": "Week change compares ads posted in the last 7 days with ads posted 8–14 days ago. It moves with a small number of ads.",
+  "industryNote": "Industry is the employer's business, set by a rule file: a company table first, then keywords in the company name and ad text. Ads from recruitment agencies have their own group because the real employer is hidden. They are not part of the industry shares. Every sector is shown, even when it has 0 ads.",
+  "fieldNote": "Work field is the area of the job, grouped from the role groups: AI & Machine Learning; Data & Analytics (data science, data analysis and BI, data engineering, analytics engineering, data architecture); Software Engineering; Cloud & Platform."
+ }
+}

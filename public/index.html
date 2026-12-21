@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hong Kong AI &amp; Tech Job Insights</title>
+    <meta
+      name="description"
+      content="Daily view of Hong Kong AI, data and software job ads on LinkedIn: top skills, role groups, industries, companies hiring and sample jobs."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23143b86'/%3E%3Crect x='7' y='16' width='4' height='9' fill='%237fd6cc'/%3E%3Crect x='14' y='11' width='4' height='14' fill='%23ffffff'/%3E%3Crect x='21' y='7' width='4' height='18' fill='%237fd6cc'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Hong Kong · AI, data &amp; software roles</p>
+        <h1>Which skills do Hong Kong tech employers ask for?</h1>
+        <p class="lede">
+          A daily count of public LinkedIn job ads in Hong Kong, posted in the last 30 days. Use it to choose your
+          next skill to learn.
+        </p>
+        <p class="stamp" id="stamp">Loading the latest snapshot…</p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="cards" id="cards" aria-label="Summary"></section>
+
+      <section class="panel" id="sector-panel" aria-labelledby="sector-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="sector-title">Industry and work field</h2>
+            <p class="sub">
+              Two separate views of the same ads. <strong>Industry</strong> is the employer's business.
+              <strong>Work field</strong> is the area of the job. Select a row to filter the cards, the skill ranking
+              and the job list below. Select the same row again, or press Clear filter, to remove the filter.
+            </p>
+          </div>
+          <div class="filter-box">
+            <span class="pill" id="filter-summary" hidden></span>
+            <button type="button" class="chip" id="clear-filter" hidden>Clear filter</button>
+          </div>
+        </div>
+        <div class="grid-2 sector-lists">
+          <div>
+            <h3>By industry</h3>
+            <p class="sub small">
+              Share is taken from the ads with a named employer. Ads from recruitment agencies have their own group
+              and are not part of the shares. Every sector is listed, even with 0 ads.
+            </p>
+            <div id="industries" class="bar-list"></div>
+          </div>
+          <div>
+            <h3>By work field</h3>
+            <p class="sub small">Share is taken from all ads in the 30-day window.</p>
+            <div id="fields" class="bar-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="skills-panel" aria-labelledby="skills-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="skills-title">Top skills in job ads</h2>
+            <p class="sub" id="skills-sub">
+              The number shows how many ads in the window mention the skill. The change compares ads posted in the
+              last 7 days with ads posted 8–14 days ago.
+            </p>
+          </div>
+          <div class="chips" id="skill-filters" role="group" aria-label="Filter skills by category"></div>
+        </div>
+        <div id="skills" class="skill-list"></div>
+      </section>
+
+      <div class="grid-2">
+        <section class="panel" aria-labelledby="roles-title">
+          <h2 id="roles-title">Role groups</h2>
+          <p class="sub">All ads in the window, grouped by the role named in the title. The sector filters do not change this panel.</p>
+          <div id="roles" class="bar-list"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="activity-title">
+          <h2 id="activity-title">Hiring activity by week</h2>
+          <p class="sub">When all ads in the 30-day window were posted. The sector filters do not change this panel.</p>
+          <div id="activity" class="bar-list"></div>
+        </section>
+      </div>
+
+      <div class="grid-2">
+        <section class="panel" aria-labelledby="companies-title">
+          <h2 id="companies-title">Companies hiring most</h2>
+          <p class="sub">Companies with the most ads in the window. The sector filters do not change this panel.</p>
+          <div id="companies" class="bar-list"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="history-title">
+          <h2 id="history-title">Snapshot history</h2>
+          <p class="sub">One snapshot is saved each day. The change over time grows as days are added.</p>
+          <div id="history" class="bar-list"></div>
+        </section>
+      </div>
+
+      <section class="panel" id="jobs-panel" aria-labelledby="jobs-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="jobs-title">Job ads in the window</h2>
+            <p class="sub">Each row links to the public LinkedIn job page. Job text stays as the employer wrote it.</p>
+          </div>
+          <span class="pill" id="jobs-count"></span>
+        </div>
+        <div id="jobs" class="jobs"></div>
+      </section>
+
+      <section class="panel method" aria-labelledby="method-title">
+        <h2 id="method-title">How this page is made</h2>
+        <ul id="method"></ul>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap">
+        <p>Hong Kong AI &amp; Tech Job Insights · A local project, built and hosted on Freebuff.</p>
+      </div>
+    </footer>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

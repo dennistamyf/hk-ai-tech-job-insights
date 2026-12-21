@@ -1,0 +1,115 @@
+{
+  "note": "Industry = the employer's business. Work field = the area of the job. A company key is matched as a whole word, case-insensitive, and the longest key wins. Keywords are a fallback for companies that are not in the table: first the company name, then the ad title and snippet.",
+  "industries": [
+    {
+      "name": "Technology & telecom",
+      "keywords": ["technology", "technologies", "software", "tech", "telecom", "telecommunications", "digital", "cloud", "data centre", "saas", "blockchain", "web3", "electronics", "smart tv", "cybersecurity", "information technology"]
+    },
+    {
+      "name": "Finance, banking & insurance",
+      "keywords": ["bank", "banking", "insurance", "finance", "financial", "asset management", "securities", "exchange", "fintech", "payments", "investment", "trading"]
+    },
+    {
+      "name": "Engineering, construction & property",
+      "keywords": ["engineering", "construction", "property", "real estate", "architecture", "building", "civil", "electrical", "mechanical", "facilities", "estates"]
+    },
+    {
+      "name": "Consulting & professional services",
+      "keywords": ["consulting", "consultancy", "advisory", "professional services", "accounting", "audit", "legal"]
+    },
+    {
+      "name": "Government, public & education",
+      "keywords": ["government", "public", "education", "university", "school", "council", "authority", "statutory", "hospital", "health"]
+    },
+    {
+      "name": "Retail, media & consumer",
+      "keywords": ["retail", "media", "advertising", "marketing", "consumer", "food", "fashion", "beauty", "entertainment", "e-commerce", "ecommerce", "travel", "hotel", "gaming", "leisure"]
+    },
+    { "name": "Other", "keywords": [] }
+  ],
+  "recruiter": {
+    "name": "Recruitment agency",
+    "keywords": ["recruitment", "recruiting", "staffing", "talent search", "talent solutions", "executive search", "headhunt", "employment agency"]
+  },
+  "companies": {
+    "OKX": "Finance, banking & insurance",
+    "Crypto.com": "Finance, banking & insurance",
+    "Tower Research Capital": "Finance, banking & insurance",
+    "Goldman Sachs": "Finance, banking & insurance",
+    "JPMorganChase": "Finance, banking & insurance",
+    "JPMorgan": "Finance, banking & insurance",
+    "Whale TV": "Technology & telecom",
+    "Nex": "Technology & telecom",
+    "HKPC": "Government, public & education",
+    "Hong Kong Productivity Council": "Government, public & education",
+    "SatelitArt": "Retail, media & consumer",
+    "The Hong Kong Jockey Club": "Other",
+    "MC Group": "Other",
+    "BAH Partners": "Recruitment agency",
+    "WilliamSELECT": "Recruitment agency",
+    "Tiger-Recruitment Agency": "Recruitment agency",
+    "Gravitas Recruitment Group": "Recruitment agency",
+    "HSBC": "Finance, banking & insurance",
+    "Standard Chartered": "Finance, banking & insurance",
+    "Bank of China": "Finance, banking & insurance",
+    "Hang Seng Bank": "Finance, banking & insurance",
+    "Morgan Stanley": "Finance, banking & insurance",
+    "Citigroup": "Finance, banking & insurance",
+    "Citi": "Finance, banking & insurance",
+    "UBS": "Finance, banking & insurance",
+    "Nomura": "Finance, banking & insurance",
+    "Bloomberg": "Finance, banking & insurance",
+    "Manulife": "Finance, banking & insurance",
+    "AIA": "Finance, banking & insurance",
+    "Prudential": "Finance, banking & insurance",
+    "Fidelity": "Finance, banking & insurance",
+    "Binance": "Finance, banking & insurance",
+    "Bybit": "Finance, banking & insurance",
+    "Mox Bank": "Finance, banking & insurance",
+    "ZA Bank": "Finance, banking & insurance",
+    "HKT": "Technology & telecom",
+    "PCCW": "Technology & telecom",
+    "China Mobile": "Technology & telecom",
+    "Huawei": "Technology & telecom",
+    "Lenovo": "Technology & telecom",
+    "Tencent": "Technology & telecom",
+    "Alibaba": "Technology & telecom",
+    "ByteDance": "Technology & telecom",
+    "Microsoft": "Technology & telecom",
+    "Google": "Technology & telecom",
+    "Amazon Web Services": "Technology & telecom",
+    "AWS": "Technology & telecom",
+    "Meta": "Technology & telecom",
+    "Apple": "Technology & telecom",
+    "Oracle": "Technology & telecom",
+    "Salesforce": "Technology & telecom",
+    "SenseTime": "Technology & telecom",
+    "Lalamove": "Technology & telecom",
+    "Klook": "Technology & telecom",
+    "Animoca Brands": "Technology & telecom",
+    "HashKey": "Finance, banking & insurance",
+    "Accenture": "Consulting & professional services",
+    "Deloitte": "Consulting & professional services",
+    "PwC": "Consulting & professional services",
+    "KPMG": "Consulting & professional services",
+    "EY": "Consulting & professional services",
+    "DBS Bank": "Finance, banking & insurance",
+    "Cathay Pacific": "Retail, media & consumer",
+    "MTR Corporation": "Engineering, construction & property",
+    "CLP Power": "Engineering, construction & property",
+    "Hong Kong Exchanges and Clearing": "Finance, banking & insurance",
+    "HKEX": "Finance, banking & insurance",
+    "Hong Kong Monetary Authority": "Government, public & education",
+    "ASTRI": "Government, public & education"
+  },
+  "fields": [
+    { "name": "AI & Machine Learning", "roles": ["AI & Machine Learning"] },
+    {
+      "name": "Data & Analytics",
+      "roles": ["Data Science", "Data Analyst & BI", "Data Engineering", "Analytics Engineering", "Data Architecture"]
+    },
+    { "name": "Software Engineering", "roles": ["Software Engineering"] },
+    { "name": "Cloud & Platform", "roles": ["Cloud & Platform"] }
+  ],
+  "defaultIndustry": "Other"
+}

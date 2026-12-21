@@ -1,0 +1,15 @@
+{
+  "name": "hk-ai-job-insights",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily Hong Kong AI, data and software job insights from public LinkedIn job ads.",
+  "scripts": {
+    "scrape": "node scripts/scrape.mjs",
+    "build": "node scripts/build.mjs",
+    "daily": "node scripts/scrape.mjs && node scripts/build.mjs && node scripts/check-daily.mjs",
+    "check": "node scripts/check-daily.mjs",
+    "scheduler": "node scripts/scheduler.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}
