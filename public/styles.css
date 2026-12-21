@@ -83,6 +83,28 @@ main {
   gap: 18px;
 }
 
+.time-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 16px;
+}
+
+.time-title {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.time-bar .chip {
+  font-size: 0.82rem;
+  padding: 5px 12px;
+}
+
 .cards {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -472,6 +494,12 @@ main {
 .tag.field {
   background: #ece9ff;
   color: #3d2c8d;
+}
+
+.tag.source {
+  background: #eef1f6;
+  color: #33405a;
+  font-weight: 600;
 }
 
 .pill {
