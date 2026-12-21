@@ -49,15 +49,25 @@ if (!files.length) {
     const all = [...new Set(s.queries || [])];
     const seen = new Set((s.perQuery || []).map((p) => p.query));
     const missing = all.filter((q) => !seen.has(q));
-    if (missing.length) problems.push(`Today's snapshot: ${missing.length} queries have no result record.`);
-    if ((s.errors || []).length) problems.push(`Today's snapshot: ${s.errors.length} query errors (${s.errors.map((e) => e.code || e.query).join(", ")}).`);
-    if ((s.errors || []).length) {
-      const msgs = [...new Set(s.errors.map((e) => String(e.message || "").replace(/\s+/g, " ").slice(0, 500)))].slice(0, 2);
-      const names = s.errors.slice(0, 3).map((e) => e.query);
-      problems.push(`Error details: ${msgs.join(" | ")}`);
-      problems.push(`Failing queries: ${names.join(" | ")}`);
+
+    // LinkedIn is one source. A partly failed read is a warning, so a day with
+    // usable ads from any site is still saved. No ads at all is a failure.
+    const failed = s.errors || [];
+    if (!s.jobs.length) problems.push("Today's snapshot: no ads at all.");
+    if (!missing.length && !failed.length) {
+      ok.push(`All ${all.length} LinkedIn searches have a result in today's snapshot, no errors.`);
+    } else {
+      const codes = [...new Set(failed.map((e) => e.code || "error"))].join(", ");
+      warns.push(
+        `LinkedIn: ${failed.length} of ${all.length} searches failed${codes ? ` [${codes}]` : ""}, ${missing.length} have no result. Ads from those searches are missing; the other sites are used.`
+      );
+      if (failed.length) {
+        const msgs = [...new Set(failed.map((e) => String(e.message || "").replace(/\s+/g, " ").slice(0, 300)))].slice(0, 2);
+        const names = failed.slice(0, 3).map((e) => e.query);
+        warns.push(`Error details: ${msgs.join(" | ")}`);
+        warns.push(`Failing searches: ${names.join(" | ")}`);
+      }
     }
-    if (!missing.length && !(s.errors || []).length) ok.push(`All ${all.length} queries have a result in today's snapshot, no errors.`);
     ok.push(`Today's snapshot has ${s.jobs.length} unique ads in scope.`);
 
     // One cap per job site: no site may add more than MAX_PER_SITE ads.
@@ -89,8 +99,8 @@ if (!files.length) {
     } else ok.push(`Jobsdb: ${bySite.Jobsdb || 0} ads from ${jd.perQuery.length} result pages, no errors.`);
 
     const rawToday = existsSync(RAW) ? (await readdir(RAW)).filter((f) => f.startsWith(TODAY)).length : 0;
-    if (rawToday) ok.push(`Raw query results saved for today: ${rawToday} files.`);
-    else problems.push("No raw query results saved for today in data/raw/queries.");
+    if (rawToday) ok.push(`Raw LinkedIn query results saved for today: ${rawToday} files.`);
+    else warns.push("No raw LinkedIn query results saved for today.");
   }
 }
 
