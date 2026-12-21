@@ -1,86 +1,137 @@
 {
- "generatedAt": "2026-12-21T05:42:17.776Z",
+ "generatedAt": "2026-12-21T08:12:46.299Z",
  "snapshotDate": "2026-12-21",
  "windowDays": 30,
  "totals": {
-  "jobs": 16,
-  "jobsLast7": 2,
-  "companies": 15,
-  "skillsTracked": 48,
+  "jobs": 71,
+  "jobsLast7": 20,
+  "jobsLast30": 42,
+  "jobsAnyAge": 71,
+  "bySource": {
+   "cpjobs": 39,
+   "LinkedIn": 32
+  },
+  "companies": 38,
+  "skillsTracked": 65,
   "skillListSize": 97,
   "roles": 6,
-  "namedEmployerAds": 12,
-  "recruiterAds": 4
+  "namedEmployerAds": 68,
+  "recruiterAds": 3
  },
  "skills": [
   {
+   "name": "SQL",
+   "category": "Languages",
+   "count": 26,
+   "share": 36.6,
+   "thisWeek": 7,
+   "prevWeek": 6,
+   "weekChange": 1
+  },
+  {
    "name": "Python",
    "category": "Languages",
-   "count": 7,
-   "share": 43.8,
-   "thisWeek": 1,
-   "prevWeek": 3,
-   "weekChange": -2
-  },
-  {
-   "name": "Machine Learning",
-   "category": "AI & ML",
-   "count": 6,
-   "share": 37.5,
-   "thisWeek": 1,
-   "prevWeek": 3,
-   "weekChange": -2
-  },
-  {
-   "name": "C++",
-   "category": "Languages",
-   "count": 5,
-   "share": 31.3,
-   "thisWeek": 0,
-   "prevWeek": 4,
-   "weekChange": -4
+   "count": 23,
+   "share": 32.4,
+   "thisWeek": 8,
+   "prevWeek": 2,
+   "weekChange": 6
   },
   {
    "name": "Data Analytics",
    "category": "Data & BI",
-   "count": 5,
-   "share": 31.3,
-   "thisWeek": 0,
+   "count": 21,
+   "share": 29.6,
+   "thisWeek": 1,
    "prevWeek": 4,
-   "weekChange": -4
-  },
-  {
-   "name": "CI/CD",
-   "category": "Cloud & DevOps",
-   "count": 4,
-   "share": 25,
-   "thisWeek": 0,
-   "prevWeek": 3,
    "weekChange": -3
   },
   {
    "name": "Java",
    "category": "Languages",
-   "count": 4,
-   "share": 25,
+   "count": 16,
+   "share": 22.5,
+   "thisWeek": 7,
+   "prevWeek": 8,
+   "weekChange": -1
+  },
+  {
+   "name": "Statistics",
+   "category": "Data & BI",
+   "count": 12,
+   "share": 16.9,
+   "thisWeek": 0,
+   "prevWeek": 1,
+   "weekChange": -1
+  },
+  {
+   "name": "Data Visualization",
+   "category": "Data & BI",
+   "count": 11,
+   "share": 15.5,
    "thisWeek": 0,
    "prevWeek": 2,
    "weekChange": -2
   },
   {
-   "name": "AI Agents",
-   "category": "AI & ML",
-   "count": 3,
-   "share": 18.8,
-   "thisWeek": 0,
-   "prevWeek": 2,
-   "weekChange": -2
+   "name": "JavaScript",
+   "category": "Languages",
+   "count": 11,
+   "share": 15.5,
+   "thisWeek": 5,
+   "prevWeek": 5,
+   "weekChange": 0
   },
   {
-   "name": "AWS",
+   "name": "Linux",
    "category": "Cloud & DevOps",
-   "count": 3,
-   "share": 18.8,
+   "count": 9,
+   "share": 12.7,
+   "thisWeek": 5,
+   "prevWeek": 4,
+   "weekChange": 1
+  },
+  {
+   "name": "Power BI",
+   "category": "Data & BI",
+   "count": 9,
+   "share": 12.7,
+   "thisWeek": 0,
+   "prevWeek": 1,
+   "weekChange": -1
+  },
+  {
+   "name": "Generative AI",
+   "category": "AI & ML",
+   "count": 8,
+   "share": 11.3,
+   "thisWeek": 2,
+   "prevWeek": 1,
+   "weekChange": 1
+  },
+  {
+   "name": "LLM",
+   "category": "AI & ML",
+   "count": 8,
+   "share": 11.3,
+   "thisWeek": 5,
+   "prevWeek": 1,
+   "weekChange": 4
+  },
+  {
+   "name": "Machine Learning",
+   "category": "AI & ML",
+   "count": 8,
+   "share": 11.3,
+   "thisWeek": 1,
+   "prevWeek": 1,
+   "weekChange": 0
+  },
+  {
+   "name": "Tableau",
+   "category": "Data & BI",
+   "count": 7,
+   "share": 9.9,
    "thisWeek": 0,
    "prevWeek": 1,
    "weekChange": -1
@@ -88,550 +139,871 @@
   {
    "name": "Azure",
    "category": "Cloud & DevOps",
-   "count": 3,
-   "share": 18.8,
+   "count": 6,
+   "share": 8.5,
+   "thisWeek": 2,
+   "prevWeek": 2,
+   "weekChange": 0
+  },
+  {
+   "name": "C#",
+   "category": "Languages",
+   "count": 6,
+   "share": 8.5,
+   "thisWeek": 5,
+   "prevWeek": 0,
+   "weekChange": 5
+  },
+  {
+   "name": "Excel",
+   "category": "Data & BI",
+   "count": 6,
+   "share": 8.5,
    "thisWeek": 0,
    "prevWeek": 1,
    "weekChange": -1
   },
   {
-   "name": "Linux",
-   "category": "Cloud & DevOps",
-   "count": 3,
-   "share": 18.8,
-   "thisWeek": 1,
-   "prevWeek": 2,
-   "weekChange": -1
+   "name": "HTML/CSS",
+   "category": "Software",
+   "count": 6,
+   "share": 8.5,
+   "thisWeek": 3,
+   "prevWeek": 3,
+   "weekChange": 0
   },
   {
-   "name": "SQL",
-   "category": "Languages",
-   "count": 3,
-   "share": 18.8,
+   "name": "AI Agents",
+   "category": "AI & ML",
+   "count": 5,
+   "share": 7,
+   "thisWeek": 1,
+   "prevWeek": 1,
+   "weekChange": 0
+  },
+  {
+   "name": "Data Modeling",
+   "category": "Data & BI",
+   "count": 5,
+   "share": 7,
+   "thisWeek": 1,
+   "prevWeek": 1,
+   "weekChange": 0
+  },
+  {
+   "name": "Data Quality",
+   "category": "Data & BI",
+   "count": 5,
+   "share": 7,
    "thisWeek": 0,
    "prevWeek": 2,
    "weekChange": -2
+  },
+  {
+   "name": "MySQL",
+   "category": "Data & BI",
+   "count": 5,
+   "share": 7,
+   "thisWeek": 3,
+   "prevWeek": 2,
+   "weekChange": 1
+  },
+  {
+   "name": "Vector Database",
+   "category": "AI & ML",
+   "count": 5,
+   "share": 7,
+   "thisWeek": 4,
+   "prevWeek": 0,
+   "weekChange": 4
   },
   {
    "name": "Agile / Scrum",
    "category": "Ways of working",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 0,
+   "count": 4,
+   "share": 5.6,
+   "thisWeek": 2,
    "prevWeek": 2,
-   "weekChange": -2
-  },
-  {
-   "name": "Data Governance",
-   "category": "Data & BI",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 1,
-   "prevWeek": 1,
    "weekChange": 0
   },
   {
-   "name": "Data Visualization",
+   "name": "Data Pipelines",
    "category": "Data & BI",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 0,
-   "prevWeek": 2,
-   "weekChange": -2
-  },
-  {
-   "name": "DevOps",
-   "category": "Cloud & DevOps",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 0,
-   "prevWeek": 2,
-   "weekChange": -2
+   "count": 4,
+   "share": 5.6,
+   "thisWeek": 1,
+   "prevWeek": 1,
+   "weekChange": 0
   },
   {
    "name": "Docker",
    "category": "Cloud & DevOps",
-   "count": 2,
-   "share": 12.5,
+   "count": 4,
+   "share": 5.6,
    "thisWeek": 1,
-   "prevWeek": 0,
-   "weekChange": 1
-  },
-  {
-   "name": "ETL",
-   "category": "Data & BI",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 0,
-   "prevWeek": 0,
-   "weekChange": 0
-  },
-  {
-   "name": "Generative AI",
-   "category": "AI & ML",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 0,
    "prevWeek": 1,
-   "weekChange": -1
-  },
-  {
-   "name": "Google Cloud",
-   "category": "Cloud & DevOps",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 0,
-   "prevWeek": 1,
-   "weekChange": -1
-  },
-  {
-   "name": "Kubernetes",
-   "category": "Cloud & DevOps",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 1,
-   "prevWeek": 0,
-   "weekChange": 1
-  },
-  {
-   "name": "MLOps",
-   "category": "AI & ML",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 0,
-   "prevWeek": 0,
    "weekChange": 0
-  },
-  {
-   "name": "PyTorch",
-   "category": "AI & ML",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 1,
-   "prevWeek": 0,
-   "weekChange": 1
-  },
-  {
-   "name": "Statistics",
-   "category": "Data & BI",
-   "count": 2,
-   "share": 12.5,
-   "thisWeek": 0,
-   "prevWeek": 2,
-   "weekChange": -2
-  },
-  {
-   "name": "Alteryx",
-   "category": "Data & BI",
-   "count": 1,
-   "share": 6.3,
-   "thisWeek": 0,
-   "prevWeek": 0,
-   "weekChange": 0
-  },
-  {
-   "name": "Android",
-   "category": "Software",
-   "count": 1,
-   "share": 6.3,
-   "thisWeek": 0,
-   "prevWeek": 1,
-   "weekChange": -1
   }
  ],
  "skillCategories": {
-  "Python": "Languages",
-  "Machine Learning": "AI & ML",
-  "C++": "Languages",
-  "Data Analytics": "Data & BI",
-  "CI/CD": "Cloud & DevOps",
-  "Java": "Languages",
-  "AI Agents": "AI & ML",
-  "AWS": "Cloud & DevOps",
-  "Azure": "Cloud & DevOps",
-  "Linux": "Cloud & DevOps",
   "SQL": "Languages",
-  "Agile / Scrum": "Ways of working",
-  "Data Governance": "Data & BI",
+  "Python": "Languages",
+  "Data Analytics": "Data & BI",
+  "Java": "Languages",
+  "Statistics": "Data & BI",
   "Data Visualization": "Data & BI",
-  "DevOps": "Cloud & DevOps",
+  "JavaScript": "Languages",
+  "Linux": "Cloud & DevOps",
+  "Power BI": "Data & BI",
+  "Generative AI": "AI & ML",
+  "LLM": "AI & ML",
+  "Machine Learning": "AI & ML",
+  "Tableau": "Data & BI",
+  "Azure": "Cloud & DevOps",
+  "C#": "Languages",
+  "Excel": "Data & BI",
+  "HTML/CSS": "Software",
+  "AI Agents": "AI & ML",
+  "Data Modeling": "Data & BI",
+  "Data Quality": "Data & BI",
+  "MySQL": "Data & BI",
+  "Vector Database": "AI & ML",
+  "Agile / Scrum": "Ways of working",
+  "Data Pipelines": "Data & BI",
   "Docker": "Cloud & DevOps",
   "ETL": "Data & BI",
-  "Generative AI": "AI & ML",
-  "Google Cloud": "Cloud & DevOps",
-  "Kubernetes": "Cloud & DevOps",
+  "Git": "Cloud & DevOps",
+  "React": "Software",
+  "CI/CD": "Cloud & DevOps",
+  "Data Governance": "Data & BI",
+  "LangChain": "AI & ML",
+  "Prompt Engineering": "AI & ML",
+  "Apache Spark": "Data & BI",
+  "AWS": "Cloud & DevOps",
+  "C++": "Languages",
+  "Deep Learning": "AI & ML",
+  "Hadoop": "Data & BI",
+  "Microservices": "Cloud & DevOps",
   "MLOps": "AI & ML",
-  "PyTorch": "AI & ML",
-  "Statistics": "Data & BI",
+  "NLP": "AI & ML",
+  "RAG": "AI & ML",
+  "SAS": "Languages",
+  "VBA": "Languages",
+  "Vue.js": "Software",
   "Alteryx": "Data & BI",
   "Android": "Software",
-  "C#": "Languages",
-  "Computer Vision": "AI & ML",
-  "Data Pipelines": "Data & BI",
-  "Data Quality": "Data & BI",
-  "Data Warehousing": "Data & BI",
-  "Excel": "Data & BI",
-  "Flutter": "Software",
-  "Hugging Face": "AI & ML",
-  "iOS": "Software",
+  "Databricks": "Data & BI",
+  "DevOps": "Cloud & DevOps",
+  "Figma": "Ways of working",
+  "Fine-tuning": "AI & ML",
   "Kafka": "Data & BI",
   "Kotlin": "Languages",
-  "LangChain": "AI & ML",
-  "LLM": "AI & ML",
-  "Looker": "Data & BI",
-  "Microservices": "Cloud & DevOps",
-  "MongoDB": "Data & BI",
-  "PostgreSQL": "Data & BI",
-  "Power BI": "Data & BI",
-  "React": "Software",
-  "Rust": "Languages",
-  "Swift": "Languages",
-  "Tableau": "Data & BI",
-  "TensorFlow": "AI & ML"
+  "Kubernetes": "Cloud & DevOps",
+  "ML Frameworks": "AI & ML",
+  "PyTorch": "AI & ML",
+  "Qlik": "Data & BI",
+  "Redis": "Data & BI",
+  "REST API": "Cloud & DevOps",
+  "scikit-learn": "AI & ML",
+  "Snowflake": "Data & BI",
+  "Spring Boot": "Software",
+  "TensorFlow": "AI & ML",
+  "Terraform": "Cloud & DevOps",
+  "TypeScript": "Languages",
+  "XGBoost": "AI & ML"
  },
  "industries": [
   {
-   "name": "Finance, banking & insurance",
-   "count": 6,
-   "share": 50,
+   "name": "Other",
+   "count": 35,
+   "share": 51.5,
    "recruiter": false,
    "inShares": true
-  },
-  {
-   "name": "Recruitment agency",
-   "count": 4,
-   "share": null,
-   "recruiter": true,
-   "inShares": false
   },
   {
    "name": "Technology & telecom",
-   "count": 2,
-   "share": 16.7,
+   "count": 13,
+   "share": 19.1,
    "recruiter": false,
    "inShares": true
   },
   {
-   "name": "Other",
-   "count": 2,
-   "share": 16.7,
-   "recruiter": false,
-   "inShares": true
-  },
-  {
-   "name": "Government, public & education",
-   "count": 1,
-   "share": 8.3,
-   "recruiter": false,
-   "inShares": true
-  },
-  {
-   "name": "Retail, media & consumer",
-   "count": 1,
-   "share": 8.3,
+   "name": "Finance, banking & insurance",
+   "count": 8,
+   "share": 11.8,
    "recruiter": false,
    "inShares": true
   },
   {
    "name": "Engineering, construction & property",
-   "count": 0,
-   "share": 0,
+   "count": 5,
+   "share": 7.4,
    "recruiter": false,
    "inShares": true
   },
   {
+   "name": "Retail, media & consumer",
+   "count": 3,
+   "share": 4.4,
+   "recruiter": false,
+   "inShares": true
+  },
+  {
+   "name": "Recruitment agency",
+   "count": 3,
+   "share": null,
+   "recruiter": true,
+   "inShares": false
+  },
+  {
    "name": "Consulting & professional services",
-   "count": 0,
-   "share": 0,
+   "count": 2,
+   "share": 2.9,
+   "recruiter": false,
+   "inShares": true
+  },
+  {
+   "name": "Government, public & education",
+   "count": 2,
+   "share": 2.9,
    "recruiter": false,
    "inShares": true
   }
  ],
  "fields": [
   {
-   "name": "AI & Machine Learning",
-   "count": 6,
-   "share": 37.5
+   "name": "Data & Analytics",
+   "count": 34,
+   "share": 47.9
   },
   {
    "name": "Software Engineering",
-   "count": 5,
-   "share": 31.3
+   "count": 19,
+   "share": 26.8
   },
   {
-   "name": "Data & Analytics",
-   "count": 4,
-   "share": 25
+   "name": "AI & Machine Learning",
+   "count": 15,
+   "share": 21.1
   },
   {
    "name": "Cloud & Platform",
-   "count": 1,
-   "share": 6.3
+   "count": 3,
+   "share": 4.2
   }
  ],
  "roles": [
   {
-   "name": "AI & Machine Learning",
-   "count": 6,
-   "share": 37.5
+   "name": "Data Analyst & BI",
+   "count": 24,
+   "share": 33.8
   },
   {
    "name": "Software Engineering",
-   "count": 5,
-   "share": 31.3
+   "count": 19,
+   "share": 26.8
   },
   {
-   "name": "Data Analyst & BI",
-   "count": 2,
-   "share": 12.5
-  },
-  {
-   "name": "Cloud & Platform",
-   "count": 1,
-   "share": 6.3
-  },
-  {
-   "name": "Data Architecture",
-   "count": 1,
-   "share": 6.3
+   "name": "AI & Machine Learning",
+   "count": 15,
+   "share": 21.1
   },
   {
    "name": "Data Engineering",
-   "count": 1,
-   "share": 6.3
+   "count": 5,
+   "share": 7
+  },
+  {
+   "name": "Data Science",
+   "count": 5,
+   "share": 7
+  },
+  {
+   "name": "Cloud & Platform",
+   "count": 3,
+   "share": 4.2
   }
  ],
  "companies": [
   {
-   "name": "OKX Hong Kong",
+   "name": "CL Technical Services Ltd.",
+   "count": 25
+  },
+  {
+   "name": "JPC TEXSON LTD",
+   "count": 3
+  },
+  {
+   "name": "MTR Corporation Limited 香港鐵路有限公司",
+   "count": 3
+  },
+  {
+   "name": "AFSC OPERATIONS LIMITED",
    "count": 2
   },
   {
-   "name": "BAH Partners Hong Kong",
+   "name": "AIA Hong Kong and Macau Hong Kong",
+   "count": 2
+  },
+  {
+   "name": "Argyll Scott Hong Kong",
+   "count": 2
+  },
+  {
+   "name": "ASK IT Limited",
+   "count": 2
+  },
+  {
+   "name": "Securities and Futures Commission",
+   "count": 2
+  },
+  {
+   "name": "Adecco Hong Kong",
    "count": 1
   },
   {
-   "name": "Crypto.com Hong Kong",
+   "name": "Ambition Hong Kong",
    "count": 1
   },
   {
-   "name": "Goldman Sachs Hong Kong",
+   "name": "ANGLO-EASTERN SHIP MANAGEMENT LTD",
    "count": 1
   },
   {
-   "name": "Gravitas Recruitment Group (Global) Ltd Hong Kong",
-   "count": 1
-  },
-  {
-   "name": "HKPC - Hong Kong Productivity Council",
-   "count": 1
-  },
-  {
-   "name": "JPMorganChase",
-   "count": 1
-  },
-  {
-   "name": "MC Group",
-   "count": 1
-  },
-  {
-   "name": "Nex Hong Kong",
-   "count": 1
-  },
-  {
-   "name": "SatelitArt Advertising Limited",
-   "count": 1
-  },
-  {
-   "name": "The Hong Kong Jockey Club Hong Kong",
-   "count": 1
-  },
-  {
-   "name": "Tiger-Recruitment Agency",
+   "name": "AS Watson",
    "count": 1
   }
  ],
  "activity": [
   {
    "label": "Last 7 days",
-   "count": 2
+   "from": 0,
+   "to": 6,
+   "count": 20
   },
   {
-   "label": "8–14 days ago",
-   "count": 9
+   "label": "7–13 days ago",
+   "from": 7,
+   "to": 13,
+   "count": 16
   },
   {
-   "label": "15–21 days ago",
-   "count": 2
+   "label": "14–29 days ago",
+   "from": 14,
+   "to": 29,
+   "count": 6
   },
   {
-   "label": "22–30 days ago",
-   "count": 3
+   "label": "30–89 days ago",
+   "from": 30,
+   "to": 89,
+   "count": 4
+  },
+  {
+   "label": "90 days ago or more",
+   "from": 90,
+   "to": null,
+   "count": 25
   }
  ],
  "history": [
   {
    "date": "2026-12-21",
-   "jobs": 16,
-   "companies": 15
+   "counts": {
+    "d7": 20,
+    "d30": 42,
+    "d90": 46,
+    "all": 71
+   },
+   "companies": 38
   }
  ],
  "sincePrevious": null,
  "jobs": [
   {
-   "id": "4457415399",
-   "title": "Head of AI Productivity & Governance",
-   "company": "MC Group",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/head-of-ai-productivity-governance-at-mc-group-4457415399",
-   "postedDate": "2026-12-19",
-   "daysAgo": 2,
+   "id": "4287251",
+   "source": "cpjobs",
+   "title": "AI Application Developer (Java/ C#/ PHP, over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Homantin",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287251",
+   "postedDate": "2026-12-21",
+   "daysAgo": 0,
    "role": "AI & Machine Learning",
    "industry": "Other",
-   "field": "AI & Machine Learning",
-   "skills": [],
-   "snippet": "We are seeking a Head of AI Productivity & Governance — a hands-on AI architecture and transformation leader responsible for establishing the company's enterprise AI productivity and acceptance framew"
-  },
-  {
-   "id": "4387272139",
-   "title": "Machine Learning Engineer",
-   "company": "Tower Research Capital Hong Kong",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/machine-learning-engineer-at-tower-research-capital-4387272139",
-   "postedDate": "2026-12-17",
-   "daysAgo": 4,
-   "role": "AI & Machine Learning",
-   "industry": "Finance, banking & insurance",
-   "field": "AI & Machine Learning",
-   "skills": [
-    "Python",
-    "Data Pipelines",
-    "Data Governance",
-    "Machine Learning",
-    "TensorFlow",
-    "PyTorch",
-    "Docker",
-    "Kubernetes",
-    "Linux"
-   ],
-   "snippet": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track recor"
-  },
-  {
-   "id": "4413533353",
-   "title": "AI Agent Product Expert (Middleware)",
-   "company": "OKX Hong Kong",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/ai-agent-product-expert-middleware-at-okx-4413533353",
-   "postedDate": "2026-12-14",
-   "daysAgo": 7,
-   "role": "AI & Machine Learning",
-   "industry": "Finance, banking & insurance",
-   "field": "AI & Machine Learning",
-   "skills": [
-    "AI Agents",
-    "CI/CD",
-    "DevOps"
-   ],
-   "snippet": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, gi"
-  },
-  {
-   "id": "4398455565",
-   "title": "C++ Trading Developer, Quant Trading Team",
-   "company": "Crypto.com Hong Kong",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/c%2B%2B-trading-developer-quant-trading-team-at-crypto-com-4398455565",
-   "postedDate": "2026-12-14",
-   "daysAgo": 7,
-   "role": "Software Engineering",
-   "industry": "Finance, banking & insurance",
-   "field": "Software Engineering",
-   "skills": [
-    "C++",
-    "MongoDB"
-   ],
-   "snippet": "Continuously improve the design and performance of our automated trading system, including exchange connectivity, derivatives pricing model, order and risk management system Implementing trading strat"
-  },
-  {
-   "id": "4478196760",
-   "title": "Consultant, AI Agents & Data Analytics for AI City Brain (Ref: SCD/11110)",
-   "company": "HKPC - Hong Kong Productivity Council",
-   "location": "Kowloon, Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/consultant-ai-agents-data-analytics-for-ai-city-brain-ref-scd-11110-at-hkpc-hong-kong-productivity-council-4478196760",
-   "postedDate": "2026-12-14",
-   "daysAgo": 7,
-   "role": "AI & Machine Learning",
-   "industry": "Government, public & education",
    "field": "AI & Machine Learning",
    "skills": [
     "Python",
     "SQL",
-    "Statistics",
-    "Data Analytics",
-    "Generative AI",
-    "AI Agents"
+    "Java",
+    "C#"
    ],
-   "snippet": "HKPC will take into consideration both the quantitative and qualitative requirements of the position when selecting the suitable candidates. A competitive salary package commensurate with academic qua"
+   "snippet": "Job Description: Support the full system development lifecycle across the platform's modules, including tender preparation, evaluation, price estimation, and contract administration Liaise with users "
   },
   {
-   "id": "4405966759",
-   "title": "Global Banking & Markets, Goldman Sachs Electronic Trading (GSET) C++/Java Developer, Vice President, Hong Kong/ Tokyo",
-   "company": "Goldman Sachs Hong Kong",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/global-banking-markets-goldman-sachs-electronic-trading-gset-c%2B%2B-java-developer-vice-president-hong-kong-tokyo-at-goldman-sachs-4405966759",
+   "id": "4287252",
+   "source": "cpjobs",
+   "title": "AI Application Systems Engineer (Over $55K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287252",
+   "postedDate": "2026-12-21",
+   "daysAgo": 0,
+   "role": "AI & Machine Learning",
+   "industry": "Other",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "LLM",
+    "Vector Database"
+   ],
+   "snippet": "Job description: Analyze user requirements, conduct feasibility studies, and develop AI-driven automation solutions; Design, develop, deploy, and maintain AI-powered application systems, including sys"
+  },
+  {
+   "id": "4287327",
+   "source": "cpjobs",
+   "title": "Analyst Programmer (AI/ Java, over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287327",
+   "postedDate": "2026-12-21",
+   "daysAgo": 0,
+   "role": "AI & Machine Learning",
+   "industry": "Other",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "SQL",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "LLM",
+    "Generative AI",
+    "React",
+    "Vue.js",
+    "HTML/CSS"
+   ],
+   "snippet": "AI Java, JavaScript, SQL 5 days' work, Medical Coverage Job Description: Deliver end-to-end system development — from requirements gathering and analysis through development, testing, data conversion,"
+  },
+  {
+   "id": "4287249",
+   "source": "cpjobs",
+   "title": "Project Manager (AI, Data analytical)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Pokfulam",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287249",
+   "postedDate": "2026-12-21",
+   "daysAgo": 0,
+   "role": "AI & Machine Learning",
+   "industry": "Other",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Data Analytics"
+   ],
+   "snippet": "Key responsibilities Support the development and enhancement of an AI gateway to facilitate city management and cross-departmental integration. Assist supervisors in overseeing and coordinating with i"
+  },
+  {
+   "id": "4286599",
+   "source": "cpjobs",
+   "title": "SOFTWARE ENGINEER / ASST SOFTWARE ENGINEER - Japanese MNC smart innovative consumer electronics brand (Tsuen Wan)",
+   "company": "JPC TEXSON LTD",
+   "location": "Tsuen Wan",
+   "url": "https://www.cpjobs.com/hk/en/job/software-engineer-asst-software-engineer-japanese-mnc-smart-innovative-consumer-electronics-brand-tsuen-wan-4286599",
+   "postedDate": "2026-12-21",
+   "daysAgo": 0,
+   "role": "Software Engineering",
+   "industry": "Technology & telecom",
+   "field": "Software Engineering",
+   "skills": [
+    "Python",
+    "C++",
+    "Linux"
+   ],
+   "snippet": "COMPANY OVERVIEW We are a globally recognised Japanese brand specialising in smart handheld consumer electronics. We design, develop, manufacture, and market innovative electronic devices for customer"
+  },
+  {
+   "id": "4287246",
+   "source": "cpjobs",
+   "title": "System Developer - AI Platform (.NET, Java, Over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287246",
+   "postedDate": "2026-12-21",
+   "daysAgo": 0,
+   "role": "AI & Machine Learning",
+   "industry": "Other",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Java",
+    "C#"
+   ],
+   "snippet": "Job Description: Assist in system analysis, design, development, integration, and testing Gather and align requirements with users Design and code user interfaces Prepare system documentation Requirem"
+  },
+  {
+   "id": "4287330",
+   "source": "cpjobs",
+   "title": "System Developer - AI Platform (.NET, Java, Over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287330",
+   "postedDate": "2026-12-21",
+   "daysAgo": 0,
+   "role": "AI & Machine Learning",
+   "industry": "Other",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Java",
+    "C#"
+   ],
+   "snippet": "5 Days Work Stable working environment Medical Coverage Job Description: Assist in system analysis, design, development, integration, and testing Gather and align requirements with users Design and co"
+  },
+  {
+   "id": "4285453",
+   "source": "cpjobs",
+   "title": "SOFTWARE ENGINEER - Japanese smart innovative consumer electronics brand (Tsuen Wan)",
+   "company": "JPC TEXSON LTD",
+   "location": "Tsuen Wan",
+   "url": "https://www.cpjobs.com/hk/en/job/software-engineer-japanese-smart-innovative-consumer-electronics-brand-tsuen-wan-4285453",
+   "postedDate": "2026-12-20",
+   "daysAgo": 1,
+   "role": "Software Engineering",
+   "industry": "Technology & telecom",
+   "field": "Software Engineering",
+   "skills": [
+    "Python",
+    "C++",
+    "Linux"
+   ],
+   "snippet": "COMPANY OVERVIEW We are a globally recognised Japanese brand specialising in smart handheld consumer electronics. We design, develop, manufacture, and market innovative electronic devices for customer"
+  },
+  {
+   "id": "4287185",
+   "source": "cpjobs",
+   "title": "Programmer",
+   "company": "AFSC OPERATIONS LIMITED",
+   "location": "HK International Airport",
+   "url": "https://www.cpjobs.com/hk/en/job/programmer-4287185",
+   "postedDate": "2026-12-19",
+   "daysAgo": 2,
+   "role": "Software Engineering",
+   "industry": "Other",
+   "field": "Software Engineering",
+   "skills": [
+    "SQL",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "Linux",
+    "HTML/CSS"
+   ],
+   "snippet": "Key Responsibilities Develop, maintain, and enhance in-house business applications and ERP systems. Perform system analysis, design, coding, testing, implementation, and user support. Develop and opti"
+  },
+  {
+   "id": "4287050",
+   "source": "cpjobs",
+   "title": "AI Application Developer / AI Solutions Engineer (Python, HTML5, over $55K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287050",
+   "postedDate": "2026-12-18",
+   "daysAgo": 3,
+   "role": "AI & Machine Learning",
+   "industry": "Other",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "LangChain",
+    "LLM",
+    "Prompt Engineering",
+    "Vector Database"
+   ],
+   "snippet": "Key Responsibilities Analyze user requirements, conduct feasibility studies, and propose AI-powered automation solutions. Design, develop, implement, and maintain AI-driven application systems and wor"
+  },
+  {
+   "id": "4286939",
+   "source": "cpjobs",
+   "title": "Data Engineer (ETL, Hadoop, $25-32K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286939",
+   "postedDate": "2026-12-18",
+   "daysAgo": 3,
+   "role": "Data Engineering",
+   "industry": "Engineering, construction & property",
+   "field": "Data & Analytics",
+   "skills": [
+    "SQL",
+    "Java",
+    "Apache Spark",
+    "Hadoop",
+    "Kafka",
+    "Data Modeling",
+    "ETL",
+    "Data Pipelines",
+    "Linux",
+    "Microservices",
+    "Agile / Scrum"
+   ],
+   "snippet": "Key Responsibilities: Platform Operations & Engineering: Administer, maintain, and scale our big data and enterprise platform infrastructure, ensuring optimal performance and reliability. Data Integra"
+  },
+  {
+   "id": "4287051",
+   "source": "cpjobs",
+   "title": "Full Stack Developer (AI, Linux)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287051",
+   "postedDate": "2026-12-18",
+   "daysAgo": 3,
+   "role": "AI & Machine Learning",
+   "industry": "Technology & telecom",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "Machine Learning",
+    "RAG",
+    "LLM",
+    "Generative AI",
+    "Prompt Engineering",
+    "AI Agents",
+    "Vector Database",
+    "Fine-tuning",
+    "MLOps",
+    "Linux"
+   ],
+   "snippet": "Key responsibilities Assist with technical studies, proof-of-concept exercises and evaluations of AI technologies, including large language models, AI computing hardware, software platforms, model ser"
+  },
+  {
+   "id": "4287052",
+   "source": "cpjobs",
+   "title": "Junior Cloud Engineer (Alibaba/AWS, 5 days work, $30K-$35K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287052",
+   "postedDate": "2026-12-18",
+   "daysAgo": 3,
+   "role": "Cloud & Platform",
+   "industry": "Technology & telecom",
+   "field": "Cloud & Platform",
+   "skills": [
+    "AWS",
+    "Azure"
+   ],
+   "snippet": "Job Duties: Stand up tenant networks: VPC, subnets, routing, NAT or central inspection, flow logs, encryption, and edge policies. Apply the same pattern to UAT and production in separate accounts, wit"
+  },
+  {
+   "id": "4287053",
+   "source": "cpjobs",
+   "title": "Programmer (C#/.Net, over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kai Tak Cruise Terminal",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4287053",
+   "postedDate": "2026-12-18",
+   "daysAgo": 3,
+   "role": "Software Engineering",
+   "industry": "Other",
+   "field": "Software Engineering",
+   "skills": [
+    "SQL",
+    "JavaScript",
+    "C#"
+   ],
+   "snippet": "Key Responsibilities: To perform system development, implementation, maintenance and support of PC/ End User Computing (EUC) applications To perform unit testing and user acceptance testing To maintai"
+  },
+  {
+   "id": "4287016",
+   "source": "cpjobs",
+   "title": "SOFTWARE ENGINEERING MANAGER / FIRMWARE MANAGER - ODM electronics manufacturing (Dongguan) 軟件工程經理 / 固件經理 - 電子產品ODM製造商 (東莞)",
+   "company": "JPC TEXSON LTD",
+   "location": "Within China",
+   "url": "https://www.cpjobs.com/hk/en/job/software-engineering-manager-firmware-manager-odm-electronics-manufacturing-dongguan-軟件工程經理-固件經理-電子產品odm製造商-東莞-4287016",
+   "postedDate": "2026-12-18",
+   "daysAgo": 3,
+   "role": "Software Engineering",
+   "industry": "Technology & telecom",
+   "field": "Software Engineering",
+   "skills": [],
+   "snippet": "ROLE SUMMARY 職位概要 Lead and develop the Software Engineering team 帶領並培養軟件工程團隊 Be the main software and firmware expert for customers 擔任客戶的主要軟件及固件技術專家 Oversee software development from concept to produc"
+  },
+  {
+   "id": "4286868",
+   "source": "cpjobs",
+   "title": "IT Support & Web Systems Officer (Full Stack Development, $35-45K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286868",
+   "postedDate": "2026-12-17",
+   "daysAgo": 4,
+   "role": "Software Engineering",
+   "industry": "Other",
+   "field": "Software Engineering",
+   "skills": [
+    "JavaScript",
+    "HTML/CSS"
+   ],
+   "snippet": "Job Responsibilities: Application & Web Support: Coordinate with vendors, maintenance teams, and project teams to provide technical support for internet websites, intranet portals, chatbots, e-forms, "
+  },
+  {
+   "id": "4286867",
+   "source": "cpjobs",
+   "title": "System Analyst / Specialist (RAG, LLM)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Wanchai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286867",
+   "postedDate": "2026-12-17",
+   "daysAgo": 4,
+   "role": "AI & Machine Learning",
+   "industry": "Other",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "LangChain",
+    "LLM",
+    "Vector Database"
+   ],
+   "snippet": "Key responsibilities: Analyse user requirements, conduct feasibility studies, and formulate AI-powered automation solutions. Design, develop, implement, test, and maintain AI-powered application syste"
+  },
+  {
+   "id": "4286942",
+   "source": "cpjobs",
+   "title": "Web & Mobile Developer / Programmer ($35-40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286942",
+   "postedDate": "2026-12-17",
+   "daysAgo": 4,
+   "role": "Software Engineering",
+   "industry": "Other",
+   "field": "Software Engineering",
+   "skills": [
+    "Azure",
+    "Agile / Scrum",
+    "Figma"
+   ],
+   "snippet": "Key responsibilities: Gather, analyse and translate complex business needs into detailed technical specifications, user stories, wireframes and functional workflows. Collaborate with development teams"
+  },
+  {
+   "id": "4286815",
+   "source": "cpjobs",
+   "title": "Analyst Programmer (Java, SQL, multiple vacancies)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tai Wai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286815",
+   "postedDate": "2026-12-16",
+   "daysAgo": 5,
+   "role": "Software Engineering",
+   "industry": "Other",
+   "field": "Software Engineering",
+   "skills": [
+    "SQL",
+    "Java",
+    "JavaScript"
+   ],
+   "snippet": "Key responsibilities Handle system enhancement and maintenance activities. Coordinate with users to gather and clarify business and system requirements. Consolidate system feedback for the DPO and sen"
+  },
+  {
+   "id": "4286796",
+   "source": "cpjobs",
+   "title": "Senior Full Stack Engineer",
+   "company": "ASK IT Limited",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-full-stack-engineer-4286796",
+   "postedDate": "2026-12-15",
+   "daysAgo": 6,
+   "role": "Software Engineering",
+   "industry": "Other",
+   "field": "Software Engineering",
+   "skills": [
+    "Python",
+    "SQL",
+    "C#",
+    "MySQL",
+    "Redis",
+    "Docker",
+    "Git",
+    "REST API",
+    "React",
+    "Vue.js"
+   ],
+   "snippet": "Responsibilities: Develop core business features for game projects; maintain systems and optimise performance to keep game services running reliably. Design and implement back-end business logic, APIs"
+  },
+  {
+   "id": "4286682",
+   "source": "cpjobs",
+   "title": "Analyst Programmer (DB2/ Java, Tai Wai, over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tai Wai",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286682",
    "postedDate": "2026-12-14",
    "daysAgo": 7,
    "role": "Software Engineering",
-   "industry": "Finance, banking & insurance",
+   "industry": "Government, public & education",
+   "field": "Software Engineering",
+   "skills": [
+    "SQL",
+    "Java",
+    "JavaScript"
+   ],
+   "snippet": "Government Project 5 Days Work Medical Coverage Job Responsibilities: Support application systems by delivering enhancement works in accordance with agreed specifications and timelines Coordinate with"
+  },
+  {
+   "id": "4286560",
+   "source": "cpjobs",
+   "title": "Analyst Programmer (Web/Mobile, over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286560",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Software Engineering",
+   "industry": "Other",
+   "field": "Software Engineering",
+   "skills": [
+    "SQL",
+    "MySQL",
+    "Linux"
+   ],
+   "snippet": "Key Responsibilities: Participate in the full project lifecycle of IT projects, from requirement gathering and system analysis to development, testing, and production rollout Collaborate with internal"
+  },
+  {
+   "id": "4286559",
+   "source": "cpjobs",
+   "title": "Programmer/Analyst Programmer (Java,, 5 days work, $27K-$35K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Tsimshatsui",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4286559",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Software Engineering",
+   "industry": "Other",
+   "field": "Software Engineering",
+   "skills": [
+    "SQL",
+    "Java"
+   ],
+   "snippet": "Job Duties: To be responsible for system development, maintenance and user support To assist in carrying out user requirement studies, system analysis and design, program specifications and other syst"
+  },
+  {
+   "id": "4286789",
+   "source": "cpjobs",
+   "title": "Senior Android Developer",
+   "company": "ASK IT Limited",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/senior-android-developer-4286789",
+   "postedDate": "2026-12-14",
+   "daysAgo": 7,
+   "role": "Software Engineering",
+   "industry": "Technology & telecom",
    "field": "Software Engineering",
    "skills": [
     "Java",
-    "C++",
-    "Data Analytics",
-    "Machine Learning",
-    "Linux",
-    "Agile / Scrum"
+    "Kotlin",
+    "Android"
    ],
-   "snippet": "Job Description What We Do At Goldman Sachs, our Engineers don't just make things – we make things possible. Change the world by connecting people and capital with ideas. Solve the most challenging an"
-  },
-  {
-   "id": "4432014719",
-   "title": "Lead eSoftware engineer, Smart Order Routing C++, Equities Technologies Team",
-   "company": "JPMorganChase",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/lead-esoftware-engineer-smart-order-routing-c%2B%2B-equities-technologies-team-at-jpmorganchase-4432014719",
-   "postedDate": "2026-12-14",
-   "daysAgo": 7,
-   "role": "Software Engineering",
-   "industry": "Finance, banking & insurance",
-   "field": "Software Engineering",
-   "skills": [
-    "C++",
-    "Machine Learning",
-    "CI/CD",
-    "Agile / Scrum"
-   ],
-   "snippet": "Job Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Lead Software Engineer at JPMorgan Chase within the Corpora"
-  },
-  {
-   "id": "4431888561",
-   "title": "MARKETING ANALYTICS & PERFORMANCE INSIGHTS MANAGER",
-   "company": "SatelitArt Advertising Limited",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/marketing-analytics-performance-insights-manager-at-satelitart-advertising-limited-4431888561",
-   "postedDate": "2026-12-14",
-   "daysAgo": 7,
-   "role": "Data Analyst & BI",
-   "industry": "Retail, media & consumer",
-   "field": "Data & Analytics",
-   "skills": [
-    "Looker",
-    "Data Visualization",
-    "Data Analytics"
-   ],
-   "snippet": "home / Career / Marketing Analytics & Performance Insights Manager Full-Time Office+Remote Marketing Analytics & Performance Insights Manager We are a marketing agency focused on building performance-"
+   "snippet": "Responsibilities: Develop, iterate and maintain native Android clients for game and digital entertainment products. Develop modules for screen capture and upload and for floating window display, and h"
   },
   {
    "id": "4220376807",
+   "source": "LinkedIn",
    "title": "Senior Data Analyst",
    "company": "Tiger-Recruitment Agency",
    "location": "Hong Kong SAR",
@@ -656,54 +1028,253 @@
    "snippet": "We are an innovative leader in the [industry/sector], utilizing data-driven strategies to drive business performance. We are looking for a highly skilled Senior Data Analyst to join our dynamic team. "
   },
   {
-   "id": "4433671098",
-   "title": "Senior Staff Software Engineer, Mobile Infrastructure",
-   "company": "OKX Hong Kong",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/senior-staff-software-engineer-mobile-infrastructure-at-okx-4433671098",
-   "postedDate": "2026-12-14",
-   "daysAgo": 7,
+   "id": "4286263",
+   "source": "cpjobs",
+   "title": "Programmer",
+   "company": "AFSC OPERATIONS LIMITED",
+   "location": "HK International Airport",
+   "url": "https://www.cpjobs.com/hk/en/job/programmer-4286263",
+   "postedDate": "2026-12-12",
+   "daysAgo": 9,
    "role": "Software Engineering",
-   "industry": "Finance, banking & insurance",
+   "industry": "Other",
+   "field": "Software Engineering",
+   "skills": [
+    "SQL",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "Linux",
+    "HTML/CSS"
+   ],
+   "snippet": "Key Responsibilities Develop, maintain, and enhance in-house business applications and ERP systems. Perform system analysis, design, coding, testing, implementation, and user support. Develop and opti"
+  },
+  {
+   "id": "4285749",
+   "source": "cpjobs",
+   "title": "AI Engineer / AI Specialist (AI development and digital transformation)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285749",
+   "postedDate": "2026-12-10",
+   "daysAgo": 11,
+   "role": "AI & Machine Learning",
+   "industry": "Technology & telecom",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "LLM",
+    "Generative AI",
+    "AI Agents"
+   ],
+   "snippet": "Key Responsibilities Design, develop, and maintain AI applications and intelligent automation solutions. Build and implement Generative AI and Large Language Model (LLM)-based applications. Develop AI"
+  },
+  {
+   "id": "4285907",
+   "source": "cpjobs",
+   "title": "Analyst Programmer (Java/ Cloud, over $40K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285907",
+   "postedDate": "2026-12-10",
+   "daysAgo": 11,
+   "role": "Software Engineering",
+   "industry": "Technology & telecom",
    "field": "Software Engineering",
    "skills": [
     "Java",
-    "C++",
-    "Kotlin",
-    "Swift",
-    "React",
-    "Flutter",
-    "Android",
-    "iOS"
+    "JavaScript",
+    "React"
    ],
-   "snippet": "OKX will be prioritising applicants who have a current right to work in Hong Kong, and do not require OKX's sponsorship of a visa. Who We Are At OKX, we believe that the future will be reshaped by cry"
+   "snippet": "Key Responsibilities: Support the implementation, ongoing maintenance, and enhancement of e-Services and related internal systems Monitor contractor performance and oversee procurement activities, inc"
   },
   {
-   "id": "4246229247",
-   "title": "Site reliability engineer – Python Developer – Global Tier-One Hedge Fund",
-   "company": "BAH Partners Hong Kong",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/site-reliability-engineer-%E2%80%93-python-developer-%E2%80%93-global-tier-one-hedge-fund-at-bah-partners-4246229247",
-   "postedDate": "2026-12-14",
-   "daysAgo": 7,
-   "role": "Cloud & Platform",
+   "id": "4239275",
+   "source": "cpjobs",
+   "title": "Data Engineer (Strong VBA / ACCESS)",
+   "company": "EBRO EXECUTIVE SEARCH LIMITED",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/ebro-executive-search-limited-4239275",
+   "postedDate": "2026-12-10",
+   "daysAgo": 11,
+   "role": "Data Engineering",
    "industry": "Recruitment agency",
+   "field": "Data & Analytics",
+   "skills": [
+    "VBA",
+    "Excel",
+    "Data Analytics"
+   ],
+   "snippet": "The Job Client: An Aviation Engineering Company Position: Data Engineer Responsibilities: Maintain in-house production database and draw data for analysis on maintenance cost and production capacity. "
+  },
+  {
+   "id": "4285748",
+   "source": "cpjobs",
+   "title": "Principal Software Engineer / Technical Architect ($60-70K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285748",
+   "postedDate": "2026-12-10",
+   "daysAgo": 11,
+   "role": "Software Engineering",
+   "industry": "Technology & telecom",
+   "field": "Software Engineering",
+   "skills": [],
+   "snippet": "Micro services development Competitive salary AI knowledge Duties: Products design and development across various platforms. Lead and provide guidance to product development teams. Act as a technical "
+  },
+  {
+   "id": "4285711",
+   "source": "cpjobs",
+   "title": "Application Engineering Lead",
+   "company": "CONSTRUCTION INDUSTRY COUNCIL",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/application-engineering-lead-4285711",
+   "postedDate": "2026-12-09",
+   "daysAgo": 12,
+   "role": "Software Engineering",
+   "industry": "Engineering, construction & property",
+   "field": "Software Engineering",
+   "skills": [],
+   "snippet": "The applicant must possess: recognized degree in Information Systems, Computer Science, Software Engineering, or other related disciplines. a minimum of 10 years of relevant experience in application "
+  },
+  {
+   "id": "4285379",
+   "source": "cpjobs",
+   "title": "Data Engineer",
+   "company": "ANGLO-EASTERN SHIP MANAGEMENT LTD",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/anglo-eastern-ship-management-ltd-4285379",
+   "postedDate": "2026-12-09",
+   "daysAgo": 12,
+   "role": "Data Engineering",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [
+    "SQL",
+    "Data Modeling",
+    "ETL",
+    "Data Pipelines",
+    "Data Governance",
+    "Data Quality"
+   ],
+   "snippet": "Design, develop, and maintain data integration, transformation, and loading processes supporting enterprise reporting and analytics requirements. Support existing SQL Server databases, ETL processes, "
+  },
+  {
+   "id": "4285499",
+   "source": "cpjobs",
+   "title": "Java Programmer / Software Developer ($33K - $50K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Yaumatei",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285499",
+   "postedDate": "2026-12-09",
+   "daysAgo": 12,
+   "role": "Software Engineering",
+   "industry": "Technology & telecom",
+   "field": "Software Engineering",
+   "skills": [
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "Data Analytics",
+    "React",
+    "HTML/CSS",
+    "Agile / Scrum"
+   ],
+   "snippet": "Key Responsibilities Design and develop innovative web application systems that meet organizational needs. Build and integrate system interfaces to ensure seamless communication between departmental p"
+  },
+  {
+   "id": "4285505",
+   "source": "cpjobs",
+   "title": "Java Programmer / Software Developer ($33K - $48K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285505",
+   "postedDate": "2026-12-08",
+   "daysAgo": 13,
+   "role": "Software Engineering",
+   "industry": "Technology & telecom",
+   "field": "Software Engineering",
+   "skills": [
+    "Java",
+    "JavaScript",
+    "Data Analytics",
+    "HTML/CSS",
+    "Agile / Scrum"
+   ],
+   "snippet": "Key Responsibilities Design and develop innovative web application systems that meet organizational needs. Build and integrate system interfaces to ensure seamless communication between departmental p"
+  },
+  {
+   "id": "4285532",
+   "source": "cpjobs",
+   "title": "Senior Cloud Engineer (Private & public cloud, over $58K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Kowloon Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285532",
+   "postedDate": "2026-12-08",
+   "daysAgo": 13,
+   "role": "Cloud & Platform",
+   "industry": "Technology & telecom",
    "field": "Cloud & Platform",
    "skills": [
-    "Python",
-    "Kafka",
-    "PostgreSQL",
     "AWS",
     "Azure",
-    "Google Cloud",
-    "Linux",
-    "CI/CD",
-    "DevOps"
+    "Linux"
    ],
-   "snippet": "Site Reliability Engineer – Python Developer – Global Tier-One Hedge Fund Are you a strong Python engineer with great communication skills and a passion for solving complex problems in finance? Join a"
+   "snippet": "Linux administration Private Cloud security System programming Job Duties: Design, implement and manage cloud infrastructure. Provide technical support including system programming, configuration mana"
+  },
+  {
+   "id": "4285506",
+   "source": "cpjobs",
+   "title": "Senior DevOps Engineer/ OpenShift Platform Engineer (over $60K)",
+   "company": "CL Technical Services Ltd.",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/cl-technical-services-ltd-4285506",
+   "postedDate": "2026-12-08",
+   "daysAgo": 13,
+   "role": "Cloud & Platform",
+   "industry": "Other",
+   "field": "Cloud & Platform",
+   "skills": [
+    "Java",
+    "Data Visualization",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "Linux",
+    "Git",
+    "CI/CD",
+    "Microservices",
+    "DevOps",
+    "Spring Boot"
+   ],
+   "snippet": "Job Duties: Gather business and technical requirements, perform system analysis, and prepare functional and technical specifications. Deploy, configure, operate, and troubleshoot applications and serv"
+  },
+  {
+   "id": "4478196760",
+   "source": "LinkedIn",
+   "title": "Consultant, AI Agents & Data Analytics for AI City Brain (Ref: SCD/11110)",
+   "company": "HKPC - Hong Kong Productivity Council",
+   "location": "Kowloon, Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/consultant-ai-agents-data-analytics-for-ai-city-brain-ref-scd-11110-at-hkpc-hong-kong-productivity-council-4478196760",
+   "postedDate": "2026-12-07",
+   "daysAgo": 14,
+   "role": "AI & Machine Learning",
+   "industry": "Government, public & education",
+   "field": "AI & Machine Learning",
+   "skills": [
+    "Python",
+    "SQL",
+    "Statistics",
+    "Data Analytics",
+    "Generative AI",
+    "AI Agents"
+   ],
+   "snippet": "Applicants are welcome to submit application at the HKPC e-Recruitment System (careers.hkpc.org) in 1 week from the posting date. Recruitment will continue until the position is filled."
   },
   {
    "id": "4119662760",
+   "source": "LinkedIn",
    "title": "Senior Manager, Investment Risk (Data Engineering)",
    "company": "The Hong Kong Jockey Club Hong Kong",
    "location": "Hong Kong SAR",
@@ -723,101 +1294,659 @@
    "snippet": "The Department The Investment Risk Department is an integral part of the Investment Office as is deeply involved in the investment management process. The department is responsible for providing an in"
   },
   {
-   "id": "4432187198",
-   "title": "Software Engineer, Framework Engineering",
-   "company": "Nex Hong Kong",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/software-engineer-framework-engineering-at-nex-4432187198",
-   "postedDate": "2026-12-07",
-   "daysAgo": 14,
-   "role": "Software Engineering",
-   "industry": "Technology & telecom",
-   "field": "Software Engineering",
+   "id": "4284748",
+   "source": "cpjobs",
+   "title": "Assistant Manager – AI & Digital Solutions (Ref: 2600013F)",
+   "company": "MTR Corporation Limited 香港鐵路有限公司",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/mtr-corporation-limited-香港鐵路有限公司-4284748",
+   "postedDate": "2026-11-27",
+   "daysAgo": 24,
+   "role": "AI & Machine Learning",
+   "industry": "Engineering, construction & property",
+   "field": "AI & Machine Learning",
    "skills": [
-    "Java",
-    "C++",
-    "C#",
-    "Rust",
-    "Machine Learning",
-    "Computer Vision",
-    "CI/CD"
+    "Data Pipelines",
+    "Generative AI",
+    "AI Agents"
    ],
-   "snippet": "Nex is located in San Jose, California, USA and Hong Kong."
+   "snippet": "Background MTR Corporation is expanding its AI Centre of Excellence (AI CoE) to accelerate and scale the adoption of Artificial Intelligence (AI), including Generative AI, across the Corporation. The "
   },
   {
-   "id": "4426215961",
-   "title": "AI Engineering Manager/ Senior Manager - LLMs, RAG, agentic workflows",
-   "company": "WilliamSELECT Hong Kong",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/ai-engineering-manager-senior-manager-llms-rag-agentic-workflows-at-williamselect-4426215961",
-   "postedDate": "2026-11-30",
-   "daysAgo": 21,
+   "id": "4284764",
+   "source": "cpjobs",
+   "title": "Assistant Manager (Data & AI) - Information Technology, CEO's Office and Central Services",
+   "company": "Securities and Futures Commission",
+   "location": "Quarry Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/assistant-manager-data-ai-information-technology-ceo-s-office-and-central-services-4284764",
+   "postedDate": "2026-11-27",
+   "daysAgo": 24,
    "role": "AI & Machine Learning",
-   "industry": "Recruitment agency",
+   "industry": "Finance, banking & insurance",
    "field": "AI & Machine Learning",
    "skills": [
     "Python",
+    "SQL",
+    "Power BI",
+    "Tableau",
+    "Data Visualization",
+    "Statistics",
     "Machine Learning",
-    "PyTorch",
-    "Hugging Face",
-    "LangChain",
+    "RAG",
     "LLM",
+    "NLP",
     "Generative AI",
+    "Prompt Engineering",
     "AI Agents",
+    "Vector Database",
     "MLOps",
-    "AWS",
-    "Azure",
-    "Google Cloud"
+    "Docker",
+    "Git",
+    "CI/CD"
    ],
-   "snippet": "This is an exciting opportunity in a global consulting firm (3,000+ consultants, 19 countries) where data, AI, and creativity drive real business transformation. We’re hiring an AI Engineering Manager"
+   "snippet": "The Securities and Futures Commission is seeking a talented Data & AI professional to drive the development and delivery of data science, machine learning and artificial intelligence solutions that ad"
   },
   {
-   "id": "4235401224",
-   "title": "Data Architect",
-   "company": "Whale TV Hong Kong",
-   "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/data-architect-at-whale-tv-4235401224",
-   "postedDate": "2026-11-30",
-   "daysAgo": 21,
-   "role": "Data Architecture",
-   "industry": "Technology & telecom",
+   "id": "4284732",
+   "source": "cpjobs",
+   "title": "Data Analyst Assistant (Ref No.:2600013L)",
+   "company": "MTR Corporation Limited 香港鐵路有限公司",
+   "location": "Within Hong Kong",
+   "url": "https://www.cpjobs.com/hk/en/job/data-analyst-assistant-ref-no-2600013l-4284732",
+   "postedDate": "2026-11-27",
+   "daysAgo": 24,
+   "role": "Data Analyst & BI",
+   "industry": "Engineering, construction & property",
    "field": "Data & Analytics",
    "skills": [
-    "Data Warehousing",
-    "ETL",
-    "Data Analytics"
+    "Python",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Data Quality",
+    "Data Visualization",
+    "Statistics",
+    "Data Analytics",
+    "Generative AI"
    ],
-   "snippet": "Keywords: Data Architecture, Data Warehouse, Data Processing, Data Mining Referrals increase your chances of interviewing at Whale TV by 2x"
+   "snippet": "Responsibilities Collect, prepare and validate loyalty, transactional and operational data to support analysis, reporting and business activities Perform data analysis to identify trends, patterns and"
   },
   {
-   "id": "4430338629",
+   "id": "4284765",
+   "source": "cpjobs",
+   "title": "Temporary Assistant Manager (Data Engineer) (1-Year Contract) - Information Technology, CEO's Office and Central Services",
+   "company": "Securities and Futures Commission",
+   "location": "Quarry Bay",
+   "url": "https://www.cpjobs.com/hk/en/job/temporary-assistant-manager-data-engineer-1-year-contract-information-technology-ceo-s-office-and-central-services-4284765",
+   "postedDate": "2026-11-27",
+   "daysAgo": 24,
+   "role": "Data Engineering",
+   "industry": "Finance, banking & insurance",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "SQL",
+    "Apache Spark",
+    "Snowflake",
+    "Databricks",
+    "Data Modeling",
+    "ETL",
+    "Data Pipelines",
+    "Data Governance",
+    "Data Quality",
+    "Machine Learning",
+    "LLM",
+    "Generative AI",
+    "Azure",
+    "Docker",
+    "Git",
+    "CI/CD"
+   ],
+   "snippet": "The Securities and Futures Commission is seeking a hands-on Data Engineer to build and operate reliable data pipelines and reusable data products that support the Commission’s Data & AI Transformation"
+  },
+  {
+   "id": "4457744258",
+   "source": "LinkedIn",
+   "title": "[Closing Soon!] 2027 Full-Time Graduate Analyst Program – Portfolio Analytics and Modeling",
+   "company": "BlackRock Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/2027-full-time-graduate-analyst-program-%E2%80%93-portfolio-analytics-and-modeling-at-blackrock-4457744258",
+   "postedDate": "2026-11-21",
+   "daysAgo": 30,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": ""
+  },
+  {
+   "id": "4453021908",
+   "source": "LinkedIn",
+   "title": "Institutional Market Operations & Analytics Specialist",
+   "company": "Gate Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/institutional-market-operations-analytics-specialist-at-gate-4453021908",
+   "postedDate": "2026-11-21",
+   "daysAgo": 30,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": "It sits at the centre of our institutional business, working directly with"
+  },
+  {
+   "id": "4426044980",
+   "source": "LinkedIn",
+   "title": "Senior Associate - Fund Reporting and Data Analytics",
+   "company": "Grand Alliance Asset Management Limited Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-associate-fund-reporting-and-data-analytics-at-grand-alliance-asset-management-limited-4426044980",
+   "postedDate": "2026-11-21",
+   "daysAgo": 30,
+   "role": "Data Analyst & BI",
+   "industry": "Finance, banking & insurance",
+   "field": "Data & Analytics",
+   "skills": [
+    "Data Analytics"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "4425027396",
+   "source": "LinkedIn",
    "title": "Senior System Analyst / Tech Lead (Java/Python/ AI) - Multiple headcount",
    "company": "Gravitas Recruitment Group (Global) Ltd Hong Kong",
    "location": "Hong Kong SAR",
-   "url": "https://hk.linkedin.com/jobs/view/senior-system-analyst-tech-lead-java-python-ai-multiple-headcount-at-gravitas-recruitment-group-global-ltd-4430338629",
-   "postedDate": "2026-11-30",
-   "daysAgo": 21,
+   "url": "https://hk.linkedin.com/jobs/view/senior-system-analyst-tech-lead-java-python-ai-multiple-headcount-at-gravitas-recruitment-group-global-ltd-4425027396",
+   "postedDate": "2026-11-21",
+   "daysAgo": 30,
    "role": "AI & Machine Learning",
    "industry": "Recruitment agency",
    "field": "AI & Machine Learning",
    "skills": [
     "Python",
-    "Java",
-    "MLOps",
-    "AWS",
-    "Azure",
-    "Docker",
-    "Kubernetes",
-    "Microservices"
+    "Java"
    ],
-   "snippet": "IT System Custom Software Development and IT System Data Services"
+   "snippet": ""
+  },
+  {
+   "id": "4129560127",
+   "source": "LinkedIn",
+   "title": "Senior Data Scientist (Up to 70K, Double pay)",
+   "company": "Adecco Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-data-scientist-up-to-70k-double-pay-at-adecco-4129560127",
+   "postedDate": "2026-09-22",
+   "daysAgo": 90,
+   "role": "Data Science",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [
+    "Power BI",
+    "Statistics",
+    "Data Analytics",
+    "Azure"
+   ],
+   "snippet": "A reputable multinational group providing products and services that enables customers to build and operate engines and components safely and efficiently with sustainable value to all our stakeholders"
+  },
+  {
+   "id": "4430200980",
+   "source": "LinkedIn",
+   "title": "Senior Manager-AI & Digitalisation (AI & Data Architecture) (Ref: 250000Z1)",
+   "company": "MTR Corporation Limited 香港鐵路有限公司",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-manager-ai-digitalisation-ai-data-architecture-ref-250000z1-at-mtr-corporation-limited-%E9%A6%99%E6%B8%AF%E9%90%B5%E8%B7%AF%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4430200980",
+   "postedDate": "2026-09-22",
+   "daysAgo": 90,
+   "role": "AI & Machine Learning",
+   "industry": "Engineering, construction & property",
+   "field": "AI & Machine Learning",
+   "skills": [],
+   "snippet": ""
+  },
+  {
+   "id": "4381852214",
+   "source": "LinkedIn",
+   "title": "Data Analyst / Lead Analyst",
+   "company": "TUBE COFFEE",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-analyst-lead-analyst-at-tube-coffee-4381852214",
+   "postedDate": "2026-08-23",
+   "daysAgo": 120,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Tableau",
+    "Data Visualization",
+    "Statistics",
+    "Data Analytics"
+   ],
+   "snippet": "We’re looking for a highly analytical and detail-oriented Data Analyst / Lead Analyst to join our growing team. In this role, you will be responsible for transforming data into actionable insights tha"
+  },
+  {
+   "id": "4416526015",
+   "source": "LinkedIn",
+   "title": "Associate - Data Analytics and BI Engineer",
+   "company": "Natixis Corporate & Investment Banking Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/associate-data-analytics-and-bi-engineer-at-natixis-corporate-investment-banking-4416526015",
+   "postedDate": "2026-07-24",
+   "daysAgo": 150,
+   "role": "Data Analyst & BI",
+   "industry": "Finance, banking & insurance",
+   "field": "Data & Analytics",
+   "skills": [
+    "Data Analytics"
+   ],
+   "snippet": ""
+  },
+  {
+   "id": "4023521579",
+   "source": "LinkedIn",
+   "title": "Data Analyst",
+   "company": "Neuron Operations Limited Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-analyst-at-neuron-operations-limited-4023521579",
+   "postedDate": "2026-06-24",
+   "daysAgo": 180,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [
+    "Machine Learning",
+    "Deep Learning"
+   ],
+   "snippet": "Job DescriptionNeuron is seeking a highly analytical and detail-oriented Data Analyst to join our team. In this exciting role, you'll play a key role in extracting valuable knowledge from research dat"
+  },
+  {
+   "id": "4370482805",
+   "source": "LinkedIn",
+   "title": "Analyst / Associate – Client Solutions & Analytics",
+   "company": "PIMCO",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/analyst-associate-%E2%80%93-client-solutions-analytics-at-pimco-4370482805",
+   "postedDate": "2026-05-25",
+   "daysAgo": 210,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": "Analyst / Associate – Client Solutions & Analytics PIMCO is seeking an Associate to"
+  },
+  {
+   "id": "3998660435",
+   "source": "LinkedIn",
+   "title": "Data Analyst",
+   "company": "Ambition Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-analyst-at-ambition-3998660435",
+   "postedDate": "2026-05-25",
+   "daysAgo": 210,
+   "role": "Data Analyst & BI",
+   "industry": "Retail, media & consumer",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": "Our client is a consumer good company with distribution network globally. To support their business growth, they are looking for a talented Data Analyst to join their team and provide critical insight"
+  },
+  {
+   "id": "4331963062",
+   "source": "LinkedIn",
+   "title": "Data Analyst (Analyst, Risk & Quant Analytics)",
+   "company": "Polymer Capital Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-analyst-analyst-risk-quant-analytics-at-polymer-capital-4331963062",
+   "postedDate": "2026-05-25",
+   "daysAgo": 210,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": "This role is critical to ensuring the integrity, accuracy, and"
+  },
+  {
+   "id": "4070589403",
+   "source": "LinkedIn",
+   "title": "Data Analyst / Financial Services (Buy Side) / Perm",
+   "company": "Argyll Scott Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-analyst-financial-services-buy-side-perm-at-argyll-scott-4070589403",
+   "postedDate": "2026-05-25",
+   "daysAgo": 210,
+   "role": "Data Analyst & BI",
+   "industry": "Finance, banking & insurance",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "SQL",
+    "Tableau",
+    "Data Visualization",
+    "Statistics",
+    "Data Analytics"
+   ],
+   "snippet": "This range is provided by Argyll Scott. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. Data Analyst / Financial Services (Buy Side) / Perm / $45-"
+  },
+  {
+   "id": "4114656334",
+   "source": "LinkedIn",
+   "title": "Life & Wealth Management Strategy, Senior Analyst (Senior Officer for data analytics & reporting)",
+   "company": "AIA Hong Kong and Macau Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/life-wealth-management-strategy-senior-analyst-senior-officer-for-data-analytics-reporting-at-aia-hong-kong-and-macau-4114656334",
+   "postedDate": "2026-03-26",
+   "daysAgo": 270,
+   "role": "Data Analyst & BI",
+   "industry": "Finance, banking & insurance",
+   "field": "Data & Analytics",
+   "skills": [
+    "Data Analytics"
+   ],
+   "snippet": "He / She also helps to provide strategic insights backed by data and develop relevant tools / reports to measure sales performance and campaign effectiveness.Roles And ResponsibilitiesPremium Financin"
+  },
+  {
+   "id": "3912935833",
+   "source": "LinkedIn",
+   "title": "Senior Data Scientist",
+   "company": "LFX Digital",
+   "location": "Kowloon, Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-scientist-at-lfx-digital-3912935833",
+   "postedDate": "2026-03-26",
+   "daysAgo": 270,
+   "role": "Data Science",
+   "industry": "Technology & telecom",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "SQL",
+    "Power BI",
+    "Tableau",
+    "Data Visualization",
+    "Data Analytics",
+    "Machine Learning",
+    "TensorFlow",
+    "PyTorch",
+    "scikit-learn",
+    "XGBoost",
+    "LangChain",
+    "ML Frameworks"
+   ],
+   "snippet": "We are actively seeking a highly motivated and skilled Senior Data Scientist to join our Strategic Data Unit (SDU), a specialized data function within the Group to create and manage common data, gener"
+  },
+  {
+   "id": "3944829827",
+   "source": "LinkedIn",
+   "title": "Data Analyst",
+   "company": "Bitget Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-analyst-at-bitget-3944829827?pageNum=0&position=1&refId=M13jYxik3iGgSGVqgXO2Ww%3D%3D&trackingId=J1AnosW2oP3Alqrf7RIFyg%3D%3D",
+   "postedDate": "2026-02-24",
+   "daysAgo": 300,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [
+    "SQL",
+    "Data Modeling",
+    "Statistics",
+    "Data Analytics"
+   ],
+   "snippet": "The ideal candidate will use their passion for big data and analytics to provide insights to the business covering a range of topics."
+  },
+  {
+   "id": "3967806355",
+   "source": "LinkedIn",
+   "title": "Assurance- Data Analytics- Data Scientist- Senior- Hong Kong",
+   "company": "EY Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/assurance-data-analytics-data-scientist-senior-hong-kong-at-ey-3967806355",
+   "postedDate": "2026-01-25",
+   "daysAgo": 330,
+   "role": "Data Science",
+   "industry": "Consulting & professional services",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "SQL",
+    "C#",
+    "SAS",
+    "Excel",
+    "Power BI",
+    "Tableau",
+    "Qlik",
+    "Hadoop",
+    "Statistics",
+    "Data Analytics",
+    "Machine Learning",
+    "Deep Learning",
+    "NLP"
+   ],
+   "snippet": "Assurance - Data Analytics - Data Scientist - Senior - Hong KongThe opportunityAssurance Business Service specialise in delivering high quality and efficient audit and advisory services to a portfolio"
+  },
+  {
+   "id": "4342039669",
+   "source": "LinkedIn",
+   "title": "Power BI Developer / Data Analyst / 50-60k P/M",
+   "company": "Argyll Scott Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/power-bi-developer-data-analyst-50-60k-p-m-at-argyll-scott-4342039669",
+   "postedDate": "2026-01-25",
+   "daysAgo": 330,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [
+    "SQL",
+    "Power BI",
+    "Data Modeling",
+    "Data Quality",
+    "Data Visualization",
+    "Data Analytics"
+   ],
+   "snippet": "This range is provided by Argyll Scott. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. Power BI Developer / Data Analyst / 50-60k P/M / 6 month e"
+  },
+  {
+   "id": "4039765931",
+   "source": "LinkedIn",
+   "title": "Agency Planning & Analytics, Consultant (Manager Level)",
+   "company": "AIA Hong Kong and Macau Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/agency-planning-analytics-consultant-manager-level-at-aia-hong-kong-and-macau-4039765931",
+   "postedDate": "2025-12-21",
+   "daysAgo": 365,
+   "role": "Data Analyst & BI",
+   "industry": "Finance, banking & insurance",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": ""
+  },
+  {
+   "id": "4119576495",
+   "source": "LinkedIn",
+   "title": "Associate/Senior Associate, Forensic, Data Analytics, Risk Consulting",
+   "company": "KPMG China",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/associate-senior-associate-forensic-data-analytics-risk-consulting-at-kpmg-china-4119576495",
+   "postedDate": "2025-12-21",
+   "daysAgo": 365,
+   "role": "Data Analyst & BI",
+   "industry": "Consulting & professional services",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "SQL",
+    "SAS",
+    "VBA",
+    "Data Visualization",
+    "Statistics",
+    "Data Analytics",
+    "Machine Learning"
+   ],
+   "snippet": "Key Responsibilities As part of this team, you will be providing specialized consulting services in modelling and data visualization, including solution design, solution development and implementation"
+  },
+  {
+   "id": "4079274329",
+   "source": "LinkedIn",
+   "title": "Business Data Analyst - Supply Chain (eCommerce)",
+   "company": "AS Watson",
+   "location": "Kowloon, Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/business-data-analyst-supply-chain-ecommerce-at-as-watson-4079274329",
+   "postedDate": "2025-12-21",
+   "daysAgo": 365,
+   "role": "Data Analyst & BI",
+   "industry": "Retail, media & consumer",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": "This role needs to show ability of KPI monitoring, system development"
+  },
+  {
+   "id": "4087338033",
+   "source": "LinkedIn",
+   "title": "Data Analyst Graduate Programme",
+   "company": "FDM Group Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-analyst-graduate-programme-at-fdm-group-4087338033",
+   "postedDate": "2025-12-21",
+   "daysAgo": 365,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": ""
+  },
+  {
+   "id": "4248571172",
+   "source": "LinkedIn",
+   "title": "Data Analyst/ Assistant (Welcome Fresh Graduate)",
+   "company": "Chandler Macleod Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/data-analyst-assistant-welcome-fresh-graduate-at-chandler-macleod-4248571172",
+   "postedDate": "2025-12-21",
+   "daysAgo": 365,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": ""
+  },
+  {
+   "id": "4223550779",
+   "source": "LinkedIn",
+   "title": "Junior Data Analyst",
+   "company": "HAYS",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/junior-data-analyst-at-hays-4223550779",
+   "postedDate": "2025-12-21",
+   "daysAgo": 365,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": ""
+  },
+  {
+   "id": "4212875143",
+   "source": "LinkedIn",
+   "title": "Marketing Intern - Data Analytics",
+   "company": "Qantas Eastern District",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/marketing-intern-data-analytics-at-qantas-4212875143",
+   "postedDate": "2025-12-21",
+   "daysAgo": 365,
+   "role": "Data Analyst & BI",
+   "industry": "Retail, media & consumer",
+   "field": "Data & Analytics",
+   "skills": [
+    "Data Analytics"
+   ],
+   "snippet": "This role involves setting up the structure for marketing analytics and reporting,"
+  },
+  {
+   "id": "4142317427",
+   "source": "LinkedIn",
+   "title": "Senior Product Data Analyst",
+   "company": "SleekFlow Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-product-data-analyst-at-sleekflow-4142317427",
+   "postedDate": "2025-12-21",
+   "daysAgo": 365,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Tableau",
+    "Data Visualization",
+    "Statistics",
+    "Data Analytics"
+   ],
+   "snippet": "You will have the opportunity to thrive alongside the company through equity options. If you're ready to take your career to the next level and assume a larger role, we look forward to meeting you! As"
+  },
+  {
+   "id": "4046605264",
+   "source": "LinkedIn",
+   "title": "Senior Data Scientist (AI)",
+   "company": "Dah Chong Hong Holdings Limited Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-data-scientist-ai-at-dah-chong-hong-holdings-limited-4046605264",
+   "postedDate": "2024-12-21",
+   "daysAgo": 730,
+   "role": "Data Science",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": ""
+  },
+  {
+   "id": "3521914098",
+   "source": "LinkedIn",
+   "title": "Senior Data Scientist, Advanced Analytics",
+   "company": "Manulife Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-data-scientist-advanced-analytics-at-manulife-3521914098?pageNum=0&position=20&refId=6mriXN9aHVRMNVadadNkTw%3D%3D&trackingId=e9T%2Fyy1lBLRh0pIcqxWmKA%3D%3D",
+   "postedDate": "2024-12-21",
+   "daysAgo": 730,
+   "role": "Data Science",
+   "industry": "Finance, banking & insurance",
+   "field": "Data & Analytics",
+   "skills": [],
+   "snippet": "Reporting ... the ... and ... revenue ... for"
+  },
+  {
+   "id": "2777215046",
+   "source": "LinkedIn",
+   "title": "Senior/ Data Analyst (ulifestyle.com.hk)",
+   "company": "Hong Kong Economic Times Hong Kong",
+   "location": "Hong Kong SAR",
+   "url": "https://hk.linkedin.com/jobs/view/senior-data-analyst-ulifestyle-com-hk-at-hong-kong-economic-times-2777215046?pageNum=0&position=11&refId=i7yPoESnYD3c56WMAC2upg%3D%3D&trackingId=Iyjxf9opbF29hwh9L0Hnzw%3D%3D",
+   "postedDate": "2023-12-22",
+   "daysAgo": 1095,
+   "role": "Data Analyst & BI",
+   "industry": "Other",
+   "field": "Data & Analytics",
+   "skills": [
+    "Python",
+    "JavaScript",
+    "Data Visualization",
+    "Statistics",
+    "Data Analytics"
+   ],
+   "snippet": ""
   }
  ],
  "method": {
-  "source": "Public LinkedIn job listings found with agent-reach (public-web search).",
+  "source": "Public LinkedIn job listings found with agent-reach (public-web search), public cpjobs.com Hong Kong job ads, and public Jobsdb Hong Kong job ads read in a headless browser.",
   "queries": 30,
-  "note": "Counts cover ads that were visible on the snapshot date. Skills are matched from the ad title and the public text of the ad. Ads that do not show a posting date, or that show a different location, are left out.",
-  "weekChangeNote": "Week change compares ads posted in the last 7 days with ads posted 8–14 days ago. It moves with a small number of ads.",
+  "cpjobsPages": 15,
+  "jobsdbQueries": 0,
+  "note": "Counts cover ads that were visible on the snapshot date, of any age. The time buttons on the page set how old an ad can be. Skills are matched from the ad title and the public text of the ad (for cpjobs and Jobsdb, the text the board shows). Ads that do not show a posting date, or that show a different location, are left out. Jobsdb shows only '30d+' for ads older than 30 days; these count as 31 days old.",
+  "weekChangeNote": "Week change compares ads posted in the last 7 days with ads posted 7–13 days ago. It moves with a small number of ads.",
   "industryNote": "Industry is the employer's business, set by a rule file: a company table first, then keywords in the company name and ad text. Ads from recruitment agencies have their own group because the real employer is hidden. They are not part of the industry shares. Every sector is shown, even when it has 0 ads.",
   "fieldNote": "Work field is the area of the job, grouped from the role groups: AI & Machine Learning; Data & Analytics (data science, data analysis and BI, data engineering, analytics engineering, data architecture); Software Engineering; Cloud & Platform."
  }

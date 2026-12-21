@@ -15,3 +15,8 @@
 [2026-12-21 13:42:17 HKT] build: OK (0.0s) - Fields: AI & Machine Learning 6 | Software Engineering 5 | Data & Analytics 4 | Cloud & Platform 1
 [2026-12-21 13:42:17 HKT] check: OK (0.0s) - Result: PASSED.
 [2026-12-21 13:42:17 HKT] Daily job: PASSED. Data is built locally; publish needs a deploy in Freebuff.
+[2026-12-21 16:01:27 HKT] Daily job start (snapshot day 2026-12-21).
+[2026-12-21 16:12:46 HKT] scrape: OK (678.9s) - Snapshot: data/snapshots/2026-12-21.json
+[2026-12-21 16:12:46 HKT] build: OK (0.0s) - Fields: Data & Analytics 34 | Software Engineering 19 | AI & Machine Learning 15 | Cloud & Platform 3
+[2026-12-21 16:12:46 HKT] check: OK (0.0s) - Result: PASSED.
+[2026-12-21 16:12:46 HKT] Daily job: PASSED. Data is built locally; publish needs a deploy in Freebuff.
