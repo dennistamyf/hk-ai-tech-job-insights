@@ -1,7 +1,8 @@
 #!/usr/bin/env node
-// Read public LinkedIn job listings for Hong Kong with agent-reach, then keep
-// the ads that are (1) in Hong Kong, (2) in scope (AI, data, software) and
-// (3) posted in the last 30 days. One snapshot file is saved per day.
+// Read public job ads for Hong Kong from LinkedIn (agent-reach) and Jobsdb
+// (headless browser), then keep the ads that are (1) in Hong Kong and (2) in
+// scope (AI, data, software). Ads of any age are kept; the page has a time
+// filter. Each site is capped at MAX_PER_SITE ads. One snapshot per day.
 
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
@@ -19,7 +20,8 @@ const SNAPSHOTS = path.join(DATA, "snapshots");
 const AGENT_REACH = process.env.AGENT_REACH_BIN || "agent-reach";
 const PATH_WITH_LOCAL = `${process.env.HOME}/.local/bin:${process.env.PATH}`;
 const LIMIT = 50;
-const WINDOW_DAYS = 30;
+const MAX_PER_SITE = 200; // ads kept per job site in one snapshot
+const JOBSDB_PAGES = 3; // result pages read per Jobsdb keyword
 const QUERY_GAP_MS = 10_000;
 const STOP_CODES = new Set(["RATE_LIMITED", "PLATFORM_BLOCKED", "NEED_LOGIN", "BUSY", "TIMEOUT", "UPSTREAM_BROKEN"]);
 
@@ -84,7 +86,7 @@ function classifyRole(title) {
 }
 
 function companyFromSearchTitle(t) {
-  const s = clean((t || "").split(/\s+[|—-]\s+LinkedIn/)[0]);
+  const s = clean((t || "").split(/\s+[|—\-]\s+LinkedIn/)[0]);
   let m = s.match(/^(.+?)\s+hiring\s+.+?\s+in\s+.+$/i);
   if (m) return clean(m[1]);
   m = s.match(/^.+?\s+at\s+(.+?)\s+(?:—|–|-)\s+/);
@@ -126,9 +128,10 @@ function parseItem(item) {
     if (unit === "minute" || unit === "hour") days = 0;
     else if (unit === "day") days = n;
     else if (unit === "week") days = n * 7;
-    else return { drop: "older than 30 days" };
+    else if (unit === "month") days = n * 30;
+    else if (unit === "year") days = n * 365;
+    else return { drop: "no date" };
   }
-  if (days > WINDOW_DAYS) return { drop: "older than 30 days" };
 
   const lines = pre
     .split("\n")
@@ -140,7 +143,7 @@ function parseItem(item) {
   if (!locMatch) return { drop: FOREIGN_RE.test(meta) ? "not in Hong Kong" : "no location" };
 
   const location = clean(locMatch[0]).replace(/\s+/g, " ");
-  let company = clean(meta.slice(0, locMatch.index)).replace(/[\s,–—-]+$/, "");
+  let company = clean(meta.slice(0, locMatch.index)).replace(/[\s,–—\-]+$/, "");
   if (/^(Hong Kong|Kowloon|New Territories)$/i.test(company)) company = "";
   if (!company || /^at\b/i.test(company) || company.length > 80) company = companyFromSearchTitle(item.title);
   company = clean(company.replace(/\s*\|.*$/, "")) || "Not stated";
@@ -167,6 +170,7 @@ function parseItem(item) {
 
   return {
     id,
+    source: "LinkedIn",
     title,
     company,
     location,
@@ -269,31 +273,96 @@ for (const q of queries) {
   console.log(`query ok: ${items.length} results, ${all.length - before} in scope | ${q}`);
 }
 
-// Dedupe by LinkedIn job ID. Keep the record with the most text.
+// ---------- Jobsdb ---------------------------------------------------------
+// Jobsdb blocks plain HTTP clients, so its pages are read in a headless
+// browser. A Jobsdb failure never stops the LinkedIn data.
+let jobsdb = { keywords: [], items: [], perQuery: [], errors: [], drops: {} };
+if (!TRAINING && !ONLY_QUERY) {
+  const { collectJobsdb } = await import("./jobsdb.mjs");
+  jobsdb = await collectJobsdb({ pages: JOBSDB_PAGES });
+  for (const [why, n] of Object.entries(jobsdb.drops || {})) drops[why] = (drops[why] || 0) + n;
+  for (const it of jobsdb.items) {
+    const role = classifyRole(it.title);
+    if (!role) {
+      drops["role out of scope"] = (drops["role out of scope"] || 0) + 1;
+      continue;
+    }
+    const hay = `${it.title}\n${it.snippet || ""}`;
+    const found = [];
+    for (const s of skills) if (s.rx.test(hay)) found.push(s.name);
+    all.push({
+      id: it.id,
+      source: "Jobsdb",
+      title: it.title,
+      company: it.company,
+      location: it.location,
+      url: it.url,
+      postedDaysAgo: it.postedDaysAgo,
+      postedDate: addDays(TODAY, -it.postedDaysAgo),
+      role,
+      skills: found,
+      snippet: it.snippet,
+      query: it.query,
+    });
+  }
+}
+
+// Dedupe by site and job ID. Keep the record with the most text.
+const siteOf = (j) => j.source || "LinkedIn";
 const byId = new Map();
 for (const j of all) {
-  const old = byId.get(j.id);
-  if (!old || (j.snippet || "").length > (old.snippet || "").length) byId.set(j.id, j);
+  const key = `${siteOf(j)}:${j.id}`;
+  const old = byId.get(key);
+  if (!old || (j.snippet || "").length > (old.snippet || "").length) byId.set(key, j);
 }
-const jobs = [...byId.values()].sort((a, b) => a.postedDaysAgo - b.postedDaysAgo || a.title.localeCompare(b.title));
+const newestFirst = (a, b) => a.postedDaysAgo - b.postedDaysAgo || a.title.localeCompare(b.title);
+
+// Keep at most MAX_PER_SITE ads from each site, newest first.
+function capPerSite(list) {
+  const seen = new Map();
+  const out = [];
+  for (const j of list) {
+    const site = siteOf(j);
+    const n = seen.get(site) || 0;
+    if (n >= MAX_PER_SITE) continue;
+    seen.set(site, n + 1);
+    out.push(j);
+  }
+  return out;
+}
+
+const jobs = capPerSite([...byId.values()].sort(newestFirst));
 
 const snapshotFile = path.join(SNAPSHOTS, `${TODAY}.json`);
 let previous = null;
 if (existsSync(snapshotFile)) previous = JSON.parse(await readFile(snapshotFile, "utf8")).jobs || [];
 // A run that failed or skipped queries keeps the larger of old and new sets for the same day.
-const finalJobs = previous && previous.length > jobs.length ? previous : jobs;
+const finalJobs = capPerSite((previous && previous.length > jobs.length ? previous : jobs).slice().sort(newestFirst));
 const mergedPerQuery = perQuery.length ? perQuery : existsSync(snapshotFile) ? JSON.parse(await readFile(snapshotFile, "utf8")).perQuery || [] : [];
+const countBySite = (list) => {
+  const out = {};
+  for (const j of list) out[siteOf(j)] = (out[siteOf(j)] || 0) + 1;
+  return out;
+};
 
 await writeFile(
   snapshotFile,
   JSON.stringify(
     {
       date: TODAY,
-      windowDays: WINDOW_DAYS,
-      source: "Public LinkedIn job listings found with agent-reach (public-web search).",
+      windowDays: null,
+      source:
+        "Public LinkedIn job listings found with agent-reach (public-web search) and public Jobsdb Hong Kong job ads read in a headless browser.",
       queries: allQueries,
       perQuery: mergedPerQuery,
       errors,
+      jobsdb: {
+        keywords: jobsdb.keywords || [],
+        perQuery: jobsdb.perQuery || [],
+        errors: jobsdb.errors || [],
+        drops: jobsdb.drops || {},
+      },
+      counts: countBySite(finalJobs),
       jobs: finalJobs,
     },
     null,
@@ -301,8 +370,10 @@ await writeFile(
   )
 );
 
-console.log(`\nToday ${TODAY}: ${finalJobs.length} unique jobs in scope, posted in the last ${WINDOW_DAYS} days.`);
+console.log(`\nToday ${TODAY}: ${finalJobs.length} unique jobs in scope (any age).`);
+console.log("Per site:", JSON.stringify(countBySite(finalJobs)), `(cap ${MAX_PER_SITE} per site)`);
 console.log("Dropped:", drops);
-if (errors.length) console.log("Errors:", errors.map((e) => `${e.code} (${e.query})`).join("; "));
+if (errors.length) console.log("LinkedIn errors:", errors.map((e) => `${e.code} (${e.query})`).join("; "));
+if (jobsdb.errors.length) console.log("Jobsdb errors:", jobsdb.errors.map((e) => `${e.code} (${e.query})`).join("; "));
 console.log(`Posted in last 7 days (0-6 days ago): ${finalJobs.filter((j) => j.postedDaysAgo <= 6).length}; companies: ${new Set(finalJobs.map((j) => j.company)).size}`);
 console.log("Snapshot:", path.relative(ROOT, snapshotFile));
