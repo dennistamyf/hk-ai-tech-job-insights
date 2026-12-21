@@ -50,7 +50,7 @@ if (!files.length) {
     if (missing.length) problems.push(`Today's snapshot: ${missing.length} queries have no result record.`);
     if ((s.errors || []).length) problems.push(`Today's snapshot: ${s.errors.length} query errors (${s.errors.map((e) => e.code || e.query).join(", ")}).`);
     if ((s.errors || []).length) {
-      const msgs = [...new Set(s.errors.map((e) => String(e.message || "").replace(/\s+/g, " ").slice(0, 160)))].slice(0, 3);
+      const msgs = [...new Set(s.errors.map((e) => String(e.message || "").replace(/\s+/g, " ").slice(0, 500)))].slice(0, 2);
       const names = s.errors.slice(0, 3).map((e) => e.query);
       problems.push(`Error details: ${msgs.join(" | ")}`);
       problems.push(`Failing queries: ${names.join(" | ")}`);
